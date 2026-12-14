@@ -152,3 +152,84 @@ class ExamTest(unittest.TestCase):
                 (data / "sample").write_bytes(blob + b" ")
                 with self.assertRaises(ValueError):
                     packet(path, "1", "updated", 0)
+
+    def test_matched_execution_grades(self):
+        import json
+        from hashlib import sha256
+
+        from lcb_import import read_grades, save_grades
+
+        with TemporaryDirectory() as temp:
+            path = Path(temp)
+            (path / "packets").mkdir()
+            (path / "image").write_text("sha256:" + "a" * 64)
+            db = connect(path)
+            case = Case("lcb", "id", "example", None)
+            packets, lines = {}, []
+            for role in ROLES:
+                code = "data for " + role
+                record(
+                    db,
+                    case,
+                    0,
+                    role,
+                    {
+                        "finish": "stop",
+                        "thinking": 1,
+                        "output": 3,
+                        "code": code,
+                        "prompt_hash": case.digest,
+                        "correct": None,
+                    },
+                )
+                key = {
+                    "item": case.key,
+                    "seed": 0,
+                    "role": role,
+                    "prompt": case.digest,
+                    "code_sha256": sha256(code.encode()).hexdigest(),
+                }
+                packets[role] = {"key": key, "code": code}
+                digest = sha256(json.dumps(key, sort_keys=True).encode()).hexdigest()
+                (path / "packets" / (digest + ".json")).write_text(json.dumps(packets[role]))
+                lines.append(digest + (" 1" if role == "updated" else " 0"))
+                (path / (digest + ".out")).write_text("RESULT " + lines[-1])
+            (path / "checked.txt").write_text("\n".join(lines))
+            with patch("lcb_import.packet", side_effect=lambda root, item, role, seed: packets[role]):
+                grades = read_grades(path, path, case.key, 0)
+                (path / (digest + ".out")).write_text("RESULT " + lines[0])
+                with self.assertRaises(ValueError):
+                    read_grades(path, path, case.key, 0)
+            grades["swift"]["key"]["prompt"] = "changed"
+            with self.assertRaises(ValueError):
+                save_grades(db, case.key, 0, grades)
+            self.assertTrue(all(p["graded"] == 0 for p in progress(db, path)["parts"]))
+            grades["swift"]["key"]["prompt"] = case.digest
+            save_grades(db, case.key, 0, grades)
+            save_grades(db, case.key, 0, grades)
+            parts = progress(db, path)["parts"]
+            self.assertEqual(sum(p["correct"] for p in parts), 1)
+            self.assertTrue(all(p["graded"] == 1 and not p["complete"] for p in parts))
+            grades["stock"]["correct"] = True
+            with self.assertRaises(ValueError):
+                save_grades(db, case.key, 0, grades)
+            record(
+                db,
+                Case("lcb", "other", "example", None),
+                0,
+                "updated",
+                {
+                    "finish": "stop",
+                    "thinking": 1,
+                    "output": 3,
+                    "code": "",
+                    "prompt_hash": case.digest,
+                    "correct": None,
+                },
+            )
+            with patch.dict(SIZES, lcb=2):
+                updated = next(p for p in progress(db, path)["parts"] if p["role"] == "updated")
+                self.assertEqual(
+                    (updated["done"], updated["graded"], updated["complete"]), (2, 1, False)
+                )
+            db.close()

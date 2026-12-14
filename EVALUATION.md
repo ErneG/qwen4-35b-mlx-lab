@@ -13,7 +13,7 @@ and model precision. We do not submit these runs to a leaderboard.
 | MMLU-Pro | 12,032 | 5 | 100,000 | All 14 categories, five examples per category |
 | IFBench | 300 | 5 | 81,920 | Official strict and loose graders on visible text |
 | AIME 2026 | 30 | 5 | 250,000 | MathArena integer problems, final boxed answer |
-| LiveCodeBench v6 | 1,055 | 3 | 32,768 | Generation only. Grading needs isolated execution. |
+| LiveCodeBench v6 | 1,055 | 3 | 32,768 | Generate locally. Grade each program in isolation. |
 
 The plan covers 215,115 responses. It uses the custom model, stock Qwen and Swift.
 The [pinned protocols](https://github.com/UkisAI/Benchmark_configs/tree/b17d9b9f18c26b6c149471283021c42380dbbf1c/benchmarks)
@@ -134,6 +134,18 @@ Divide video successes by 840 and blind successes by 3,360. Subtract the blind p
 from the video percentage to get the gain in percentage points.
 We cannot confirm that the Qwen card used these exact settings.
 
+## First LiveCodeBench trial
+
+The [execution record](results/lcb-v6-first-trial.json) covers the first problem in the fixed queue,
+Codeforces 1873_A at seed 0. Custom passed. Stock and Swift failed. All three stopped normally.
+The two failed programs allowed only one position to differ. A single swap can change two positions.
+Custom handled that case. This checks the grading process on one problem.
+It gives no estimate of the full benchmark score.
+
+The first image could not read the grader as the restricted user. No program ran.
+The revised image sets read permissions inside the image and checks imports before grading.
+We recorded the three results only after the worker completed each trial.
+
 ## Code execution and remaining coverage
 
 The generation process never runs the solutions. To prepare one private LiveCodeBench trial
@@ -142,13 +154,40 @@ It writes one JSON file in the private packets directory. The file contains untr
 Keep it out of Git. The command does not assign a score.
 
 ~~~bash
-python3 serving-hillclimb/lcb_packet.py "$RUN" 1873_A updated 0
+for role in updated stock swift; do
+  python3 serving-hillclimb/lcb_packet.py "$RUN" 1873_A "$role" 0
+done
 ~~~
 
 Use a disposable isolated worker for the [pinned LiveCodeBench grader](https://github.com/LiveCodeBench/LiveCodeBench/tree/28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24).
 The upstream loader can deserialize private test objects. Keep that step in the worker.
 Give the worker one trial, no host files, no credentials and no network.
 The published grader allows ten seconds per test. Record infrastructure failures separately.
+
+The [worker files](environments/lcb-worker/) require the upstream `lcb_runner/benchmarks`,
+`lcb_runner/evaluation` and `LICENSE` from the linked revision in the build directory.
+Keep the packets outside that directory. The worker reads one JSON packet from standard input.
+We used an isolated Linux VM with two CPU cores, 12 GiB of RAM and no host shares.
+Each trial used a fresh container with one CPU, 3 GiB of RAM, a read-only root,
+a 256 MiB temporary directory, no network and no added privileges.
+The worker user was 65534. The outer timeout was 660 seconds.
+The image ID identifies this build. The base image and transitive dependencies can change.
+
+Keep one private result directory per problem and seed. Store the image ID in `image`
+and each worker's standard output in `<packet hash>.out`. Only accept a successful worker exit
+with exactly one `RESULT <packet hash> <0 or 1>` line. Verify the hash against the input.
+Write the hash and grade separated by one space to `checked.txt`, one line per model.
+Use the following commands on the inference host to import the checked results.
+
+~~~bash
+python3 serving-hillclimb/lcb_import.py "$RUN" "$RESULT_DIR" 1873_A 0
+python3 serving-hillclimb/exam_run.py "$RUN" status
+~~~
+
+The importer checks all three packets against the original data and generated programs.
+It rejects missing or conflicting grades. Repeating the same import leaves the grades unchanged.
+The report counts saved responses under `done` and scored responses under `graded`.
+A seed is complete only when both counts reach the full size of that suite.
 
 | Benchmark | What remains |
 |---|---|
@@ -161,4 +200,4 @@ The published grader allows ten seconds per test. Record infrastructure failures
 | Work360 | The model card describes an internal evaluation. |
 
 The full runs are in progress. The [Logic records](BENCHMARKS.md#c-eval-logic-on-the-local-mac)
-cover three seeds of one subject. We have no complete extended suite scores yet.
+cover four seeds of one subject. We have no complete extended suite scores yet.

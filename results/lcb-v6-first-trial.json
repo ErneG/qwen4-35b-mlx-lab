@@ -1,0 +1,40 @@
+{
+  "benchmark": "LiveCodeBench v6",
+  "complete": false,
+  "dataset_revision": "0fe84c3912ea0c4d4a78037083943e8f0c4dd505",
+  "grader_revision": "28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24",
+  "image": "sha256:c7823f75e40a5f1ce0b91216006335c645a1d591a69076ffd5b923a7f49cdf08",
+  "item": "1873_A",
+  "items_per_seed": 1055,
+  "models": {
+    "stock": {
+      "correct": false,
+      "finish": "stop",
+      "input": 562,
+      "output": 149,
+      "packet_sha256": "f184d032a30d2682b6c07b4c7889cbeee0257db5a0908638aab4bb3bfdfb2a43",
+      "target": "7f9952736ba114719b4afbcf1469229c244ad51a24e0f569d8629870b4ea5ec7",
+      "thinking": 23
+    },
+    "swift": {
+      "correct": false,
+      "finish": "stop",
+      "input": 562,
+      "output": 161,
+      "packet_sha256": "d5d58ae66be243429e52999d742536311517104827132c7e472090d1c0cac867",
+      "target": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+      "thinking": 37
+    },
+    "updated": {
+      "correct": true,
+      "finish": "stop",
+      "input": 562,
+      "output": 317,
+      "packet_sha256": "43d80f743f5366f7db1c966d73a11e63ac26b933a0870d828f9ed9a926116bf4",
+      "target": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+      "thinking": 157
+    }
+  },
+  "planned_seeds": 3,
+  "seed": 0
+}

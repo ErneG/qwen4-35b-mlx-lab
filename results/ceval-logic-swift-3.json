@@ -1,0 +1,253 @@
+{
+  "role": "swift",
+  "seed": 3,
+  "settings": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0,
+    "presence_penalty": 0.0,
+    "repetition_penalty": 1.0,
+    "max_tokens": 16384,
+    "reasoning_effort": "xhigh"
+  },
+  "dataset": "617524a00b307ff6f9933702f724131fe12ca7ce",
+  "rows": [
+    {
+      "id": 0,
+      "correct": true,
+      "finish": "stop",
+      "input": 1468,
+      "output": 64,
+      "prediction": "C",
+      "prompt_hash": "23fbffb34dc363a77cb9a433649f8452c6216e913c10bebd7bff5c380c9efe29",
+      "thinking": 59
+    },
+    {
+      "id": 1,
+      "correct": true,
+      "finish": "stop",
+      "input": 1477,
+      "output": 107,
+      "prediction": "D",
+      "prompt_hash": "ce47f682387226e97348ff508e80fc2ef1709712c9cd5c8ad503b6d009e7ba15",
+      "thinking": 102
+    },
+    {
+      "id": 2,
+      "correct": true,
+      "finish": "stop",
+      "input": 1482,
+      "output": 154,
+      "prediction": "D",
+      "prompt_hash": "c2e2563feeb1a9d6ef2bc4b5a0337741d087ea49e80d978038fd8c7df4c89e13",
+      "thinking": 149
+    },
+    {
+      "id": 3,
+      "correct": true,
+      "finish": "stop",
+      "input": 1520,
+      "output": 654,
+      "prediction": "A",
+      "prompt_hash": "643deabb996ec2b5ef678aed170768d19c3281eb3158d9dbccaac56f35f93b28",
+      "thinking": 418
+    },
+    {
+      "id": 4,
+      "correct": true,
+      "finish": "stop",
+      "input": 1448,
+      "output": 272,
+      "prediction": "B",
+      "prompt_hash": "9e59d5c0bdfbdd3c18b1a07fb6323b712dfb527387b2049ed1f758d5f32f60c6",
+      "thinking": 132
+    },
+    {
+      "id": 5,
+      "correct": true,
+      "finish": "stop",
+      "input": 1564,
+      "output": 174,
+      "prediction": "C",
+      "prompt_hash": "5c10f24f6a88aab6dc68cb55e77a8cecf8a4bed2f650526489af9f073ebfd8c3",
+      "thinking": 169
+    },
+    {
+      "id": 6,
+      "correct": true,
+      "finish": "stop",
+      "input": 1476,
+      "output": 307,
+      "prediction": "D",
+      "prompt_hash": "a2ccc778e52908f2f38cb6dde62ddd36b56b5d0d6872fed04edcee2660609eef",
+      "thinking": 132
+    },
+    {
+      "id": 7,
+      "correct": true,
+      "finish": "stop",
+      "input": 1489,
+      "output": 1333,
+      "prediction": "B",
+      "prompt_hash": "f6e4f4ff3897943b8a1093b23449635f4bbc5f660e367e2d32b082af59e1b5b9",
+      "thinking": 996
+    },
+    {
+      "id": 8,
+      "correct": true,
+      "finish": "stop",
+      "input": 1536,
+      "output": 141,
+      "prediction": "B",
+      "prompt_hash": "02af728f3968ea82e5c36c1d1cb223ce16eba6668908c599c789aca797168a91",
+      "thinking": 136
+    },
+    {
+      "id": 9,
+      "correct": true,
+      "finish": "stop",
+      "input": 1569,
+      "output": 290,
+      "prediction": "B",
+      "prompt_hash": "637a2695d3ec9ee04493ddf8da51637b144dceedbc47cd6845938282ea17001f",
+      "thinking": 95
+    },
+    {
+      "id": 10,
+      "correct": true,
+      "finish": "stop",
+      "input": 1476,
+      "output": 50,
+      "prediction": "C",
+      "prompt_hash": "f05e4bea329eb27b9032d1aef1289368f8f8b1def4155ee604d817539836e7f1",
+      "thinking": 45
+    },
+    {
+      "id": 11,
+      "correct": false,
+      "finish": "stop",
+      "input": 1590,
+      "output": 1633,
+      "prediction": "D",
+      "prompt_hash": "8012b38a3413e8ef0be85ff5c88aa9da24d98b41537178257072507eb0ecf387",
+      "thinking": 1353
+    },
+    {
+      "id": 12,
+      "correct": true,
+      "finish": "stop",
+      "input": 1448,
+      "output": 258,
+      "prediction": "A",
+      "prompt_hash": "f5b06a5437a4458445f8f5c2f21fce2a3572f45a194c7aebd9b34f13ff24f35a",
+      "thinking": 253
+    },
+    {
+      "id": 13,
+      "correct": true,
+      "finish": "stop",
+      "input": 1442,
+      "output": 179,
+      "prediction": "D",
+      "prompt_hash": "8ca5717585f7c6f6e09f9eed1f645cca8305bcb39f6cfb1f4526b1bd5d1bba36",
+      "thinking": 48
+    },
+    {
+      "id": 14,
+      "correct": true,
+      "finish": "stop",
+      "input": 1490,
+      "output": 69,
+      "prediction": "B",
+      "prompt_hash": "c0e5bc231d4ecffdd6887d4d11f5740ba7f86d815037ee5aa5d84fe433b2777b",
+      "thinking": 64
+    },
+    {
+      "id": 15,
+      "correct": true,
+      "finish": "stop",
+      "input": 1472,
+      "output": 82,
+      "prediction": "A",
+      "prompt_hash": "974b71e637265994c33785381dbc56ecf0427f59075489bb78e166c7e587cc7d",
+      "thinking": 77
+    },
+    {
+      "id": 16,
+      "correct": true,
+      "finish": "stop",
+      "input": 1485,
+      "output": 75,
+      "prediction": "C",
+      "prompt_hash": "123d0ab41bbbb5582134eecfe5c66356116cab885bf4475328f7877e842049b2",
+      "thinking": 70
+    },
+    {
+      "id": 17,
+      "correct": true,
+      "finish": "stop",
+      "input": 1450,
+      "output": 401,
+      "prediction": "D",
+      "prompt_hash": "0a6f8ee24757fa000abf7ca17fe8b186e0583281724d0b090284537ba5bf0e8c",
+      "thinking": 396
+    },
+    {
+      "id": 18,
+      "correct": true,
+      "finish": "stop",
+      "input": 1455,
+      "output": 147,
+      "prediction": "C",
+      "prompt_hash": "22544388cc82329a5a5f162cbf6a2d44db8fa5c5cc5705564ffceda9cf2b31b2",
+      "thinking": 37
+    },
+    {
+      "id": 19,
+      "correct": true,
+      "finish": "stop",
+      "input": 1489,
+      "output": 737,
+      "prediction": "D",
+      "prompt_hash": "c9fdde40d2819e3ff300ccaba6d3ef27d2bfa1490e65909260479acbe2a524a1",
+      "thinking": 495
+    },
+    {
+      "id": 20,
+      "correct": true,
+      "finish": "stop",
+      "input": 1493,
+      "output": 187,
+      "prediction": "D",
+      "prompt_hash": "678b585618efe2be449853c2bbb3b8d33c13c008b958cc418cbddd179e919451",
+      "thinking": 182
+    },
+    {
+      "id": 21,
+      "correct": true,
+      "finish": "stop",
+      "input": 1522,
+      "output": 284,
+      "prediction": "D",
+      "prompt_hash": "ade44d021c8d160101d3cb4f2930778d8f9cf26be507597030492026a2aa5fb4",
+      "thinking": 279
+    }
+  ],
+  "complete": true,
+  "identity": {
+    "activations": "bf16",
+    "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+    "kv": "int8",
+    "states": "exact",
+    "target": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5"
+  },
+  "submitted": 22,
+  "summary": {
+    "correct": 21,
+    "total": 22,
+    "output": 7598,
+    "thinking": 5687,
+    "truncated": 0
+  }
+}

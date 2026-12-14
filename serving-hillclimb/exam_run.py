@@ -106,10 +106,10 @@ def import_logic(root, db, items):
 def progress(db, root):
     rows = db.execute("""SELECT suite,role,seed,count(*),sum(json_extract(row,'$.correct')),
         sum(json_extract(row,'$.finish')='length'),sum(json_extract(row,'$.output')),
-        sum(json_extract(row,'$.thinking')),sum(json_extract(row,'$.loose'))
+        sum(json_extract(row,'$.thinking')),sum(json_extract(row,'$.loose')),count(json_extract(row,'$.correct'))
         FROM results GROUP BY suite,role,seed ORDER BY suite,role,seed""")
     summary = []
-    for suite, role, seed, n, correct, trunc, output, thinking, loose in rows:
+    for suite, role, seed, n, correct, trunc, output, thinking, loose, graded in rows:
         part = {
             "suite": suite,
             "role": role,
@@ -120,7 +120,8 @@ def progress(db, root):
             "truncated": trunc,
             "output": output,
             "thinking": thinking,
-            "complete": n == SIZES[suite] and correct is not None,
+            "graded": graded,
+            "complete": n == graded == SIZES[suite],
         }
         if loose is not None:
             part["loose"] = loose

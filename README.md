@@ -60,9 +60,9 @@ and failed the math checks. Neither number describes one interactive chat with t
 | [Mixed panel 6](results/expo-local.md) | 32/32 | 29/32 | Stock retained three passes that custom missed. |
 | [New integer questions](results/expo-local.md) | 58/60 | 58/60 | The two models missed different questions. |
 
-On [C-Eval Logic](BENCHMARKS.md#c-eval-logic-on-the-local-mac), stock answered 22/22 correctly on all three seeds.
-Custom missed question 17 on all three seeds. Swift missed it on seeds 0 and 2.
-All three runs use the same 22 questions. The results cannot establish a general ranking.
+On [C-Eval Logic](BENCHMARKS.md#c-eval-logic-on-the-local-mac), stock answered 22/22 correctly on all four seeds.
+Custom missed question 17 on all four seeds. Swift missed it twice and missed question 11 once.
+All four runs use the same 22 questions. The results cannot establish a general ranking.
 
 The [separate comparison with the original 16-bit model](results/swift-solospec.md#separate-check-against-original-weights)
 used llama.cpp with thinking off. See the [saved scores](results/swift-solospec.json).
@@ -72,6 +72,7 @@ A proposed lower-effort setting saved 31% of generated tokens on the new questio
 It lost two passes and gained one on the custom model. We rejected it.
 
 The [benchmark guide](BENCHMARKS.md) lists the original Qwen and Swift model-card scores separately.
+The [first isolated LiveCodeBench trial](EVALUATION.md#first-livecodebench-trial) covers one problem.
 **Official Terminal-Bench remains untested.** The three local terminal fixtures test a smaller problem.
 The [full experiment index](results/README.md) includes controls, failed runs and limitations.
 
