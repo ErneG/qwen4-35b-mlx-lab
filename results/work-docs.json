@@ -1,0 +1,20 @@
+{
+  "role": "updated",
+  "mode": "docs",
+  "seed": 7500,
+  "blocks": [],
+  "invalid": "Expected prefix reuse",
+  "audit": {
+    "start_free_pct": 87,
+    "min_free_pct": 58,
+    "startup_s": 9.077,
+    "memory_start": "normal",
+    "identity": {
+      "target": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+      "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+      "kv": "int8",
+      "states": "int8",
+      "activations": "bf16"
+    }
+  }
+}

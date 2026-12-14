@@ -1,0 +1,85 @@
+{
+  "candidate": "074def10fbaa76d6f9067fd19e2baa2bd8c09e2e4efb22f3cbe56e2120372e9d",
+  "blockers": [
+    "complete reply changed",
+    "fewer accepted tokens per cycle on anchor",
+    "fewer accepted tokens per cycle on reason",
+    "higher wall time on reason",
+    "long code token mismatch",
+    "long json token mismatch",
+    "long reason token mismatch",
+    "lower median_decode on anchor",
+    "missing original success math-2",
+    "panel 5 lost held-order2-L2-1",
+    "panel 6 lost held-dice3-L1-1",
+    "port first_action_s has a higher median or P90",
+    "port seconds has a higher median or P90",
+    "rename incomplete or invalid",
+    "sort first_action_s has a higher median or P90",
+    "sort seconds has a higher median or P90",
+    "Terminal-Bench 2.1 unverified"
+  ],
+  "terminal_seconds": {
+    "port": {
+      "first_action_s": {
+        "base": {
+          "median": 0.3847429994493723,
+          "p90": 0.39138725004158914,
+          "low": 0.37986883299890906,
+          "high": 0.39138725004158914
+        },
+        "trained": {
+          "median": 0.3814181659836322,
+          "p90": 0.39522691699676216,
+          "low": 0.37503729201853275,
+          "high": 0.39522691699676216
+        }
+      },
+      "seconds": {
+        "base": {
+          "median": 1.2191822710447013,
+          "p90": 1.2312427079305053,
+          "low": 1.209266959107481,
+          "high": 1.2312427079305053
+        },
+        "trained": {
+          "median": 1.2805815000319853,
+          "p90": 1.3252447500126436,
+          "low": 1.2570304169785231,
+          "high": 1.3252447500126436
+        }
+      }
+    },
+    "sort": {
+      "first_action_s": {
+        "base": {
+          "median": 0.3477148540550843,
+          "p90": 0.3624616659944877,
+          "low": 0.340552750043571,
+          "high": 0.3624616659944877
+        },
+        "trained": {
+          "median": 0.38608658290468156,
+          "p90": 0.42692037497181445,
+          "low": 0.38156041607726365,
+          "high": 0.42692037497181445
+        }
+      },
+      "seconds": {
+        "base": {
+          "median": 1.0389559374889359,
+          "p90": 1.0935668329475448,
+          "low": 1.0206030419794843,
+          "high": 1.0935668329475448
+        },
+        "trained": {
+          "median": 1.0298450409900397,
+          "p90": 1.1203797910129651,
+          "low": 1.0100566659821197,
+          "high": 1.1203797910129651
+        }
+      }
+    }
+  },
+  "eligible": false
+}

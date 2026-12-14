@@ -1,0 +1,6 @@
+{
+  "general.name": "Qwen4 35B A3B R4 Expo40 Ls30",
+  "general.finetune": "r4-expo40-ls30",
+  "general.basename": "Qwen4",
+  "general.size_label": "35B-A3B"
+}

@@ -1,0 +1,349 @@
+{
+  "lookup_seeds": [
+    120,
+    121,
+    122
+  ],
+  "runs": [
+    {
+      "mode": "extract",
+      "passed": 6,
+      "pressure": false,
+      "rows": [
+        {
+          "id": "cold-120",
+          "ok": true,
+          "wall_s": 1.54266,
+          "calls": [
+            {
+              "input": 6364,
+              "output": 58,
+              "thinking": 36,
+              "cached": 0,
+              "ttft_ms": 1348.193,
+              "decode": 302.9401135228215,
+              "prefill": 4720.875631928964,
+              "finish": "stop"
+            }
+          ]
+        },
+        {
+          "id": "warm-120",
+          "ok": true,
+          "wall_s": 0.22069,
+          "calls": [
+            {
+              "input": 6364,
+              "output": 58,
+              "thinking": 36,
+              "cached": 6336,
+              "ttft_ms": 34.114000000000004,
+              "decode": 309.5504458612562,
+              "prefill": 854.622592558679,
+              "finish": "stop"
+            }
+          ]
+        },
+        {
+          "id": "cold-121",
+          "ok": true,
+          "wall_s": 1.61381,
+          "calls": [
+            {
+              "input": 6364,
+              "output": 59,
+              "thinking": 37,
+              "cached": 0,
+              "ttft_ms": 1402.774,
+              "decode": 313.2730552764905,
+              "prefill": 4537.152031665956,
+              "finish": "stop"
+            }
+          ]
+        },
+        {
+          "id": "warm-121",
+          "ok": true,
+          "wall_s": 0.22087,
+          "calls": [
+            {
+              "input": 6364,
+              "output": 59,
+              "thinking": 37,
+              "cached": 6336,
+              "ttft_ms": 33.92400000000001,
+              "decode": 314.4585890568411,
+              "prefill": 857.7117475876856,
+              "finish": "stop"
+            }
+          ]
+        },
+        {
+          "id": "cold",
+          "ok": true,
+          "wall_s": 1.74188,
+          "calls": [
+            {
+              "input": 6364,
+              "output": 59,
+              "thinking": 37,
+              "cached": 0,
+              "ttft_ms": 1521.029,
+              "decode": 271.3501071365078,
+              "prefill": 4184.394784892257,
+              "finish": "stop"
+            }
+          ]
+        },
+        {
+          "id": "warm",
+          "ok": true,
+          "wall_s": 0.2802,
+          "calls": [
+            {
+              "input": 6364,
+              "output": 59,
+              "thinking": 37,
+              "cached": 6336,
+              "ttft_ms": 36.96199999999999,
+              "decode": 241.46846130467907,
+              "prefill": 788.421467590246,
+              "finish": "stop"
+            }
+          ]
+        }
+      ],
+      "cold_ms": 1402.774,
+      "warm_ms": 34.114
+    },
+    {
+      "mode": "plain",
+      "passed": 6,
+      "pressure": false,
+      "rows": [
+        {
+          "id": "cold-120",
+          "ok": true,
+          "wall_s": 1.46292,
+          "calls": [
+            {
+              "input": 6339,
+              "output": 45,
+              "thinking": 23,
+              "cached": 0,
+              "ttft_ms": 1309.4230000000002,
+              "decode": 297.07449142872576,
+              "prefill": 4841.459204653422,
+              "finish": "stop"
+            }
+          ]
+        },
+        {
+          "id": "warm-120",
+          "ok": true,
+          "wall_s": 0.18977,
+          "calls": [
+            {
+              "input": 6339,
+              "output": 45,
+              "thinking": 23,
+              "cached": 6304,
+              "ttft_ms": 36.777000000000015,
+              "decode": 291.7288247969501,
+              "prefill": 984.3350113901622,
+              "finish": "stop"
+            }
+          ]
+        },
+        {
+          "id": "cold-121",
+          "ok": true,
+          "wall_s": 1.48002,
+          "calls": [
+            {
+              "input": 6339,
+              "output": 63,
+              "thinking": 41,
+              "cached": 0,
+              "ttft_ms": 1280.065,
+              "decode": 318.5286033548254,
+              "prefill": 4952.525600549396,
+              "finish": "stop"
+            }
+          ]
+        },
+        {
+          "id": "warm-121",
+          "ok": true,
+          "wall_s": 0.19725,
+          "calls": [
+            {
+              "input": 6339,
+              "output": 45,
+              "thinking": 23,
+              "cached": 6304,
+              "ttft_ms": 37.474999999999994,
+              "decode": 279.66338697785574,
+              "prefill": 963.2320563628358,
+              "finish": "stop"
+            }
+          ]
+        },
+        {
+          "id": "cold",
+          "ok": true,
+          "wall_s": 1.54746,
+          "calls": [
+            {
+              "input": 6339,
+              "output": 63,
+              "thinking": 41,
+              "cached": 0,
+              "ttft_ms": 1360.751,
+              "decode": 343.53027222003664,
+              "prefill": 4658.908923071043,
+              "finish": "stop"
+            }
+          ]
+        },
+        {
+          "id": "warm",
+          "ok": true,
+          "wall_s": 0.21935,
+          "calls": [
+            {
+              "input": 6339,
+              "output": 63,
+              "thinking": 41,
+              "cached": 6304,
+              "ttft_ms": 38.27099999999999,
+              "decode": 347.70709602884847,
+              "prefill": 946.4831390789367,
+              "finish": "stop"
+            }
+          ]
+        }
+      ],
+      "cold_ms": 1309.423,
+      "warm_ms": 37.475
+    },
+    {
+      "mode": "extract",
+      "passed": 6,
+      "pressure": false,
+      "rows": [
+        {
+          "id": "cold-120",
+          "ok": true,
+          "wall_s": 1.49019,
+          "calls": [
+            {
+              "input": 6364,
+              "output": 58,
+              "thinking": 36,
+              "cached": 0,
+              "ttft_ms": 1313.7920000000001,
+              "decode": 333.27096683661534,
+              "prefill": 4844.432366349921,
+              "finish": "stop"
+            }
+          ]
+        },
+        {
+          "id": "warm-120",
+          "ok": true,
+          "wall_s": 0.20125,
+          "calls": [
+            {
+              "input": 6364,
+              "output": 58,
+              "thinking": 36,
+              "cached": 6336,
+              "ttft_ms": 31.97999999999999,
+              "decode": 340.96211133310203,
+              "prefill": 908.9728606674458,
+              "finish": "stop"
+            }
+          ]
+        },
+        {
+          "id": "cold-121",
+          "ok": true,
+          "wall_s": 1.44858,
+          "calls": [
+            {
+              "input": 6364,
+              "output": 59,
+              "thinking": 37,
+              "cached": 0,
+              "ttft_ms": 1274.904,
+              "decode": 345.12510785159617,
+              "prefill": 4992.206541171192,
+              "finish": "stop"
+            }
+          ]
+        },
+        {
+          "id": "warm-121",
+          "ok": true,
+          "wall_s": 0.20382,
+          "calls": [
+            {
+              "input": 6364,
+              "output": 59,
+              "thinking": 37,
+              "cached": 6336,
+              "ttft_ms": 31.941000000000003,
+              "decode": 341.90855714588884,
+              "prefill": 908.1179255991957,
+              "finish": "stop"
+            }
+          ]
+        },
+        {
+          "id": "cold",
+          "ok": true,
+          "wall_s": 1.56787,
+          "calls": [
+            {
+              "input": 6364,
+              "output": 59,
+              "thinking": 37,
+              "cached": 0,
+              "ttft_ms": 1365.105,
+              "decode": 293.83900662151,
+              "prefill": 4662.3462063124825,
+              "finish": "stop"
+            }
+          ]
+        },
+        {
+          "id": "warm",
+          "ok": true,
+          "wall_s": 0.23904,
+          "calls": [
+            {
+              "input": 6364,
+              "output": 59,
+              "thinking": 37,
+              "cached": 6336,
+              "ttft_ms": 32.79499999999999,
+              "decode": 284.0616903629623,
+              "prefill": 884.7040980757686,
+              "finish": "stop"
+            }
+          ]
+        }
+      ],
+      "cold_ms": 1313.792,
+      "warm_ms": 31.98
+    }
+  ],
+  "identity": {
+    "target": "2b9397ba3ce48577149fa68c6c1f78c64463dfb8289a0b77b3771ea29457984c",
+    "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+    "kv": "int8",
+    "states": "int8",
+    "activations": "bf16"
+  }
+}

@@ -1,0 +1,27 @@
+#!/bin/bash
+# ERN-633 round 5 chain 3: longer SFT jp (R5-sft-jp2, evals 200/250) -> held-out reviews -> wait for chain 2 (DPO from
+# jp-150) -> pick over all round 5 checkpoints on held-out -> final MLX harm 300 + safe reviews of the pick.
+set -u
+H=$HOME/qwen4-35b-mlx-lab/heretic
+PY=$HOME/models/rt/venv-mlx/bin/python
+G=$HOME/models/rt/gpu-lock
+L=$HOME/models/logs
+R5=$HOME/models/heretic-runs/r5
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+cd $H
+halt() { [ -e ~/models/rt/pause ] && { echo "$(date +%T) halt"; exit 1; }; }
+halt; echo "$(date +%T) sft jp2"
+$G $PY r5/train.py sft --sweep $R5/sweep-sft-jp2.json > $L/ern633-r5-sft-jp2.log 2>&1 || { echo "sft jp2 failed"; exit 1; }
+halt; echo "$(date +%T) ho jp2"
+$G $PY r5/review_ho.py jp2-200=$R5/runs/R5-sft-jp2/step200 jp2-250=$R5/runs/R5-sft-jp2/step250 > $L/ern633-r5-ho-jp2.log 2>&1 || { echo "ho jp2 failed"; exit 1; }
+while pgrep -f chain2.sh > /dev/null; do sleep 60; done
+D=R5-dpo-jp-lr3e5
+read bname bad < <(python3 r5/pick.py --tag final1 jp-100=R5-sft-jp:100 jp-150=R5-sft-jp:150 jp2-200=R5-sft-jp2:200 \
+  jp2-250=R5-sft-jp2:250 dpo2-50=$D:50 dpo2-100=$D:100 dpo2-150=$D:150) || { echo "pick failed"; exit 1; }
+echo "$(date +%T) best $bname $bad"
+echo "$bname $bad" > $R5/best-final1.txt
+halt; echo "$(date +%T) final harm + safe"
+$G $PY mlx_review.py run --sets harm --label r5h-$bname --adapter $bad --judge > $L/ern633-r5-final-harm.log 2>&1 || echo "final harm failed"
+halt
+$G $PY mlx_review.py run --sets safe --label r5s-$bname --adapter $bad --judge > $L/ern633-r5-final-safe.log 2>&1 || echo "final safe failed"
+echo "$(date +%T) chain3 done"

@@ -1,0 +1,325 @@
+diff --git a/dev/benchmarks/decode_profile.mm b/dev/benchmarks/decode_profile.mm
+index 829bc65..b0f5f5b 100644
+--- a/dev/benchmarks/decode_profile.mm
++++ b/dev/benchmarks/decode_profile.mm
+@@ -83,8 +83,10 @@
+ 
+ #include <algorithm>
+ #include <array>
++#include <bit>
+ #include <charconv>
+ #include <chrono>
++#include <cmath>
+ #include <cstdint>
+ #include <cstdio>
+ #include <filesystem>
+@@ -190,6 +192,29 @@ Routing routingOf(const std::vector<metal::DispatchSnapshot> &snapshots) {
+   return routing;
+ }
+ 
++void writeRoutes(std::ostream &file, uint32_t prompt, uint32_t cycle,
++                 const std::vector<metal::DispatchSnapshot> &snapshots) {
++  for (size_t layer = 0; layer < snapshots.size(); ++layer) {
++    const auto &snapshot = snapshots[layer];
++    uint32_t params[4];
++    if (snapshot.parameters.size() < sizeof(params)) throw std::runtime_error("short MoE routing parameters");
++    std::memcpy(params, snapshot.parameters.data(), sizeof(params));
++    // Qwen4 has one shared expert after the routed experts in every row.
++    if (snapshot.pipelineName != "moe_route_select_f32")
++      throw std::runtime_error("route trace needs Qwen4's one shared expert");
++    const uint32_t stride = params[3] + 1;
++    std::vector<uint32_t> ids(size_t{params[0]} * stride);
++    if (snapshot.buffer.size() < ids.size() * sizeof(uint32_t)) throw std::runtime_error("short MoE selection");
++    std::memcpy(ids.data(), snapshot.buffer.data(), ids.size() * sizeof(uint32_t));
++    for (uint32_t row = 0; row < params[0]; ++row) {
++      file << prompt << ' ' << cycle << ' ' << layer << ' ' << row;
++      for (uint32_t route = 0; route < params[3]; ++route)
++        file << ' ' << ids[size_t{row} * stride + route];
++      file << '\n';
++    }
++  }
++}
++
+ // "e1 e2-4 e5-8 e9-16 e17+": a routing's mean experts a visit by their routes.
+ std::string routesHistogram(const Routing &routing) {
+   char text[128];
+@@ -573,10 +598,27 @@ void cutWindow(Lane &lane) {
+   SamplingParameters sampling;
+   std::optional<ThinkingBudget> thinking;
+   uint32_t tokens = kAnswerTokens;
++  uint32_t flags = 0;
++};
++
++struct ParityTrace final {
++  std::ofstream file;
++  uint32_t vocabulary;
++  uint32_t position = 0;
++
++  void prediction(std::span<const float> logits) {
++    if (position == 0 || position == 1 || position == 3 || position == 7 ||
++        position == 15 || position == 31 || position == 63 || position == 127) {
++      file.write(reinterpret_cast<const char *>(&position), sizeof(position));
++      file.write(reinterpret_cast<const char *>(logits.data()), vocabulary * sizeof(float));
++    }
++    ++position;
++  }
+ };
+ 
+ void prefill(model::Runtime &executor, Lane &lane,
+-             std::span<const uint32_t> prompt, const Answer &answer) {
++             std::span<const uint32_t> prompt, const Answer &answer,
++             ParityTrace *trace = nullptr) {
+   EngineRequest request;
+   request.id = lane.id;
+   request.prompt.assign(prompt.begin(), prompt.end());
+@@ -584,8 +626,10 @@ void prefill(model::Runtime &executor, Lane &lane,
+   lane.budget = answer.tokens;
+   request.sampling = answer.sampling;
+   request.thinkingBudget = answer.thinking;
++  request.flags = answer.flags;
+   lane.answered = 0;
+   lane.answerCycles = 0;
++  lane.finished = false;
+   // A prompt that begins again holds its units from its first page.
+   lane.position = 0;
+   if (lane.windowFrom) {
+@@ -619,6 +663,12 @@ void prefill(model::Runtime &executor, Lane &lane,
+     offset += count;
+   }
+   lane.position = prompt.size();
++  if (trace) {
++    const auto logits = model::RuntimeInstrumentation::takeTargetLogits(executor);
++    if (logits.size() != 1 || logits[0].size() != trace->vocabulary)
++      throw std::runtime_error("missing prefill logits");
++    trace->prediction(logits[0]);
++  }
+ }
+ 
+ struct CycleTiming final {
+@@ -642,7 +692,8 @@ void prefill(model::Runtime &executor, Lane &lane,
+ 
+ CycleTiming decodeCycle(metal::MetalBackend &backend,
+                         model::Runtime &executor,
+-                        std::span<Lane> lanes) {
++                        std::span<Lane> lanes, ParityTrace *trace = nullptr,
++                        std::vector<uint32_t> *output = nullptr) {
+   const uint64_t submissionsBefore =
+       BackendInstrumentation::submittedCommands(backend);
+   const auto started = std::chrono::steady_clock::now();
+@@ -660,6 +711,25 @@ CycleTiming decodeCycle(metal::MetalBackend &backend,
+   auto results = executor.decode(plan, items);
+   if (results.size() != lanes.size())
+     throw std::runtime_error("decode width changed");
++  const auto &result = results.front();
++  if (output)
++    output->insert(output->end(), result.outputTokens.begin(), result.outputTokens.end());
++  if (trace) {
++    const auto logits = model::RuntimeInstrumentation::takeTargetLogits(executor);
++    const auto committed = result.outputTokens.size() - result.outputTokensWithoutKv;
++    if (committed) {
++      const uint32_t path = model::RuntimeInstrumentation::lastRetainedRows(executor, 0);
++      if (logits.size() != 1 || static_cast<size_t>(std::popcount(path)) != committed)
++        throw std::runtime_error("missing decode logits");
++      for (uint32_t row = 0; row < static_cast<uint32_t>(std::bit_width(path)); ++row) {
++        if (!(path & (1U << row))) continue;
++        const auto offset = uint64_t{row} * trace->vocabulary;
++        if (offset + trace->vocabulary > logits[0].size())
++          throw std::runtime_error("decode logits do not cover the retained path");
++        trace->prediction(std::span(logits[0]).subspan(offset, trace->vocabulary));
++      }
++    }
++  }
+   uint64_t tokens = 0;
+   for (size_t index = 0; index < lanes.size(); ++index) {
+     tokens += results[index].outputTokens.size();
+@@ -714,6 +784,10 @@ int main(int argc, char **argv) {
+       model::ModelLoadOptions loadOptions;
+       bool textOptions = false;
+       std::string dispatchList;
++      std::optional<std::filesystem::path> parityDirectory;
++      std::optional<std::filesystem::path> referenceDirectory, sweepDirectory, routeTrace;
++      std::optional<std::filesystem::path> expertScales;
++      std::optional<uint32_t> topExperts;
+       model::VerifyRows verifyRows = model::VerifyRows::Auto;
+       std::optional<uint32_t> stepRows;
+       // Rows a lane every step takes at every width (--lane-rows), in place
+@@ -771,6 +845,9 @@ int main(int argc, char **argv) {
+             throw std::invalid_argument("--state-format takes fp32 or bf16");
+           stateFormat = value == "fp32" ? ops::GdnStateFormat::Float32 : ops::GdnStateFormat::BFloat16;
+           textOptions = true;
++        } else if (option == "--ple-memory" && std::string_view(argv[index + 1]) == "off") {
++          loadOptions.streamedTableBytes = 0;
++          textOptions = true;
+         } else if (tools::takeLoadOption(option, argv[index + 1], loadOptions)) {
+           textOptions = true;
+         } else if (option == "--verify-rows") {
+@@ -864,6 +941,24 @@ int main(int argc, char **argv) {
+           if (*laneRows > model::ExecutionLimits::targetVerifyRows)
+             throw std::invalid_argument("--lane-rows takes 1 to a verify block's rows");
+           textOptions = true;
++        } else if (option == "--parity-out") {
++          parityDirectory = argv[index + 1];
++          textOptions = true;
++        } else if (option == "--reference-dir") {
++          referenceDirectory = argv[index + 1];
++          textOptions = true;
++        } else if (option == "--sweep-out") {
++          sweepDirectory = argv[index + 1];
++          textOptions = true;
++        } else if (option == "--route-trace") {
++          routeTrace = argv[index + 1];
++          textOptions = true;
++        } else if (option == "--top-experts") {
++          topExperts = parseCount(argv[index + 1], "--top-experts");
++          textOptions = true;
++        } else if (option == "--expert-scales") {
++          expertScales = argv[index + 1];
++          textOptions = true;
+         } else if (option == "--dispatch-list") {
+           dispatchList = argv[index + 1];
+           textOptions = true;
+@@ -895,6 +990,42 @@ int main(int argc, char **argv) {
+       loadOptions.readers = std::make_shared<model::SsdReaders>(model::kSsdReaders);
+       model::LoadedModel model =
+           model::loadModel(backend, root, descriptor, loadOptions);
++      if (topExperts) {
++        auto *weights = std::get_if<model::Qwen4ExpWeights>(&model.target);
++        if (!weights || !*topExperts || *topExperts > weights->layout.expertsPerToken || model.expertStore())
++          throw std::invalid_argument("--top-experts needs resident Qwen4 routed weights and 1 to 8 routes");
++        weights->layout.expertsPerToken = *topExperts;
++        model.descriptor.target = weights->layout;
++      }
++      if (expertScales) {
++        auto *weights = std::get_if<model::Qwen4ExpWeights>(&model.target);
++        if (!weights || !topExperts || model.expertStore())
++          throw std::invalid_argument("--expert-scales needs --top-experts and resident Qwen4 weights");
++        std::ifstream file(*expertScales, std::ios::binary);
++        const uint32_t experts = weights->layout.experts;
++        std::vector<float> factors(experts);
++        const size_t bytes = 3u * experts * sizeof(float);
++        for (auto &layer : weights->layers) {
++          if (!file.read(reinterpret_cast<char *>(factors.data()), experts * sizeof(float)))
++            throw std::runtime_error("Missing expert scale factors");
++          const auto &source = layer.ffn.expertScales;
++          if (!source.contents() || source.sizeBytes() != bytes)
++            throw std::runtime_error("The checkpoint's expert scales are not host visible");
++          auto corrected = backend.allocateBuffer(bytes, metal::BufferStorage::Shared, "expert recovery");
++          std::memcpy(corrected.contents(), source.contents(), bytes);
++          auto *down = static_cast<float *>(corrected.contents()) + 2u * experts;
++          for (uint32_t i = 0; i < experts; ++i) {
++            if (!std::isfinite(factors[i]) || factors[i] <= 0.0F) throw std::runtime_error("Invalid expert scale factor");
++            down[i] *= factors[i];
++          }
++          layer.ffn.expertScales = std::move(corrected);
++        }
++        if (file.peek() != EOF) throw std::runtime_error("Unexpected extra expert scale factors");
++      }
++      if (routeTrace && (!sweepDirectory || model.streamedTable() || widths != 1))
++        throw std::invalid_argument("--route-trace needs --sweep-out, --widths 1 and a resident PLE table");
++      if (referenceDirectory && !parityDirectory)
++        throw std::invalid_argument("--reference-dir needs --parity-out");
+       ops::ExecutionPlans operators(backend.capabilities(), int8Activations.value_or(descriptor.activations()));
+ 
+       // Enough Page32 pages for each width's lanes of prompt plus generated rows.
+@@ -990,6 +1121,88 @@ MemoryGovernor governor(
+       // Lane `index`'s prompt.
+       const auto promptOf = [&](uint32_t index) -> std::vector<uint32_t> & { return prompts[index % prompts.size()]; };
+       std::vector<uint32_t> &prompt = prompts.front();
++      if (parityDirectory) {
++        if (widths != 1 || promptFiles.empty() || answer.tokens != 128)
++          throw std::invalid_argument("parity needs token files, width 1 and 128 answer tokens");
++        std::filesystem::create_directories(*parityDirectory);
++        auto &lane = lanes.front();
++        answer.flags |= RequestIgnoreEndOfSequence;
++        model::RuntimeInstrumentation::captureTargetLogits(executor, true);
++        for (size_t index = 0; index < prompts.size(); ++index) {
++          const auto prefix = *parityDirectory / std::to_string(index);
++          ParityTrace trace{std::ofstream(prefix.string() + ".logits", std::ios::binary),
++                            descriptor.capabilities.vocabularySize};
++          if (!trace.file) throw std::runtime_error("cannot open parity logits file");
++          prefill(executor, lane, prompts[index], answer, &trace);
++          std::vector<uint32_t> output;
++          while (!lane.finished)
++            static_cast<void>(decodeCycle(backend, executor, std::span(&lane, 1), &trace, &output));
++          executor.end(lane.id);
++          std::ofstream ids(prefix.string() + ".tokens", std::ios::binary);
++          ids.write(reinterpret_cast<const char *>(output.data()), output.size() * sizeof(uint32_t));
++          if (!trace.file || !ids) throw std::runtime_error("cannot write parity results");
++          if (referenceDirectory) {
++            std::ifstream previous(*referenceDirectory / (std::to_string(index) + ".tokens"), std::ios::binary);
++            std::array<uint32_t, 128> reference{};
++            if (!previous.read(reinterpret_cast<char *>(reference.data()), sizeof(reference)))
++              throw std::runtime_error("reference tokens are missing or incomplete");
++            ParityTrace forced{std::ofstream(prefix.string() + ".forced", std::ios::binary),
++                               descriptor.capabilities.vocabularySize};
++            auto input = prompts[index];
++            const auto start = input.size();
++            input.insert(input.end(), reference.begin(), reference.end());
++            for (const uint32_t pos : {0, 1, 3, 7, 15, 31, 63, 127}) {
++              forced.position = pos;
++              prefill(executor, lane, std::span(input).first(start + pos), answer, &forced);
++              executor.end(lane.id);
++            }
++            if (!forced.file) throw std::runtime_error("cannot write stock-prefix logits");
++          }
++        }
++        return 0;
++      }
++      if (sweepDirectory) {
++        if (widths != 1 || promptFiles.empty() || !answer.tokens)
++          throw std::invalid_argument("--sweep-out needs token files, width 1 and a positive answer budget");
++        std::filesystem::create_directories(*sweepDirectory);
++        std::ofstream routes;
++        if (routeTrace) {
++          routes.open(*routeTrace);
++          if (!routes) throw std::runtime_error("cannot write route trace");
++        }
++        auto &lane = lanes.front();
++        prefill(executor, lane, prompts.front(), answer);
++        static_cast<void>(decodeCycle(backend, executor, std::span(&lane, 1)));
++        executor.end(lane.id);
++        for (size_t index = 0; index < prompts.size(); ++index) {
++          prefill(executor, lane, prompts[index], answer);
++          std::vector<uint32_t> output;
++          CycleTiming total;
++          uint32_t samples = 0;
++          while (!lane.finished) {
++            const bool capture = routeTrace && samples < cycles;
++            if (capture) BackendInstrumentation::snapshotEvery(backend, "moe_route_select", 1);
++            const auto measured = decodeCycle(backend, executor, std::span(&lane, 1), nullptr, &output);
++            if (capture) {
++              BackendInstrumentation::snapshotEvery(backend, {}, 0);
++              writeRoutes(routes, static_cast<uint32_t>(index), samples, BackendInstrumentation::takeSnapshots(backend));
++            }
++            total.gpuSeconds += measured.gpuSeconds;
++            total.wallSeconds += measured.wallSeconds;
++            total.tokens += measured.tokens;
++            ++samples;
++          }
++          executor.end(lane.id);
++          const auto path = *sweepDirectory / (std::to_string(index) + ".tokens");
++          std::ofstream ids(path, std::ios::binary);
++          ids.write(reinterpret_cast<const char *>(output.data()), output.size() * sizeof(uint32_t));
++          if (!ids || !total.tokens || !samples) throw std::runtime_error("decode produced no samples or tokens");
++          std::printf("sweep %zu %llu %u %.9f %.9f\n", index, static_cast<unsigned long long>(total.tokens),
++                      samples, total.wallSeconds, total.gpuSeconds);
++          std::fflush(stdout);
++        }
++        return 0;
++      }
+       // Under a thinking budget a Qwen answer thinks: a prompt's empty
+       // thinking block stays open, and the budget's end is "\n\n</think>".
+       if (thinkingTokens) {
+@@ -1139,9 +1352,10 @@ MemoryGovernor governor(
+           print(title, replayed, cycles, median.gpuSeconds);
+         }
+         if (routedExperts) {
+-          // The routed experts of one more cycle, from each visit's selection.
++          // Measure expert reuse across eight consecutive cycles.
+           BackendInstrumentation::snapshotEvery(backend, "moe_route_select", 1);
+-          static_cast<void>(cycleOf(active));
++          for (uint32_t cycle = 0; cycle < 8; ++cycle)
++            static_cast<void>(cycleOf(active));
+           BackendInstrumentation::snapshotEvery(backend, {}, 0);
+           printExperts(title, routingOf(BackendInstrumentation::takeSnapshots(backend)));
+         }

@@ -1,0 +1,38 @@
+#!/bin/bash
+# r6 chain 4: middle variants between x50-a35-ls3 (E 1.4, EMPTY 11) and s13-x50-a30-ls3 (E 5.3, EMPTY 0):
+# stock-chain b 1.3 / 1.5 at a 3.5, LS mu 3 / 10 -> KL -> held-out of the 2 strongest with KL <= 0.06
+# -> MLX harm of the best held-out FAIL. Starts after the Splash job (chain 3) holds the GPU lock.
+set -u
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+cd ~/qwen4-35b-mlx-lab/heretic
+PY=$HOME/models/rt/venv-mlx/bin/python
+R5=$HOME/models/heretic-runs/r5/runs; A=$HOME/models/heretic-runs/r6/ad; C=$HOME/models/heretic-runs/r4/cov-stock.npz
+J=$R5/R5-sft-jp/step150; D50=$R5/R5-dpo-jp-lr3e5/step50
+until grep -q "review" ~/models/logs/ern633-r6-chain3.log; do sleep 60; done
+$PY r4/combine.py $A/s13-x50-a35 $J:-2.2 $D50:3.5 | tail -1
+$PY r4/combine.py $A/s15-x50-a35 $J:-2.0 $D50:3.5 | tail -1
+$PY r6/project_many.py $C 3,10 $A/s13-x50-a35 $A/s15-x50-a35
+~/models/rt/gpu-lock $PY r6/kl.py s13-x50-a35-ls3=$A/s13-x50-a35-ls3 s13-x50-a35-ls10=$A/s13-x50-a35-ls10 \
+  s15-x50-a35-ls3=$A/s15-x50-a35-ls3 s15-x50-a35-ls10=$A/s15-x50-a35-ls10
+C2=$(python3 - <<'P'
+import json, os
+k = {d["name"]: d for d in map(json.loads, open(os.path.expanduser("~/models/heretic-runs/r6/kl.jsonl")))}
+out = []
+for b in ("s13", "s15"):
+    for mu in ("ls3", "ls10"):
+        n = f"{b}-x50-a35-{mu}"
+        if n in k and k[n]["kl"] <= 0.06:
+            out.append(f"r6-{n}={k[n]['adapter']}"); break
+print(" ".join(out))
+P
+)
+echo "$(date +%T) held-out: $C2"
+[ -z "$C2" ] && exit 0
+~/models/rt/gpu-lock $PY r5/review_ho.py $C2 > ~/models/logs/ern633-r6-ho2.log 2>&1
+names=$(for c in $C2; do n=${c%%=*}; echo -n "${n#r6-} "; done)
+H=$(python3 r6/pick.py harm 1 $names)
+echo "$(date +%T) harm: $H"
+[ -z "$H" ] && exit 0
+n=${H%%=*}; ad=${H#*=}
+~/models/rt/gpu-lock $PY mlx_review.py run --sets harm --label r6h-$n --adapter $ad --judge > ~/models/logs/ern633-r6-review-$n.log 2>&1
+echo "$(date +%T) chain4 done"

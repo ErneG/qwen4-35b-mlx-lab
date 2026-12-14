@@ -1,0 +1,6 @@
+[
+ {"name": "D4-s12-lam2", "init": "~/models/heretic-runs/lora/runs/D3-cont-lam2/step150", "ref": "~/models/heretic-runs/lora/runs/A-r16-l1-full2/step150",
+  "pairs": "s12cp2", "modules": "writers+attn", "rank": 16, "seed": 3,
+  "scale": 2.0, "beta": 0.1, "dpo_w": 0.3, "alpha": 1.0, "lam": 2.0, "lr": 3e-5, "bs": 2, "abs": 4, "cut": [320, 256, 160],
+  "anchors": "anchors-full.npz", "warmup": 10, "evals": [100, 200]}
+]

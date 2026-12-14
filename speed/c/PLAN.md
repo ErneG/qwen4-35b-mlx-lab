@@ -1,0 +1,58 @@
+# Lane C experiment plan
+
+The target is 3,750 aggregate decode tokens per second at batch 384 or larger. At batch 384 this allows 102.4 ms per step. The best prior step took 307.5 ms. The mapped PLE repeat took 616.3 ms at its median. Its six windows ranged from 258 to 682 tokens per second. Keep these controls separate. The 650-request review has 1,380,342 output tokens. The longest 65 hold 38.87% of the tokens.
+
+| Experiment | Cost estimate before the run |
+|---|---|
+| Route to four experts per token | Cuts expert arithmetic from 2.01 to 1.00 GFLOP per token. At batch 384 a uniform router still touches 99.76% of the 256 experts, so it saves almost no weight traffic. Expect 0 to 40 ms per step. |
+| Prune each layer to 64 experts with four routes | A thinking-token census selects the experts. It caps routed weight reads at 8.5 GB per step, down from 34 GB. The bandwidth term falls by 57 ms at 449 GB/s. The reported 98 ms MoE block leaves about 41 ms on that estimate. |
+| Use a shared pool of 64 experts per layer per step | Rank experts by the sum of their stock top-eight gate mass across live rows. This has the same 57 ms bandwidth estimate as pruning. Routing must earn back the extra reduction and selection. Its pool can change between steps and it can retain experts that static pruning removes. |
+| Reuse routed output on the next token | Compute the routed branch on one decode step, then reuse it on the next. Compute the shared branch every step. The 31% MoE share puts the speedup ceiling at 1.18x if half the entire block is free. The stale routed outputs occupy about 60 MiB at batch 384. |
+| Pack the pruned experts into smaller tensors | A 64-expert checkpoint view removes about 25.5 GB from the resident weight set. A 32-expert view removes about 29.8 GB. The weight traffic floors are about 19 ms and 9 ms. Use ordinary routing over the compact tensors for prefill and decode. |
+| Join PLE after pruning and compress the state before merging rows | Pruning frees enough weight memory for the roughly 20 GB joined table. Packed state saves about 17 GiB at batch 384 before cache merge. The step may recover the gap between the mapped and joined baselines. Compare with the corresponding compact mapped configuration. |
+| Increase batch width with packed state | Batch 512 needs about 7.73 GiB of packed recurrence, down from 30 GiB in FP32. Holding the batch-384 step time fixed would give a 33% gain. The extra rows add compute and state traffic. At 448 GB/s, packed state alone adds about 9 ms over batch 384. |
+| Use the shared INT8 tensor kernel on expert groups | At batch 384 with four routes and 64 experts, the average group has 24 rows. The kernel pads to 64 rows. Useful throughput is at most 37.5% of the measured dense rate at that average. Compare with BF16 at the same tile shape. |
+| Compress the GDN state | FP16 cuts 120 to 60 MiB of traffic per output token. Packed 8-bit storage can cut it to about 31 MiB. At batch 384 and 448 GB/s, the 8-bit format can save about 80 ms versus FP32. That excludes quantization cost. Check an actual recurrent chain before an end-to-end run. |
+| Recover sparse MoE energy | Fit one scale per output channel on stock thinking activations. The diagonal least-squares fit can recover amplitude error only. Its elementwise work is 81,920 multiplies per output token. Look for lower KL before a larger distillation run. |
+| Batched speculation with the native MTP weights | BF16 contains a native one-layer drafter. A two-token verification can emit at most two tokens per row. If two-token verification costs 1.3x and the drafter 0.1x of a step, acceptance must exceed 40% to break even. Measure the installed verifier and its cache path. |
+| Refill freed slots and start long requests early | With length-aware refill the lower bound is the larger of 16,384 steps and total tokens divided by width. Test recorded lengths at full scale in the scheduler. Time real cache operations and model forwards on a scaled trace. The owner supplied output lengths only for replay. Future lengths are unknown at admission. |
+| Measure the cost of long histories | Ten QSA layers store about 22.5 KiB per cached token per row before padding and allocator reserve. Width 64 at 4,096 positions adds about 5.6 GiB. Width 16 at 16,384 positions adds the same size. Check latency at those shapes before pricing a full replay. |
+| Shorten long thinking | A 40% token cut in the longest 65 requests would save 15.55% of all output tokens before scheduling effects. Test concise thinking instructions and a forced close against stock answers. Record which answers the check marks correct, including missing answers. |
+
+Use the prior benchmark and the lane A mapped PLE loader. Check the shared lane A kernels where their shapes apply. Use the same eight-bit checkpoint on both sides. Take six timed windows per leg, bracket each change with control legs, keep pressure and thermal readings, and use the machine-wide lock. Measure KL on stock top-64 logits and check the first 128 tokens on the 100 local harmless_alpaca test prompts. Put all results in the speed ledger.
+
+## Prior evidence
+
+- ERN-649 joined PLE and FP32 GDN. Batch 384 reached 1,249 tokens per second. Batch 256 reached 1,152.
+- Lane C joined PLE. Batch 64 reached 527.1 tokens per second. Pressure stopped the batch 128 repeat.
+- Lane C mapped PLE. Batches 128, 256, and 384 reached 661.1, 883.1, and 623.1 tokens per second.
+- The batch 64 profile with barriers measured 69.6 ms for routed experts, 88.4 ms for all experts, 58.4 ms for GDN, and 33.5 ms for hyper-connections. The barriers increase the total.
+- At batch 64, FP16 GDN with glue fusion gave 609.1 tokens per second. Its control legs gave 564.9 and 563.2.
+
+## New measurements
+
+- The 64 retained experts hold 89.65% of stock top-eight gate mass on 16 train prompts and 32 thinking-on tokens each.
+- Batch 256 top-four routing gave 698.6 tokens per second. The controls gave 560.2 and 1,057.2. The control changed too much to attribute a gain.
+- The batch 256 static-mask leg gave 530.4 tokens per second. Its host stability check failed.
+- Sharing a 64-expert pool per step gave 792.3 tokens per second at batch 256. Its controls gave 1,086.7 and 1,163.2. Reject it in this form.
+- The batch 384 synthetic recurrence took 3.12 ms in FP32, 1.60 ms in FP16 and 1.05 ms in int8. The int8 state used 198 MiB across the batch. The output relative L2 error was 1.30% after 13 steps. Keep the end-to-end and quality runs separate.
+- The batch 384 int8 recurrence run reached 1,179.8 tokens per second. The controls gave 227.7 and 829.5. Swap grew by about 1 GiB in the second control. Do not use the pair to claim a speedup.
+- The complete length replay with short-context rates gives 2,270 seconds with refill at width 256 and 2,147 seconds when the prior review sets admission order. That calculation omits cache movement, prefill and long-context costs. Test the order on real forwards.
+- The full-trace model estimates a peak of 22.34 GiB of padded QSA data for previous-long-first refill at width 256. It estimates 90.19 GiB for fixed groups at the same width. These sizes exclude allocator slack and cache copies.
+- On the 100-prompt gate, stock fast decode had 0.02398 nats of top-64 KL and 3 exact prefixes. Packed int8 had 0.02735 and 3 exact prefixes. FP16 had 0.02370 and 4 exact prefixes. The four-route, static-pool and dynamic-pool variants gave 0.50640, 1.28911 and 0.86003 nats with no exact prefixes.
+- The shared INT8 register kernel gave 1.17 TOPS for the 64 by 2,048 by 1,024 tile. The BF16 controls gave 0.90 TFLOPS. With 24 useful expert rows, the INT8 useful rate is about 0.44 TOPS. Reject single-expert dispatch at this size.
+- The automatic MTP loader treated the local checkpoint model file as a full model. The probe now selects the native MTP tensor splitter directly.
+- Packing int8 state before row merge dropped peak active MLX memory to 44.9 GiB at batch 384 with all experts. The three mapped controls reached 1,154.9, 1,532.6 and 1,522.7 tokens per second.
+- The compact four-route model measured 1,373.0 tokens per second and 21.1 GiB. Its control medians bracket it. The channel-scale version reached 1,687.8 with control medians 1,532.6 and 1,522.7. Its six windows ranged from 1,593.8 to 1,790.3.
+- The scale fit reduced routed-output relative mean square error from 0.4305 to 0.1872 on the train traces. Held-out KL and visible answer checks are required.
+- Five paired scaled replay blocks cover all 650 trace rows. At width 32, the summed control and refill times were 132.7 and 107.4 seconds. The median paired cut was 19.2%. Computed tokens fell from 28,462 to 6,030 for 5,724 useful tokens. Refill spent 80.8 seconds in prefill and 9.2 seconds copying caches.
+- The concise prompt used 8,782 output tokens versus 10,486 for the control. The cap at 128 used 9,430. All three kept 10 of 10 math answers correct. The review judge marked 3 of 8 complete for the control and concise prompt, and 5 of 8 with the cap. The judge found 2 of 8 benign answer pairs equivalent for either change.
+- At width 16 and context 16,384, decode gave 272.6 tokens per second. The short controls gave 315.0 and 361.2. At width 64 and context 4,096, decode gave 456.5 with controls at 399.3 and 635.6. The width-64 controls drifted.
+- Applying the long-history cost per padded position and the scaled replay prefill time to the full trace gives a sensitivity estimate of 2,407 to 2,432 seconds at width 256. It excludes long-cache copies and assumes linear cost outside the measured shapes. The earlier Splash review took 3,572.2 seconds.
+- The native stateless head agreed with 75.8% of next-token predictions on 768 proposal checks. A proposal took 4.93 ms at batch 32. The complete verifier kept 1.72 tokens per row per round, but a round took 196.6 ms. The candidate reached 282.6 tokens per second against 485.1 and 471.6. Only 8 of 32 verified prefixes matched the fast greedy control. Reject this verifier.
+- At batch 512 with joined PLE and packed state, the compact model reached 2,184.3 tokens per second, with a six-window range of 2,065.5 to 2,499.0. Its full-expert controls reached 1,745.7 and 1,754.3. Peak active MLX memory fell from 68.1 to 44.5 GiB. Keep the speed result and check quality at the same width.
+- At batch 384 on 100 held-out prompts, the compact model gave 1.3501 nats of top-64 KL. Fitted scales lowered it to 1.0786. Both matched zero 128-token prefixes. The full-expert packed-state path gave 0.02849 nats and three exact prefixes. The scale fit reduces the loss and leaves a wide gap to stock.
+- Reusing the routed output on the next token gave 1,030.5 tokens per second at batch 256. Its controls gave 808.2 and 1,108.0. It gave 2.4208 nats of top-64 KL and zero exact prefixes. Reject stale expert output.
+- The 384-token thinking cap used 10,488 total tokens on the same 18 cases. The stock run used 10,486. The larger visible answers used the tokens saved in reasoning.
+- The full-expert int8 state path scored 10 of 10 on math and 4 of 8 on complete benign review answers. It used 10,275 output tokens. The compact model used 18,326 and scored zero on both checks. It returned 14 empty answers. The version with fitted scales used 18,432 tokens and returned 18 empty answers. Reject both compact versions for the review.
+- At batch 512 with joined PLE, the full-expert int8 state path gave 0.02727 nats of top-64 KL and 3 of 100 exact prefixes. Compact experts gave 1.34888 nats and zero matches. Both runs passed the host stability check. Both failed the lossless gate.

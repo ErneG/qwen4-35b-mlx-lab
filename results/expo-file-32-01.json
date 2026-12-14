@@ -1,0 +1,15 @@
+{
+  "batch": 32,
+  "steps": 16,
+  "pairs": 1,
+  "runs": [],
+  "deploy": false,
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "invalid": "Unaligned tensor"
+}

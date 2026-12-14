@@ -1,0 +1,19 @@
+Qwen4 35B MLX Lab
+
+The adapter modifies the Qwen team's Qwen4-35B-A3B model.
+The original Qwen4 model and the RadixArk DFlash2 draft are separate downloads.
+Both model cards identify Apache-2.0 as their license.
+The adapter and original research code use the Apache License, Version 2.0.
+
+long_context.txt is the unmodified docs/build.md from ggml-org/llama.cpp,
+revision 9b2d8001a3c9a1451e5de7cc480833801b8f4b82.
+Copyright (c) 2023-2026 The ggml authors. See third_party/llama.cpp.LICENSE.
+
+The source patches under speed/ modify the Apache-2.0 Splash engine
+(https://github.com/incoai/splash). They are experimental changes.
+MLX and mlx-vlm are external dependencies. See third_party/ for their licenses.
+The historical direction study used Oathburn, an external AGPL-3.0 dependency.
+Its source and weights are not bundled. See https://github.com/Oathbreaker-AI/oathburn.
+The benchmark format draws on the published UkisAI Benchmark_configs protocol.
+C-Eval data, other third-party datasets, and external benchmark harnesses
+are separate from this distribution. Their original terms apply.

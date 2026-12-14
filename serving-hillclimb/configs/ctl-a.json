@@ -1,0 +1,10 @@
+{
+  "name": "ctl-a",
+  "base_url": "http://127.0.0.1:8300",
+  "model": "Qwen/Qwen4-35B-A3B",
+  "concurrency": 4,
+  "prefill_lengths": [4096, 16384, 32768],
+  "extra_body": {"reasoning_effort": "off"},
+  "temperature": 0,
+  "require_ac": true
+}

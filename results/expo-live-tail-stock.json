@@ -1,0 +1,185 @@
+{
+  "batch": 8,
+  "steps": 16,
+  "pairs": 1,
+  "runs": [
+    {
+      "mode": "greedy",
+      "prefill_s": 2.70656500000041,
+      "seconds": 0.6895038757938892,
+      "tps": 185.6407258807963,
+      "saturated_tps": 185.78216094725562,
+      "peak_gib": 35.37415436189622,
+      "cycles": 16,
+      "retained": "e9cd2f63abd0e87a9928a5d46054544ddbc4eab8e3ee07cbab21099aad4fe9f9",
+      "ragged": 0,
+      "state": "a1cada85b7c5697f0d5c807a1582f0aa99334d701fd5e437ac295448fc1b308a",
+      "output": "889b9a357bbc5e5bb97f3d8c4632f2cd040b720f0663c4a5a2f6bba92e918faa",
+      "abort_checked": false,
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 0
+    },
+    {
+      "mode": "nax",
+      "prefill_s": 1.4961007910314947,
+      "seconds": 0.6592823329847306,
+      "tps": 194.1505082056621,
+      "saturated_tps": 209.65737990953664,
+      "peak_gib": 37.78356611914933,
+      "cycles": 9,
+      "retained": "768d2b55cfefdc8bc00faf871c77e0868e0e60f956d65b9289ba591dce6a115d",
+      "ragged": 7,
+      "state": "a1cada85b7c5697f0d5c807a1582f0aa99334d701fd5e437ac295448fc1b308a",
+      "output": "889b9a357bbc5e5bb97f3d8c4632f2cd040b720f0663c4a5a2f6bba92e918faa",
+      "abort_checked": true,
+      "lengths_by_round": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      ],
+      "skipped_last_draft": false,
+      "live_stats": {
+        "rounds": 1,
+        "calls": 40,
+        "skipped": 120,
+        "padded": 0
+      },
+      "expert_stats": {
+        "eligible": 40,
+        "calls": 400
+      },
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 0
+    }
+  ],
+  "deploy": false,
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": null,
+    "embedding": "mapped"
+  },
+  "short_tail": true,
+  "paired_experts": true,
+  "live_experts": true,
+  "cache_limit_mib": 128,
+  "names": [
+    "terminal/port",
+    "terminal/rename",
+    "terminal/sort",
+    "math-0",
+    "python-1",
+    "math-2",
+    "python-3",
+    "math-4"
+  ],
+  "inputs": "e930889ffa100ec164c505a98561b721e789736bc8079050a594e26cffb944d2",
+  "lengths": [
+    71,
+    57,
+    64,
+    79,
+    92,
+    79,
+    93,
+    79
+  ],
+  "first_prefill_length": 71,
+  "modes": [
+    "greedy",
+    "nax"
+  ],
+  "warmup": []
+}

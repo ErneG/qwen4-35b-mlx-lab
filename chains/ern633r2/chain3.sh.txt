@@ -1,0 +1,17 @@
+#!/bin/bash
+# ERN-633 round 2 chain 3: train sweep7 (A-r16-l1-full2 to step 150) -> MLX engine gate (stock, bwtet: 650 prompts + judge v2)
+set -u
+cd ~/qwen4-35b-mlx-lab
+PY=~/models/rt/venv-mlx/bin/python
+GL=~/models/rt/gpu-lock
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+L=~/models/logs
+halt() { [ -e ~/models/rt/pause ] && { echo "$(date +%T) halt"; exit 0; }; }
+echo "$(date +%T) train sweep7"
+$GL $PY heretic/lora_kl.py train --proxy all2 --sweep ~/models/heretic-runs/lora/sweep7.json >> $L/ern633-r2-sweep7.log 2>&1 || echo "train failed"
+for M in stock bwtet; do
+  halt
+  echo "$(date +%T) gate $M"
+  $GL $PY heretic/mlx_review.py run --label mlx-$M-think --edit $M --prior-label $M-think --judge >> $L/ern633-r2-gate-$M.log 2>&1 || echo "gate $M failed"
+done
+echo "$(date +%T) chain3 done"

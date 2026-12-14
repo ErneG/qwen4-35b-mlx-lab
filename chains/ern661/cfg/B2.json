@@ -1,0 +1,1 @@
+{"name":"B2","arm":"B","rollouts":"r2","init":"~/models/think-eff/runs/B1/step48","rank":8,"scale":2.0,"lr":5e-5,"lam":1.0,"abs":4,"per_step":2,"epochs":1,"beta":2.0,"q":0.9,"clip":3.0,"G":8,"ppo_clip":[0.2,0.28],"save_every":8,"warmup":2,"seed":1}

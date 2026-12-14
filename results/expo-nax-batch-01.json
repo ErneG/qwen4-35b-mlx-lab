@@ -1,0 +1,72 @@
+{
+  "batch": 8,
+  "steps": 16,
+  "pairs": 5,
+  "runs": [],
+  "deploy": false,
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "cache_limit_mib": 128,
+  "names": [
+    "terminal/port",
+    "terminal/rename",
+    "terminal/sort",
+    "math-0",
+    "python-1",
+    "math-2",
+    "python-3",
+    "math-4"
+  ],
+  "inputs": "e930889ffa100ec164c505a98561b721e789736bc8079050a594e26cffb944d2",
+  "lengths": [
+    71,
+    57,
+    64,
+    79,
+    92,
+    79,
+    93,
+    79
+  ],
+  "first_prefill_length": 71,
+  "modes": [
+    "greedy",
+    "nax"
+  ],
+  "warmup": [
+    {
+      "mode": "greedy",
+      "prefill_s": 12.85743608395569,
+      "seconds": 0.14113000000361353,
+      "tps": 113.3706511697749,
+      "saturated_tps": 113.46883996892518,
+      "peak_gib": 35.51486903242767,
+      "cycles": 2,
+      "retained": "64cbe474fae0d8f942e48fa4dfa16993c6e6a8797c50509ef843fcfcbb8e0c17",
+      "ragged": 0,
+      "state": "bbb0ceec5f2d2fd751cf8565dd89da8ad12dec8b2215c0a3d33d839be64834bd",
+      "output": "1ab6029fe4290aa9be79e3850124511f57b82980d150ffa13aff71f015c4e58a",
+      "abort_checked": false
+    },
+    {
+      "mode": "nax",
+      "prefill_s": 1.260387040907517,
+      "seconds": 0.15619454195257276,
+      "tps": 102.43635789052266,
+      "saturated_tps": 195.43178206693588,
+      "peak_gib": 37.8992169611156,
+      "cycles": 2,
+      "retained": "8998a0154b4a71a490a1efc20006ff9d59a26890522e981cdcc24cb85b7b0b48",
+      "ragged": 2,
+      "state": "bbb0ceec5f2d2fd751cf8565dd89da8ad12dec8b2215c0a3d33d839be64834bd",
+      "output": "1ab6029fe4290aa9be79e3850124511f57b82980d150ffa13aff71f015c4e58a",
+      "abort_checked": true
+    }
+  ],
+  "invalid": "pressure=2, MLX active=36.7 GiB"
+}

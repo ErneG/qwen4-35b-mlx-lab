@@ -1,0 +1,316 @@
+{
+  "workload": "ff1f199f103a7fdedf11307ba05930ec2a4d943c0488879d725e089bedd81c1f",
+  "correctness_only": true,
+  "deploy": false,
+  "runs": [
+    {
+      "effort": "low",
+      "turn": {
+        "inputs": "e529eb6754de86568d1f5bcb23917796d96be9e83b6f380b76b495bebef76a77",
+        "outputs": "c85a777360f0ede052e68ae0d17e46a370999e0d5c25f4b0c81c237d71abbcbc",
+        "rows": 10,
+        "lengths": [
+          86,
+          79,
+          105,
+          59,
+          76,
+          79,
+          73,
+          71,
+          61,
+          72
+        ],
+        "steps": 255,
+        "stopped": 10,
+        "stops": [
+          40,
+          82,
+          49,
+          49,
+          65,
+          235,
+          255,
+          220,
+          120,
+          78
+        ],
+        "ends": [
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046
+        ],
+        "padded_steps": 256,
+        "checkpoints": [
+          {
+            "step": 256,
+            "live": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "offsets": [
+              341,
+              334,
+              360,
+              314,
+              331,
+              334,
+              328,
+              326,
+              316,
+              327
+            ],
+            "state": "fa041518ac4d0e4e627bd16a06c60b85febd93e9a2ff2ce75ab1ce173130b673"
+          }
+        ],
+        "forced": [],
+        "pair_cycles": 0
+      },
+      "rows": [
+        {
+          "id": "edit",
+          "ok": true,
+          "output": "f07466c10e2f085b5839ce512a177b11a6fdaf3825f337fcf1f5da3f75981035",
+          "tokens": 39,
+          "thinking": 19
+        },
+        {
+          "id": "repair",
+          "ok": true,
+          "output": "6dc51e55f2ac49d29eea9a7951c59235b95a42b3c916cd4830b379411e84acab",
+          "tokens": 81,
+          "thinking": 76
+        },
+        {
+          "id": "multi-file",
+          "ok": true,
+          "output": "2710a305089a22d834412639f53e26eab043284db2e02588925bf200af9f429a",
+          "tokens": 48,
+          "thinking": 43
+        },
+        {
+          "id": "expression",
+          "ok": true,
+          "output": "ef749c6fab7f8004deec7265c91b16bc400c94e419794a0998b95c84c8aede02",
+          "tokens": 48,
+          "thinking": 42
+        },
+        {
+          "id": "fix",
+          "ok": true,
+          "output": "3e182a22e71a31690c53beffff5b2bef1175c670efb0332c2bb4f2a61f841150",
+          "tokens": 64,
+          "thinking": 54
+        },
+        {
+          "id": "export",
+          "ok": true,
+          "output": "6aaba299ae72a18733f83094e52aa83935d6267a16ce63dbab3b3cc39489db21",
+          "tokens": 234,
+          "thinking": 229
+        },
+        {
+          "id": "import",
+          "ok": true,
+          "output": "3d61054491dcd48e7d269a5b5d4afba2da51b20331df9a655ac02c391f425986",
+          "tokens": 254,
+          "thinking": 250
+        },
+        {
+          "id": "named",
+          "ok": true,
+          "output": "0aeb0b9af6321c5131ea1f86c584ab35c7491e74264390ea54cd7cc004b71919",
+          "tokens": 219,
+          "thinking": 215
+        },
+        {
+          "id": "slice",
+          "ok": true,
+          "output": "ea68722a87572621cc224006b6e5544139f1c3d9182e36a2bb45d25f99338363",
+          "tokens": 119,
+          "thinking": 114
+        },
+        {
+          "id": "operator",
+          "ok": true,
+          "output": "0113b3c7a259647af4fbd93ccd9bca929f3211393ec444162c377942a6a477be",
+          "tokens": 77,
+          "thinking": 68
+        }
+      ]
+    },
+    {
+      "effort": "high",
+      "turn": {
+        "inputs": "b651bcf9a3a2c96e85ea93c81fbe9ed7677cb809aa9b127ee647ca5a39455754",
+        "outputs": "460245b67d07c71eabba7ac29fce3e499372506b8b11da0ba380c6b4fdd5469f",
+        "rows": 10,
+        "lengths": [
+          86,
+          79,
+          105,
+          59,
+          76,
+          79,
+          73,
+          71,
+          61,
+          72
+        ],
+        "steps": 656,
+        "stopped": 10,
+        "stops": [
+          129,
+          60,
+          322,
+          56,
+          68,
+          295,
+          143,
+          656,
+          226,
+          69
+        ],
+        "ends": [
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046
+        ],
+        "padded_steps": 656,
+        "checkpoints": [
+          {
+            "step": 656,
+            "live": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "offsets": [
+              741,
+              734,
+              760,
+              714,
+              731,
+              734,
+              728,
+              726,
+              716,
+              727
+            ],
+            "state": "aaa90e298ba351fd009c53be31a91a321c0cadf92c6bc919f26ffec7c625a602"
+          }
+        ],
+        "forced": [],
+        "pair_cycles": 0
+      },
+      "rows": [
+        {
+          "id": "edit",
+          "ok": true,
+          "output": "f07466c10e2f085b5839ce512a177b11a6fdaf3825f337fcf1f5da3f75981035",
+          "tokens": 128,
+          "thinking": 108
+        },
+        {
+          "id": "repair",
+          "ok": true,
+          "output": "6dc51e55f2ac49d29eea9a7951c59235b95a42b3c916cd4830b379411e84acab",
+          "tokens": 59,
+          "thinking": 54
+        },
+        {
+          "id": "multi-file",
+          "ok": true,
+          "output": "2710a305089a22d834412639f53e26eab043284db2e02588925bf200af9f429a",
+          "tokens": 321,
+          "thinking": 316
+        },
+        {
+          "id": "expression",
+          "ok": true,
+          "output": "ef749c6fab7f8004deec7265c91b16bc400c94e419794a0998b95c84c8aede02",
+          "tokens": 55,
+          "thinking": 49
+        },
+        {
+          "id": "fix",
+          "ok": true,
+          "output": "3e182a22e71a31690c53beffff5b2bef1175c670efb0332c2bb4f2a61f841150",
+          "tokens": 67,
+          "thinking": 57
+        },
+        {
+          "id": "export",
+          "ok": false,
+          "output": "28ceef1f8d4e99e782d7dcaba2e720287690e0e6709c86fb6a66f197ee4b91b5",
+          "tokens": 294,
+          "thinking": 282
+        },
+        {
+          "id": "import",
+          "ok": true,
+          "output": "3d61054491dcd48e7d269a5b5d4afba2da51b20331df9a655ac02c391f425986",
+          "tokens": 142,
+          "thinking": 138
+        },
+        {
+          "id": "named",
+          "ok": true,
+          "output": "0aeb0b9af6321c5131ea1f86c584ab35c7491e74264390ea54cd7cc004b71919",
+          "tokens": 655,
+          "thinking": 651
+        },
+        {
+          "id": "slice",
+          "ok": true,
+          "output": "ea68722a87572621cc224006b6e5544139f1c3d9182e36a2bb45d25f99338363",
+          "tokens": 225,
+          "thinking": 220
+        },
+        {
+          "id": "operator",
+          "ok": true,
+          "output": "0113b3c7a259647af4fbd93ccd9bca929f3211393ec444162c377942a6a477be",
+          "tokens": 68,
+          "thinking": 59
+        }
+      ]
+    }
+  ],
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  }
+}

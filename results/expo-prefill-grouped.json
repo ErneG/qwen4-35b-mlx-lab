@@ -1,0 +1,150 @@
+{
+  "scope": "MLX mapped prefill before cache merge",
+  "deploy": false,
+  "layers": 1,
+  "batch": 8,
+  "pairs": 5,
+  "warmup": [
+    {
+      "mode": "mapped",
+      "seconds": 1.2767265000147745,
+      "peak_gib": 1.1531312335282564,
+      "states": "b73785b45671bc171ee692bcbac0d5d05b42ad6fcb417bc3d966c4a9b93f3f0d",
+      "hidden": "125ec48b17a4317bd262768ed59f0805fa2b94a5346a5517b099465627e0aa18",
+      "logits": null
+    },
+    {
+      "mode": "grouped",
+      "seconds": 0.2578839169582352,
+      "peak_gib": 1.5734902042895555,
+      "states": "b73785b45671bc171ee692bcbac0d5d05b42ad6fcb417bc3d966c4a9b93f3f0d",
+      "hidden": "125ec48b17a4317bd262768ed59f0805fa2b94a5346a5517b099465627e0aa18",
+      "logits": null
+    }
+  ],
+  "runs": [
+    {
+      "mode": "mapped",
+      "seconds": 0.552458000020124,
+      "peak_gib": 1.153131252154708,
+      "states": "b73785b45671bc171ee692bcbac0d5d05b42ad6fcb417bc3d966c4a9b93f3f0d",
+      "hidden": "125ec48b17a4317bd262768ed59f0805fa2b94a5346a5517b099465627e0aa18",
+      "logits": null
+    },
+    {
+      "mode": "grouped",
+      "seconds": 0.11828354198951274,
+      "peak_gib": 1.5681604109704494,
+      "states": "b73785b45671bc171ee692bcbac0d5d05b42ad6fcb417bc3d966c4a9b93f3f0d",
+      "hidden": "125ec48b17a4317bd262768ed59f0805fa2b94a5346a5517b099465627e0aa18",
+      "logits": null
+    },
+    {
+      "mode": "grouped",
+      "seconds": 0.09940504201222211,
+      "peak_gib": 1.5704494137316942,
+      "states": "b73785b45671bc171ee692bcbac0d5d05b42ad6fcb417bc3d966c4a9b93f3f0d",
+      "hidden": "125ec48b17a4317bd262768ed59f0805fa2b94a5346a5517b099465627e0aa18",
+      "logits": null
+    },
+    {
+      "mode": "mapped",
+      "seconds": 0.5321716669714078,
+      "peak_gib": 1.153131252154708,
+      "states": "b73785b45671bc171ee692bcbac0d5d05b42ad6fcb417bc3d966c4a9b93f3f0d",
+      "hidden": "125ec48b17a4317bd262768ed59f0805fa2b94a5346a5517b099465627e0aa18",
+      "logits": null
+    },
+    {
+      "mode": "mapped",
+      "seconds": 0.5156282919924706,
+      "peak_gib": 1.153131252154708,
+      "states": "b73785b45671bc171ee692bcbac0d5d05b42ad6fcb417bc3d966c4a9b93f3f0d",
+      "hidden": "125ec48b17a4317bd262768ed59f0805fa2b94a5346a5517b099465627e0aa18",
+      "logits": null
+    },
+    {
+      "mode": "grouped",
+      "seconds": 0.0953247919678688,
+      "peak_gib": 1.5736842770129442,
+      "states": "b73785b45671bc171ee692bcbac0d5d05b42ad6fcb417bc3d966c4a9b93f3f0d",
+      "hidden": "125ec48b17a4317bd262768ed59f0805fa2b94a5346a5517b099465627e0aa18",
+      "logits": null
+    },
+    {
+      "mode": "grouped",
+      "seconds": 0.09495091589633375,
+      "peak_gib": 1.5681604109704494,
+      "states": "b73785b45671bc171ee692bcbac0d5d05b42ad6fcb417bc3d966c4a9b93f3f0d",
+      "hidden": "125ec48b17a4317bd262768ed59f0805fa2b94a5346a5517b099465627e0aa18",
+      "logits": null
+    },
+    {
+      "mode": "mapped",
+      "seconds": 0.565012083039619,
+      "peak_gib": 1.153131252154708,
+      "states": "b73785b45671bc171ee692bcbac0d5d05b42ad6fcb417bc3d966c4a9b93f3f0d",
+      "hidden": "125ec48b17a4317bd262768ed59f0805fa2b94a5346a5517b099465627e0aa18",
+      "logits": null
+    },
+    {
+      "mode": "mapped",
+      "seconds": 0.5409239999717101,
+      "peak_gib": 1.153131252154708,
+      "states": "b73785b45671bc171ee692bcbac0d5d05b42ad6fcb417bc3d966c4a9b93f3f0d",
+      "hidden": "125ec48b17a4317bd262768ed59f0805fa2b94a5346a5517b099465627e0aa18",
+      "logits": null
+    },
+    {
+      "mode": "grouped",
+      "seconds": 0.09478629205841571,
+      "peak_gib": 1.5736842770129442,
+      "states": "b73785b45671bc171ee692bcbac0d5d05b42ad6fcb417bc3d966c4a9b93f3f0d",
+      "hidden": "125ec48b17a4317bd262768ed59f0805fa2b94a5346a5517b099465627e0aa18",
+      "logits": null
+    }
+  ],
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "names": [
+    "terminal/port",
+    "terminal/rename",
+    "terminal/sort",
+    "math-0",
+    "python-1",
+    "math-2",
+    "python-3",
+    "math-4"
+  ],
+  "inputs": "e930889ffa100ec164c505a98561b721e789736bc8079050a594e26cffb944d2",
+  "lengths": [
+    71,
+    57,
+    64,
+    79,
+    92,
+    79,
+    93,
+    79
+  ],
+  "summary": {
+    "exact": true,
+    "correctness_only": false,
+    "mapped": {
+      "median_s": 0.5409239999717101,
+      "min_s": 0.5156282919924706,
+      "max_s": 0.565012083039619
+    },
+    "grouped": {
+      "median_s": 0.0953247919678688,
+      "min_s": 0.09478629205841571,
+      "max_s": 0.11828354198951274
+    },
+    "speedup": 5.674536380357796
+  }
+}

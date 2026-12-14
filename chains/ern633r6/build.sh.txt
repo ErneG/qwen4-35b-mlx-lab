@@ -1,0 +1,30 @@
+#!/bin/bash
+# r6 build v2: ExPO combos on the round 5 path (CPU), then LS mu 3 / mu 10 renorm projection in one process
+# (r6/project_many.py: one cov load, M cached per point). v1 used r4/project.py per adapter (~5 min each).
+set -u
+cd ~/qwen4-35b-mlx-lab/heretic
+PY=$HOME/models/rt/venv-mlx/bin/python
+R5=$HOME/models/heretic-runs/r5/runs; A=$HOME/models/heretic-runs/r6/ad; C=$HOME/models/heretic-runs/r4/cov-stock.npz
+J=$R5/R5-sft-jp/step150; D50=$R5/R5-dpo-jp-lr3e5/step50; D100=$R5/R5-dpo-jp-lr3e5/step100
+names=()
+mk() { n=$1; shift; names+=($A/$n); [ -f $A/$n/adapter_model.safetensors ] || $PY r4/combine.py $A/$n "$@" | tail -1; }
+mk d50 $D50:1
+# equivalence check vs r4/project.py output d50-ls3
+mkdir -p $A/d50chk && cp $A/d50/* $A/d50chk/
+mk d100 $D100:1
+for a in 2.5 3.0 3.5 2.0 1.5; do t=${a/./}; mk x50-a$t $J:$(echo "1-$a" | bc) $D50:$a; done
+for a in 2.5 3.0 2.0 1.5; do t=${a/./}; mk x100-a$t $J:$(echo "1-$a" | bc) $D100:$a; done
+# stock -> jp -> dpo chain: dW = b*J + a*(D - J) = (b - a) J + a D
+mk s13-x50-a25 $J:-1.2 $D50:2.5
+mk s15-x50-a25 $J:-1.0 $D50:2.5
+mk s13-x50-a30 $J:-1.7 $D50:3.0
+$PY r6/project_many.py $C 3 $A/d50chk
+$PY - <<P
+from safetensors.numpy import load_file
+import numpy as np
+a=load_file("$A/d50-ls3/adapter_model.safetensors"); b=load_file("$A/d50chk-ls3/adapter_model.safetensors")
+print("equiv max rel diff", max(float(np.abs(a[k]-b[k]).max()/(np.abs(a[k]).max()+1e-12)) for k in a))
+P
+rm -rf $A/d50chk $A/d50chk-ls3
+$PY r6/project_many.py $C 3,10 "${names[@]}"
+echo "$(date +%T) build done"

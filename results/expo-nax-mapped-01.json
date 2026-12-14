@@ -1,0 +1,83 @@
+{
+  "batch": 8,
+  "steps": 16,
+  "pairs": 1,
+  "runs": [
+    {
+      "mode": "greedy",
+      "prefill_s": 21.342638208996505,
+      "seconds": 5.861882499186322,
+      "tps": 21.835988697789055,
+      "saturated_tps": 21.837644465871936,
+      "peak_gib": 23.02169417310506,
+      "cycles": 16,
+      "retained": "e9cd2f63abd0e87a9928a5d46054544ddbc4eab8e3ee07cbab21099aad4fe9f9",
+      "ragged": 0,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 0
+    },
+    {
+      "mode": "nax",
+      "prefill_s": 7.103483416023664,
+      "seconds": 5.498020457918756,
+      "tps": 23.281106532741727,
+      "saturated_tps": 27.739710771595206,
+      "peak_gib": 25.17921835090965,
+      "cycles": 10,
+      "retained": "cf533ee5394aa5cee06497d32f301666fbcc7838edab6a88d36cb4ab2a8f8c37",
+      "ragged": 8,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": true,
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 0
+    }
+  ],
+  "deploy": false,
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "mapped_experts": 16,
+  "correctness_only": true,
+  "cache_limit_mib": 128,
+  "names": [
+    "terminal/port",
+    "terminal/rename",
+    "terminal/sort",
+    "math-0",
+    "python-1",
+    "math-2",
+    "python-3",
+    "math-4"
+  ],
+  "inputs": "e930889ffa100ec164c505a98561b721e789736bc8079050a594e26cffb944d2",
+  "lengths": [
+    71,
+    57,
+    64,
+    79,
+    92,
+    79,
+    93,
+    79
+  ],
+  "first_prefill_length": 71,
+  "modes": [
+    "greedy",
+    "nax"
+  ],
+  "warmup": []
+}

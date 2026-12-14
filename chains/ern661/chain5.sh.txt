@@ -1,0 +1,7 @@
+#!/bin/bash
+# ERN-661 chain 5: eval B1 step48 (end of epoch 1; epoch 2 diverged and was stopped at step 74), then speed check.
+cd ~/qwen4-35b-mlx-lab/think-eff
+PY=~/models/rt/venv-mlx/bin/python; L=~/models/rt/gpu-lock; T=~/models/think-eff
+for s in 0 1 2; do [ -e ~/models/rt/pause ] && exit 0; $L $PY te.py eval --name B1s48-m8 --adapter $T/runs/B1/step48 --merge --seeds $s; done
+$L $PY te.py speed --adapters A1=$T/runs/A1/step47,B1s48=$T/runs/B1/step48
+echo CHAIN5 DONE

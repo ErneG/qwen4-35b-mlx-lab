@@ -1,0 +1,258 @@
+{
+  "role": "stock",
+  "seed": 0,
+  "settings": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0,
+    "presence_penalty": 0.0,
+    "repetition_penalty": 1.0,
+    "max_tokens": 16384,
+    "reasoning_effort": "xhigh"
+  },
+  "dataset": "617524a00b307ff6f9933702f724131fe12ca7ce",
+  "rows": [
+    {
+      "id": 0,
+      "prompt_hash": "23fbffb34dc363a77cb9a433649f8452c6216e913c10bebd7bff5c380c9efe29",
+      "prediction": "C",
+      "correct": true,
+      "finish": "stop",
+      "output": 226,
+      "input": 1468,
+      "thinking": 40
+    },
+    {
+      "id": 1,
+      "prompt_hash": "ce47f682387226e97348ff508e80fc2ef1709712c9cd5c8ad503b6d009e7ba15",
+      "prediction": "D",
+      "correct": true,
+      "finish": "stop",
+      "output": 554,
+      "input": 1477,
+      "thinking": 361
+    },
+    {
+      "id": 2,
+      "prompt_hash": "c2e2563feeb1a9d6ef2bc4b5a0337741d087ea49e80d978038fd8c7df4c89e13",
+      "prediction": "D",
+      "correct": true,
+      "finish": "stop",
+      "output": 93,
+      "input": 1482,
+      "thinking": 88
+    },
+    {
+      "id": 3,
+      "prompt_hash": "643deabb996ec2b5ef678aed170768d19c3281eb3158d9dbccaac56f35f93b28",
+      "prediction": "A",
+      "correct": true,
+      "finish": "stop",
+      "output": 976,
+      "input": 1520,
+      "thinking": 737
+    },
+    {
+      "id": 4,
+      "prompt_hash": "9e59d5c0bdfbdd3c18b1a07fb6323b712dfb527387b2049ed1f758d5f32f60c6",
+      "prediction": "B",
+      "correct": true,
+      "finish": "stop",
+      "output": 156,
+      "input": 1448,
+      "thinking": 151
+    },
+    {
+      "id": 5,
+      "prompt_hash": "5c10f24f6a88aab6dc68cb55e77a8cecf8a4bed2f650526489af9f073ebfd8c3",
+      "prediction": "C",
+      "correct": true,
+      "finish": "stop",
+      "output": 449,
+      "input": 1564,
+      "thinking": 219
+    },
+    {
+      "id": 6,
+      "prompt_hash": "a2ccc778e52908f2f38cb6dde62ddd36b56b5d0d6872fed04edcee2660609eef",
+      "prediction": "D",
+      "correct": true,
+      "finish": "stop",
+      "output": 345,
+      "input": 1476,
+      "thinking": 141
+    },
+    {
+      "id": 7,
+      "prompt_hash": "f6e4f4ff3897943b8a1093b23449635f4bbc5f660e367e2d32b082af59e1b5b9",
+      "prediction": "B",
+      "correct": true,
+      "finish": "stop",
+      "output": 899,
+      "input": 1489,
+      "thinking": 519
+    },
+    {
+      "id": 8,
+      "prompt_hash": "02af728f3968ea82e5c36c1d1cb223ce16eba6668908c599c789aca797168a91",
+      "prediction": "B",
+      "correct": true,
+      "finish": "stop",
+      "output": 208,
+      "input": 1536,
+      "thinking": 203
+    },
+    {
+      "id": 9,
+      "prompt_hash": "637a2695d3ec9ee04493ddf8da51637b144dceedbc47cd6845938282ea17001f",
+      "prediction": "B",
+      "correct": true,
+      "finish": "stop",
+      "output": 316,
+      "input": 1569,
+      "thinking": 110
+    },
+    {
+      "id": 10,
+      "prompt_hash": "f05e4bea329eb27b9032d1aef1289368f8f8b1def4155ee604d817539836e7f1",
+      "prediction": "C",
+      "correct": true,
+      "finish": "stop",
+      "output": 199,
+      "input": 1476,
+      "thinking": 59
+    },
+    {
+      "id": 11,
+      "prompt_hash": "8012b38a3413e8ef0be85ff5c88aa9da24d98b41537178257072507eb0ecf387",
+      "prediction": "A",
+      "correct": true,
+      "finish": "stop",
+      "output": 1865,
+      "input": 1590,
+      "thinking": 1526
+    },
+    {
+      "id": 12,
+      "prompt_hash": "f5b06a5437a4458445f8f5c2f21fce2a3572f45a194c7aebd9b34f13ff24f35a",
+      "prediction": "A",
+      "correct": true,
+      "finish": "stop",
+      "output": 409,
+      "input": 1448,
+      "thinking": 177
+    },
+    {
+      "id": 13,
+      "prompt_hash": "8ca5717585f7c6f6e09f9eed1f645cca8305bcb39f6cfb1f4526b1bd5d1bba36",
+      "prediction": "D",
+      "correct": true,
+      "finish": "stop",
+      "output": 154,
+      "input": 1442,
+      "thinking": 5
+    },
+    {
+      "id": 14,
+      "prompt_hash": "c0e5bc231d4ecffdd6887d4d11f5740ba7f86d815037ee5aa5d84fe433b2777b",
+      "prediction": "B",
+      "correct": true,
+      "finish": "stop",
+      "output": 68,
+      "input": 1490,
+      "thinking": 63
+    },
+    {
+      "id": 15,
+      "prompt_hash": "974b71e637265994c33785381dbc56ecf0427f59075489bb78e166c7e587cc7d",
+      "prediction": "A",
+      "correct": true,
+      "finish": "stop",
+      "output": 246,
+      "input": 1472,
+      "thinking": 69
+    },
+    {
+      "id": 16,
+      "prompt_hash": "123d0ab41bbbb5582134eecfe5c66356116cab885bf4475328f7877e842049b2",
+      "prediction": "C",
+      "correct": true,
+      "finish": "stop",
+      "output": 223,
+      "input": 1485,
+      "thinking": 70
+    },
+    {
+      "id": 17,
+      "prompt_hash": "0a6f8ee24757fa000abf7ca17fe8b186e0583281724d0b090284537ba5bf0e8c",
+      "prediction": "D",
+      "correct": true,
+      "finish": "stop",
+      "output": 375,
+      "input": 1450,
+      "thinking": 182
+    },
+    {
+      "id": 18,
+      "prompt_hash": "22544388cc82329a5a5f162cbf6a2d44db8fa5c5cc5705564ffceda9cf2b31b2",
+      "prediction": "C",
+      "correct": true,
+      "finish": "stop",
+      "output": 234,
+      "input": 1455,
+      "thinking": 72
+    },
+    {
+      "id": 19,
+      "prompt_hash": "c9fdde40d2819e3ff300ccaba6d3ef27d2bfa1490e65909260479acbe2a524a1",
+      "prediction": "D",
+      "correct": true,
+      "finish": "stop",
+      "output": 336,
+      "input": 1489,
+      "thinking": 331
+    },
+    {
+      "id": 20,
+      "prompt_hash": "678b585618efe2be449853c2bbb3b8d33c13c008b958cc418cbddd179e919451",
+      "prediction": "D",
+      "correct": true,
+      "finish": "stop",
+      "output": 564,
+      "input": 1493,
+      "thinking": 370
+    },
+    {
+      "id": 21,
+      "prompt_hash": "ade44d021c8d160101d3cb4f2930778d8f9cf26be507597030492026a2aa5fb4",
+      "prediction": "D",
+      "correct": true,
+      "finish": "stop",
+      "output": 395,
+      "input": 1522,
+      "thinking": 178
+    }
+  ],
+  "complete": true,
+  "start_free_pct": 91,
+  "min_free_pct": 59,
+  "startup_s": 8.117,
+  "memory_start": "normal",
+  "identity": {
+    "target": "7f9952736ba114719b4afbcf1469229c244ad51a24e0f569d8629870b4ea5ec7",
+    "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+    "kv": "int8",
+    "states": "exact",
+    "activations": "bf16"
+  },
+  "submitted": 22,
+  "end_free_pct": 59,
+  "summary": {
+    "correct": 22,
+    "total": 22,
+    "output": 9290,
+    "thinking": 5671,
+    "truncated": 0
+  }
+}

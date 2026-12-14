@@ -1,0 +1,8 @@
+#!/bin/bash
+# ERN-661 r2 chain 2: after chain 1, long-path smoke again (fixed: infer vs long only).
+cd ~/qwen4-35b-mlx-lab/think-eff
+PY=~/models/rt/venv-mlx/bin/python; L=~/models/rt/gpu-lock
+until /usr/bin/grep -q "CHAIN1 DONE" ~/models/logs/ern661r2-chain1.log; do sleep 20; done
+[ -e ~/models/rt/pause ] && exit 0
+$L $PY te2.py smoke --check 3000 --tokens 2000,3072,4096
+echo CHAIN2 DONE

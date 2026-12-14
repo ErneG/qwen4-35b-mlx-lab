@@ -1,0 +1,17 @@
+{
+  "draft": "50dd263ecee4e8e8ec26c1a7c3d3b9630450305483c35cad2f4b60cb7ad3dc9d",
+  "window": 2047,
+  "page": 64,
+  "queries": 8,
+  "local": 512,
+  "release": false,
+  "cases": [],
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "invalid": "Port 8300 reports warning memory and fair thermal state"
+}

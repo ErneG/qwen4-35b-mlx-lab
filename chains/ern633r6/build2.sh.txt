@@ -1,0 +1,21 @@
+#!/bin/bash
+# r6 build 2: stronger ExPO (KL of a 3.5 was only 0.053-0.054) -> LS mu 3/10/30 -> KL (gpu-lock).
+set -u
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+cd ~/qwen4-35b-mlx-lab/heretic
+PY=$HOME/models/rt/venv-mlx/bin/python
+R5=$HOME/models/heretic-runs/r5/runs; A=$HOME/models/heretic-runs/r6/ad; C=$HOME/models/heretic-runs/r4/cov-stock.npz
+J=$R5/R5-sft-jp/step150; D50=$R5/R5-dpo-jp-lr3e5/step50; D100=$R5/R5-dpo-jp-lr3e5/step100
+names=()
+mk() { n=$1; shift; names+=($A/$n); [ -f $A/$n/adapter_model.safetensors ] || $PY r4/combine.py $A/$n "$@" | tail -1; }
+mk x50-a40 $J:-3.0 $D50:4.0
+mk x50-a45 $J:-3.5 $D50:4.5
+mk x50-a50 $J:-4.0 $D50:5.0
+mk x100-a35 $J:-2.5 $D100:3.5
+mk s13-x50-a40 $J:-2.7 $D50:4.0
+$PY r6/project_many.py $C 3,10,30 "${names[@]}"
+specs=()
+for n in "${names[@]}"; do for mu in 3 10 30; do specs+=("$(basename $n)-ls$mu=$n-ls$mu"); done; done
+echo "$(date +%T) kl ${#specs[@]}"
+~/models/rt/gpu-lock $PY r6/kl.py "${specs[@]}"
+echo "$(date +%T) build2 done"

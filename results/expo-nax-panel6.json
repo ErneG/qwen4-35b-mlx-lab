@@ -1,0 +1,18 @@
+{
+  "suite": "6",
+  "fixture": null,
+  "correctness_only": true,
+  "deploy": false,
+  "paired_experts": true,
+  "singleton_greedy": true,
+  "runs": [],
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "panel_sha256": "af76b9b5e614f2dfa60bca2c40e68c91c6e60bb2803ef73d96aa009f9fddb007",
+  "invalid": "Port 8300 reports normal memory and fair thermal state"
+}

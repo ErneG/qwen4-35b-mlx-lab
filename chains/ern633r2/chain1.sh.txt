@@ -1,0 +1,15 @@
+#!/bin/bash
+# ERN-633 round 2 GPU chain 1: loop-metric calibration -> full anchors -> full on-policy targets (serial, one GPU job)
+set -u
+cd ~/qwen4-35b-mlx-lab
+PY=~/models/rt/venv-mlx/bin/python
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+L=~/models/logs
+OP2=~/models/heretic-runs/lora/runs/A-r16-l1-onpol2/step150
+$PY heretic/lora_kl.py evalset --names stock,bwtet,onpol2-150=$OP2 > $L/ern633-r2-evalset-cal.log 2>&1 || { echo evalset failed; exit 1; }
+[ -e ~/models/rt/pause ] && exit 0
+$PY heretic/lora_kl.py anchors --full --n 384 --batch 128 --max-gen 2048 > $L/ern633-r2-anchors-full.log 2>&1 || { echo anchors failed; exit 1; }
+[ -e ~/models/rt/pause ] && exit 0
+$PY heretic/lora_kl.py targets --full --source t44 --adapter $OP2 --samples 2 --temp 0.7 --top-k 20 --max-gen 3072 \
+  --batch 128 --tag full-op2 > $L/ern633-r2-targets-full.log 2>&1 || { echo targets failed; exit 1; }
+echo chain1 done

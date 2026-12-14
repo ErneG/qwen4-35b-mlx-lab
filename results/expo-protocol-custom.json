@@ -1,0 +1,17 @@
+{
+  "mode": "both",
+  "stock": false,
+  "nax": false,
+  "paced": false,
+  "deploy": false,
+  "correctness_only": true,
+  "runs": [],
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "invalid": "ImportError"
+}

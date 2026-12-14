@@ -1,0 +1,217 @@
+{
+  "batch": 8,
+  "steps": 16,
+  "pairs": 1,
+  "runs": [
+    {
+      "mode": "greedy",
+      "prefill_s": 6.387540584080853,
+      "seconds": 0.9863116650376469,
+      "tps": 129.77642315029735,
+      "saturated_tps": 129.86311928351435,
+      "peak_gib": 35.51466309186071,
+      "cycles": 16,
+      "retained": "e9cd2f63abd0e87a9928a5d46054544ddbc4eab8e3ee07cbab21099aad4fe9f9",
+      "ragged": 0,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 0
+    },
+    {
+      "mode": "nax",
+      "prefill_s": 1.2329298330005258,
+      "seconds": 1.2305589992320165,
+      "tps": 104.01776759983385,
+      "saturated_tps": 185.44852466670602,
+      "peak_gib": 37.89905046019703,
+      "cycles": 10,
+      "retained": "cf533ee5394aa5cee06497d32f301666fbcc7838edab6a88d36cb4ab2a8f8c37",
+      "ragged": 8,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": true,
+      "lengths_by_round": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "bounded_stats": {
+        "group_size": 2,
+        "flushes": 2,
+        "groups": 29,
+        "output_calls": 120,
+        "midstream_abort_after": 1,
+        "fused_calls": 242,
+        "fused_groups": 121,
+        "queued_pairs": 81,
+        "waits": 41,
+        "live_calls": 60,
+        "skipped_positions": 600
+      },
+      "live_stats": {
+        "rounds": 2,
+        "calls": 80,
+        "skipped": 800,
+        "padded": 0,
+        "unit": "positions"
+      },
+      "expert_stats": {
+        "eligible": 40,
+        "calls": 481
+      },
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 0
+    }
+  ],
+  "deploy": false,
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "bounded_state": true,
+  "correctness_only": true,
+  "fused_bounded": true,
+  "queue_state": true,
+  "live_state": true,
+  "invalidate_decode_padding": true,
+  "split_all": true,
+  "paired_experts": true,
+  "live_experts": true,
+  "live_positions": true,
+  "cache_limit_mib": 128,
+  "names": [
+    "terminal/port",
+    "terminal/rename",
+    "terminal/sort",
+    "math-0",
+    "python-1",
+    "math-2",
+    "python-3",
+    "math-4"
+  ],
+  "inputs": "e930889ffa100ec164c505a98561b721e789736bc8079050a594e26cffb944d2",
+  "lengths": [
+    71,
+    57,
+    64,
+    79,
+    92,
+    79,
+    93,
+    79
+  ],
+  "first_prefill_length": 71,
+  "modes": [
+    "greedy",
+    "nax"
+  ],
+  "warmup": []
+}

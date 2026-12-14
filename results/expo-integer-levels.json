@@ -1,0 +1,2531 @@
+{
+  "suites": [
+    6,
+    5,
+    7,
+    8
+  ],
+  "correctness_only": true,
+  "deploy": false,
+  "paced": true,
+  "runs": [
+    {
+      "suite": 6,
+      "workload": "bcb9fb213d52cc11937f0c4b8d1b6c072a67505b66abd46c0be830d7e1bf5b11",
+      "effort": "xhigh",
+      "rows": [
+        {
+          "id": "math-0",
+          "ok": true,
+          "finish": "stop",
+          "text": "28",
+          "tokens": 40,
+          "thinking": 37
+        },
+        {
+          "id": "python-1",
+          "ok": true,
+          "finish": "stop",
+          "text": "147",
+          "tokens": 212,
+          "thinking": 208
+        },
+        {
+          "id": "math-2",
+          "ok": true,
+          "finish": "stop",
+          "text": "249",
+          "tokens": 42,
+          "thinking": 38
+        },
+        {
+          "id": "python-3",
+          "ok": false,
+          "finish": "stop",
+          "text": "234",
+          "tokens": 85,
+          "thinking": 81
+        },
+        {
+          "id": "math-4",
+          "ok": true,
+          "finish": "stop",
+          "text": "25",
+          "tokens": 38,
+          "thinking": 35
+        },
+        {
+          "id": "python-5",
+          "ok": true,
+          "finish": "stop",
+          "text": "410",
+          "tokens": 195,
+          "thinking": 191
+        },
+        {
+          "id": "math-6",
+          "ok": true,
+          "finish": "stop",
+          "text": "18",
+          "tokens": 38,
+          "thinking": 35
+        },
+        {
+          "id": "python-7",
+          "ok": true,
+          "finish": "stop",
+          "text": "234",
+          "tokens": 222,
+          "thinking": 218
+        },
+        {
+          "id": "math-8",
+          "ok": true,
+          "finish": "stop",
+          "text": "58",
+          "tokens": 40,
+          "thinking": 37
+        },
+        {
+          "id": "python-9",
+          "ok": true,
+          "finish": "stop",
+          "text": "758",
+          "tokens": 223,
+          "thinking": 219
+        },
+        {
+          "id": "math-10",
+          "ok": true,
+          "finish": "stop",
+          "text": "101",
+          "tokens": 42,
+          "thinking": 38
+        },
+        {
+          "id": "python-11",
+          "ok": true,
+          "finish": "stop",
+          "text": "168",
+          "tokens": 135,
+          "thinking": 131
+        }
+      ],
+      "turn": {
+        "inputs": "2a90eff896e5700813392fdf9f16b08fa8bf4cdf7319e0d1170269a3dc560b3b",
+        "outputs": "a76894b1ddaf054273f114227855b4e8f6a39280858f1a47f85a1e22c2b59fbe",
+        "rows": 12,
+        "lengths": [
+          93,
+          106,
+          93,
+          107,
+          93,
+          106,
+          93,
+          108,
+          93,
+          107,
+          93,
+          107
+        ],
+        "steps": 224,
+        "stopped": 12,
+        "stops": [
+          41,
+          213,
+          43,
+          86,
+          39,
+          196,
+          39,
+          223,
+          41,
+          224,
+          43,
+          136
+        ],
+        "ends": [
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046
+        ],
+        "padded_steps": 224,
+        "checkpoints": [
+          {
+            "step": 64,
+            "live": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "offsets": [
+              156,
+              169,
+              156,
+              170,
+              156,
+              169,
+              156,
+              171,
+              156,
+              170,
+              156,
+              170
+            ],
+            "state": "94d2dd20217336252c476653613dec198fb8797d617535c8760d06ec15d97359"
+          },
+          {
+            "step": 96,
+            "live": [
+              1,
+              3,
+              5,
+              7,
+              9,
+              11
+            ],
+            "offsets": [
+              201,
+              202,
+              201,
+              203,
+              202,
+              202
+            ],
+            "state": "cae6a25f515949f28503cf9a916d2c32f628aead0c46eaf943309e5cfd950c03"
+          },
+          {
+            "step": 160,
+            "live": [
+              1,
+              5,
+              7,
+              9,
+              11
+            ],
+            "offsets": [
+              265,
+              265,
+              267,
+              266,
+              266
+            ],
+            "state": "9de87c199e01132cdc992aedb1cbdef38c38aebbba758181dc1a8d65ec5e97b9"
+          },
+          {
+            "step": 224,
+            "live": [
+              1,
+              5,
+              7,
+              9
+            ],
+            "offsets": [
+              329,
+              329,
+              331,
+              330
+            ],
+            "state": "653773d0d8f0849862fdc12b8dd03b977279441aa29611ccc5da6eec0a12d8ed"
+          }
+        ],
+        "forced": [],
+        "pair_cycles": 0
+      }
+    },
+    {
+      "suite": 6,
+      "workload": "bcb9fb213d52cc11937f0c4b8d1b6c072a67505b66abd46c0be830d7e1bf5b11",
+      "effort": "high",
+      "rows": [
+        {
+          "id": "math-0",
+          "ok": true,
+          "finish": "stop",
+          "text": "28",
+          "tokens": 40,
+          "thinking": 37
+        },
+        {
+          "id": "python-1",
+          "ok": true,
+          "finish": "stop",
+          "text": "147",
+          "tokens": 188,
+          "thinking": 184
+        },
+        {
+          "id": "math-2",
+          "ok": true,
+          "finish": "stop",
+          "text": "249",
+          "tokens": 43,
+          "thinking": 39
+        },
+        {
+          "id": "python-3",
+          "ok": false,
+          "finish": "stop",
+          "text": "234",
+          "tokens": 85,
+          "thinking": 81
+        },
+        {
+          "id": "math-4",
+          "ok": true,
+          "finish": "stop",
+          "text": "25",
+          "tokens": 36,
+          "thinking": 33
+        },
+        {
+          "id": "python-5",
+          "ok": true,
+          "finish": "stop",
+          "text": "410",
+          "tokens": 174,
+          "thinking": 170
+        },
+        {
+          "id": "math-6",
+          "ok": true,
+          "finish": "stop",
+          "text": "18",
+          "tokens": 38,
+          "thinking": 35
+        },
+        {
+          "id": "python-7",
+          "ok": true,
+          "finish": "stop",
+          "text": "234",
+          "tokens": 184,
+          "thinking": 180
+        },
+        {
+          "id": "math-8",
+          "ok": true,
+          "finish": "stop",
+          "text": "58",
+          "tokens": 38,
+          "thinking": 35
+        },
+        {
+          "id": "python-9",
+          "ok": true,
+          "finish": "stop",
+          "text": "758",
+          "tokens": 201,
+          "thinking": 197
+        },
+        {
+          "id": "math-10",
+          "ok": true,
+          "finish": "stop",
+          "text": "101",
+          "tokens": 42,
+          "thinking": 38
+        },
+        {
+          "id": "python-11",
+          "ok": true,
+          "finish": "stop",
+          "text": "168",
+          "tokens": 116,
+          "thinking": 112
+        }
+      ],
+      "turn": {
+        "inputs": "c84e1bdf160bdb730c2b4521dc57b773c9664829374e63b5e166a26549e72507",
+        "outputs": "ed696d66619df47e764b66f588f76f2068f8599a1722fb8777bab7c79adb4d8b",
+        "rows": 12,
+        "lengths": [
+          92,
+          105,
+          92,
+          106,
+          92,
+          105,
+          92,
+          107,
+          92,
+          106,
+          92,
+          106
+        ],
+        "steps": 202,
+        "stopped": 12,
+        "stops": [
+          41,
+          189,
+          44,
+          86,
+          37,
+          175,
+          39,
+          185,
+          39,
+          202,
+          43,
+          117
+        ],
+        "ends": [
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046
+        ],
+        "padded_steps": 208,
+        "checkpoints": [
+          {
+            "step": 64,
+            "live": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "offsets": [
+              155,
+              168,
+              155,
+              169,
+              155,
+              168,
+              155,
+              170,
+              155,
+              169,
+              155,
+              169
+            ],
+            "state": "669f8df16319dd35eb9c887bc814cc5df7ed7ec7c8fa2672782082ba0966a884"
+          },
+          {
+            "step": 96,
+            "live": [
+              1,
+              3,
+              5,
+              7,
+              9,
+              11
+            ],
+            "offsets": [
+              200,
+              201,
+              200,
+              202,
+              201,
+              201
+            ],
+            "state": "1192544567566fd08daaa6042326597c58b5b1f24fc3df0f7971255e2ab08519"
+          },
+          {
+            "step": 128,
+            "live": [
+              1,
+              5,
+              7,
+              9,
+              11
+            ],
+            "offsets": [
+              232,
+              232,
+              234,
+              233,
+              233
+            ],
+            "state": "e2d75318ffb4343b2afbd6e83eb557c49997d69be4bcc67752924bacb1dd2519"
+          },
+          {
+            "step": 192,
+            "live": [
+              1,
+              5,
+              7,
+              9
+            ],
+            "offsets": [
+              296,
+              296,
+              298,
+              297
+            ],
+            "state": "73296676c11393983cc4f99a9b33e73ae308198573d89a2e6492fe669e3d9fbb"
+          },
+          {
+            "step": 208,
+            "live": [
+              9
+            ],
+            "offsets": [
+              313
+            ],
+            "state": "109f2fc6a95028ef20691b5eb1c88f9c940ae63fe2778dc768cde5603de4bd84"
+          }
+        ],
+        "forced": [],
+        "pair_cycles": 0
+      }
+    },
+    {
+      "suite": 6,
+      "workload": "bcb9fb213d52cc11937f0c4b8d1b6c072a67505b66abd46c0be830d7e1bf5b11",
+      "effort": "low",
+      "rows": [
+        {
+          "id": "math-0",
+          "ok": true,
+          "finish": "stop",
+          "text": "28",
+          "tokens": 38,
+          "thinking": 35
+        },
+        {
+          "id": "python-1",
+          "ok": true,
+          "finish": "stop",
+          "text": "147",
+          "tokens": 126,
+          "thinking": 122
+        },
+        {
+          "id": "math-2",
+          "ok": true,
+          "finish": "stop",
+          "text": "249",
+          "tokens": 40,
+          "thinking": 36
+        },
+        {
+          "id": "python-3",
+          "ok": false,
+          "finish": "stop",
+          "text": "234",
+          "tokens": 51,
+          "thinking": 47
+        },
+        {
+          "id": "math-4",
+          "ok": true,
+          "finish": "stop",
+          "text": "25",
+          "tokens": 36,
+          "thinking": 33
+        },
+        {
+          "id": "python-5",
+          "ok": true,
+          "finish": "stop",
+          "text": "410",
+          "tokens": 129,
+          "thinking": 125
+        },
+        {
+          "id": "math-6",
+          "ok": true,
+          "finish": "stop",
+          "text": "18",
+          "tokens": 35,
+          "thinking": 32
+        },
+        {
+          "id": "python-7",
+          "ok": true,
+          "finish": "stop",
+          "text": "234",
+          "tokens": 135,
+          "thinking": 131
+        },
+        {
+          "id": "math-8",
+          "ok": true,
+          "finish": "stop",
+          "text": "58",
+          "tokens": 38,
+          "thinking": 35
+        },
+        {
+          "id": "python-9",
+          "ok": true,
+          "finish": "stop",
+          "text": "758",
+          "tokens": 137,
+          "thinking": 133
+        },
+        {
+          "id": "math-10",
+          "ok": true,
+          "finish": "stop",
+          "text": "101",
+          "tokens": 40,
+          "thinking": 36
+        },
+        {
+          "id": "python-11",
+          "ok": true,
+          "finish": "stop",
+          "text": "168",
+          "tokens": 70,
+          "thinking": 66
+        }
+      ],
+      "turn": {
+        "inputs": "67866e58036e6e318316c87a87378cc0bb448d8237603ee9edc5a7c36c374f27",
+        "outputs": "44ae1ea776eb0597a9125dfb9b9071224d537c13bb2aa307ff40ab863afad9ab",
+        "rows": 12,
+        "lengths": [
+          92,
+          105,
+          92,
+          106,
+          92,
+          105,
+          92,
+          107,
+          92,
+          106,
+          92,
+          106
+        ],
+        "steps": 138,
+        "stopped": 12,
+        "stops": [
+          39,
+          127,
+          41,
+          52,
+          37,
+          130,
+          36,
+          136,
+          39,
+          138,
+          41,
+          71
+        ],
+        "ends": [
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046
+        ],
+        "padded_steps": 144,
+        "checkpoints": [
+          {
+            "step": 64,
+            "live": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "offsets": [
+              155,
+              168,
+              155,
+              169,
+              155,
+              168,
+              155,
+              170,
+              155,
+              169,
+              155,
+              169
+            ],
+            "state": "99a580b360113a833374b73ac8ad8a1c6b98f7bba5435007bf7f06e052147562"
+          },
+          {
+            "step": 96,
+            "live": [
+              1,
+              5,
+              7,
+              9,
+              11
+            ],
+            "offsets": [
+              200,
+              200,
+              202,
+              201,
+              201
+            ],
+            "state": "2636ad393f389dafc61e8f06fbecde217dbcee464b5b41b0345769b8f901500b"
+          },
+          {
+            "step": 128,
+            "live": [
+              1,
+              5,
+              7,
+              9
+            ],
+            "offsets": [
+              232,
+              232,
+              234,
+              233
+            ],
+            "state": "730e22eeab8f9f5f73efe6dd2c7bb3fadc09f10f08d2ee2935001ed6bc4ee556"
+          },
+          {
+            "step": 144,
+            "live": [
+              5,
+              7,
+              9
+            ],
+            "offsets": [
+              248,
+              250,
+              249
+            ],
+            "state": "294c47127c1eeff13928d74d9fb2b353369134f4b5e6f99429b4963b2708679d"
+          }
+        ],
+        "forced": [],
+        "pair_cycles": 0
+      }
+    },
+    {
+      "suite": 5,
+      "workload": "6930ae8e2c9045d998b99a2b142c4ba5621bd6814ee164e2b3dc0a8be1343682",
+      "effort": "xhigh",
+      "rows": [
+        {
+          "id": "math-0",
+          "ok": true,
+          "finish": "stop",
+          "text": "144",
+          "tokens": 41,
+          "thinking": 37
+        },
+        {
+          "id": "python-1",
+          "ok": true,
+          "finish": "stop",
+          "text": "487",
+          "tokens": 60,
+          "thinking": 56
+        },
+        {
+          "id": "math-2",
+          "ok": true,
+          "finish": "stop",
+          "text": "20",
+          "tokens": 40,
+          "thinking": 37
+        },
+        {
+          "id": "python-3",
+          "ok": true,
+          "finish": "stop",
+          "text": "818",
+          "tokens": 276,
+          "thinking": 272
+        },
+        {
+          "id": "math-4",
+          "ok": true,
+          "finish": "stop",
+          "text": "114",
+          "tokens": 42,
+          "thinking": 38
+        },
+        {
+          "id": "python-5",
+          "ok": true,
+          "finish": "stop",
+          "text": "738",
+          "tokens": 206,
+          "thinking": 202
+        },
+        {
+          "id": "math-6",
+          "ok": true,
+          "finish": "stop",
+          "text": "55",
+          "tokens": 40,
+          "thinking": 37
+        },
+        {
+          "id": "python-7",
+          "ok": true,
+          "finish": "stop",
+          "text": "516",
+          "tokens": 225,
+          "thinking": 221
+        },
+        {
+          "id": "math-8",
+          "ok": true,
+          "finish": "stop",
+          "text": "48",
+          "tokens": 38,
+          "thinking": 35
+        },
+        {
+          "id": "python-9",
+          "ok": true,
+          "finish": "stop",
+          "text": "432",
+          "tokens": 208,
+          "thinking": 204
+        },
+        {
+          "id": "math-10",
+          "ok": true,
+          "finish": "stop",
+          "text": "45",
+          "tokens": 40,
+          "thinking": 37
+        },
+        {
+          "id": "python-11",
+          "ok": true,
+          "finish": "stop",
+          "text": "74",
+          "tokens": 166,
+          "thinking": 163
+        }
+      ],
+      "turn": {
+        "inputs": "1498711f6f832d255a4d951857ce86e369533c22607f9e97345ed1ee8cf11f62",
+        "outputs": "cd2b21039488f656d2a70c3cdb14b71e0945f40be4af17b187b88d4620e82cc6",
+        "rows": 12,
+        "lengths": [
+          92,
+          109,
+          93,
+          108,
+          93,
+          106,
+          93,
+          107,
+          93,
+          107,
+          93,
+          106
+        ],
+        "steps": 277,
+        "stopped": 12,
+        "stops": [
+          42,
+          61,
+          41,
+          277,
+          43,
+          207,
+          41,
+          226,
+          39,
+          209,
+          41,
+          167
+        ],
+        "ends": [
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046
+        ],
+        "padded_steps": 288,
+        "checkpoints": [
+          {
+            "step": 64,
+            "live": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "offsets": [
+              155,
+              172,
+              156,
+              171,
+              156,
+              169,
+              156,
+              170,
+              156,
+              170,
+              156,
+              169
+            ],
+            "state": "f5b11e1826130aa3195595e47f522ad15e40c9173d8415300d857340355bcd58"
+          },
+          {
+            "step": 192,
+            "live": [
+              3,
+              5,
+              7,
+              9,
+              11
+            ],
+            "offsets": [
+              299,
+              297,
+              298,
+              298,
+              297
+            ],
+            "state": "dc613298cb70889931e71fc28cbd2a24a3e71a34a9f71412565478e4b39fca9b"
+          },
+          {
+            "step": 224,
+            "live": [
+              3,
+              5,
+              7,
+              9
+            ],
+            "offsets": [
+              331,
+              329,
+              330,
+              330
+            ],
+            "state": "9e694d6fe4d2c4742cca7f1f798948008c00428cdcbb5fe52918f2764b4e2bab"
+          },
+          {
+            "step": 256,
+            "live": [
+              3,
+              7
+            ],
+            "offsets": [
+              363,
+              362
+            ],
+            "state": "5a18b35a494f6a56202237e84801bf5285b2cfa1ab2cbea5d0166009bea001a9"
+          },
+          {
+            "step": 288,
+            "live": [
+              3
+            ],
+            "offsets": [
+              395
+            ],
+            "state": "faba56ff924f033156c85acecacfffc5994fd2a5c3c56990ada190246ff7486c"
+          }
+        ],
+        "forced": [],
+        "pair_cycles": 0
+      }
+    },
+    {
+      "suite": 5,
+      "workload": "6930ae8e2c9045d998b99a2b142c4ba5621bd6814ee164e2b3dc0a8be1343682",
+      "effort": "high",
+      "rows": [
+        {
+          "id": "math-0",
+          "ok": true,
+          "finish": "stop",
+          "text": "144",
+          "tokens": 41,
+          "thinking": 37
+        },
+        {
+          "id": "python-1",
+          "ok": true,
+          "finish": "stop",
+          "text": "487",
+          "tokens": 60,
+          "thinking": 56
+        },
+        {
+          "id": "math-2",
+          "ok": true,
+          "finish": "stop",
+          "text": "20",
+          "tokens": 41,
+          "thinking": 38
+        },
+        {
+          "id": "python-3",
+          "ok": true,
+          "finish": "stop",
+          "text": "818",
+          "tokens": 267,
+          "thinking": 263
+        },
+        {
+          "id": "math-4",
+          "ok": true,
+          "finish": "stop",
+          "text": "114",
+          "tokens": 42,
+          "thinking": 38
+        },
+        {
+          "id": "python-5",
+          "ok": true,
+          "finish": "stop",
+          "text": "738",
+          "tokens": 206,
+          "thinking": 202
+        },
+        {
+          "id": "math-6",
+          "ok": true,
+          "finish": "stop",
+          "text": "55",
+          "tokens": 40,
+          "thinking": 37
+        },
+        {
+          "id": "python-7",
+          "ok": true,
+          "finish": "stop",
+          "text": "516",
+          "tokens": 225,
+          "thinking": 221
+        },
+        {
+          "id": "math-8",
+          "ok": true,
+          "finish": "stop",
+          "text": "48",
+          "tokens": 37,
+          "thinking": 34
+        },
+        {
+          "id": "python-9",
+          "ok": true,
+          "finish": "stop",
+          "text": "432",
+          "tokens": 208,
+          "thinking": 204
+        },
+        {
+          "id": "math-10",
+          "ok": true,
+          "finish": "stop",
+          "text": "45",
+          "tokens": 40,
+          "thinking": 37
+        },
+        {
+          "id": "python-11",
+          "ok": true,
+          "finish": "stop",
+          "text": "74",
+          "tokens": 166,
+          "thinking": 163
+        }
+      ],
+      "turn": {
+        "inputs": "ebf45096c32dcb1d0e9baac33dc357d4021412143b2a1dc7b91db4b4a80a52d3",
+        "outputs": "6f835eff0eb7089148c33497b1a7c2fa44c2418b9995dad866cee91c92d2c01d",
+        "rows": 12,
+        "lengths": [
+          91,
+          108,
+          92,
+          107,
+          92,
+          105,
+          92,
+          106,
+          92,
+          106,
+          92,
+          105
+        ],
+        "steps": 268,
+        "stopped": 12,
+        "stops": [
+          42,
+          61,
+          42,
+          268,
+          43,
+          207,
+          41,
+          226,
+          38,
+          209,
+          41,
+          167
+        ],
+        "ends": [
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046
+        ],
+        "padded_steps": 272,
+        "checkpoints": [
+          {
+            "step": 64,
+            "live": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "offsets": [
+              154,
+              171,
+              155,
+              170,
+              155,
+              168,
+              155,
+              169,
+              155,
+              169,
+              155,
+              168
+            ],
+            "state": "088b2a122870ae56ce2637f9122b92df3e8c767d9898596db2fece850a254139"
+          },
+          {
+            "step": 192,
+            "live": [
+              3,
+              5,
+              7,
+              9,
+              11
+            ],
+            "offsets": [
+              298,
+              296,
+              297,
+              297,
+              296
+            ],
+            "state": "f7317b7dd6397b1c4b007b289b927dfad07f1b9bab05b34b21aeeacbf613c008"
+          },
+          {
+            "step": 224,
+            "live": [
+              3,
+              5,
+              7,
+              9
+            ],
+            "offsets": [
+              330,
+              328,
+              329,
+              329
+            ],
+            "state": "b2af0546bf985a5e8de25323486cc6a4ae244be121ec9b1169820b3798e1be3d"
+          },
+          {
+            "step": 256,
+            "live": [
+              3,
+              7
+            ],
+            "offsets": [
+              362,
+              361
+            ],
+            "state": "e10e268f3f3b3312995a0eb47d9ee7c104366f24c2819e7eefd45368191f35ca"
+          },
+          {
+            "step": 272,
+            "live": [
+              3
+            ],
+            "offsets": [
+              378
+            ],
+            "state": "3d15d1620de72da9c637c38bc131a063df40efb2c85755ba9af8a00a4cb95f63"
+          }
+        ],
+        "forced": [],
+        "pair_cycles": 0
+      }
+    },
+    {
+      "suite": 5,
+      "workload": "6930ae8e2c9045d998b99a2b142c4ba5621bd6814ee164e2b3dc0a8be1343682",
+      "effort": "low",
+      "rows": [
+        {
+          "id": "math-0",
+          "ok": true,
+          "finish": "stop",
+          "text": "144",
+          "tokens": 39,
+          "thinking": 35
+        },
+        {
+          "id": "python-1",
+          "ok": true,
+          "finish": "stop",
+          "text": "487",
+          "tokens": 48,
+          "thinking": 44
+        },
+        {
+          "id": "math-2",
+          "ok": true,
+          "finish": "stop",
+          "text": "20",
+          "tokens": 34,
+          "thinking": 31
+        },
+        {
+          "id": "python-3",
+          "ok": true,
+          "finish": "stop",
+          "text": "818",
+          "tokens": 172,
+          "thinking": 168
+        },
+        {
+          "id": "math-4",
+          "ok": true,
+          "finish": "stop",
+          "text": "114",
+          "tokens": 40,
+          "thinking": 36
+        },
+        {
+          "id": "python-5",
+          "ok": true,
+          "finish": "stop",
+          "text": "738",
+          "tokens": 122,
+          "thinking": 118
+        },
+        {
+          "id": "math-6",
+          "ok": true,
+          "finish": "stop",
+          "text": "55",
+          "tokens": 37,
+          "thinking": 34
+        },
+        {
+          "id": "python-7",
+          "ok": true,
+          "finish": "stop",
+          "text": "516",
+          "tokens": 123,
+          "thinking": 119
+        },
+        {
+          "id": "math-8",
+          "ok": true,
+          "finish": "stop",
+          "text": "48",
+          "tokens": 28,
+          "thinking": 25
+        },
+        {
+          "id": "python-9",
+          "ok": true,
+          "finish": "stop",
+          "text": "432",
+          "tokens": 154,
+          "thinking": 150
+        },
+        {
+          "id": "math-10",
+          "ok": true,
+          "finish": "stop",
+          "text": "45",
+          "tokens": 29,
+          "thinking": 26
+        },
+        {
+          "id": "python-11",
+          "ok": true,
+          "finish": "stop",
+          "text": "74",
+          "tokens": 110,
+          "thinking": 107
+        }
+      ],
+      "turn": {
+        "inputs": "e1773728fba1168002245266bac0c08a203ae17c9694c96075d05932b979e35b",
+        "outputs": "98a3c048d4cb7078c20c6fa90e7430aa2dc42e7d8975a13d8a1dbdec674de0bc",
+        "rows": 12,
+        "lengths": [
+          91,
+          108,
+          92,
+          107,
+          92,
+          105,
+          92,
+          106,
+          92,
+          106,
+          92,
+          105
+        ],
+        "steps": 173,
+        "stopped": 12,
+        "stops": [
+          40,
+          49,
+          35,
+          173,
+          41,
+          123,
+          38,
+          124,
+          29,
+          155,
+          30,
+          111
+        ],
+        "ends": [
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046
+        ],
+        "padded_steps": 176,
+        "checkpoints": [
+          {
+            "step": 32,
+            "live": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "offsets": [
+              122,
+              139,
+              123,
+              138,
+              123,
+              136,
+              123,
+              137,
+              123,
+              137,
+              123,
+              136
+            ],
+            "state": "4a38ea2d0b1107b7ef7ea50dbb0ad85d9a99717c4977e4fa2495325a6ce722df"
+          },
+          {
+            "step": 64,
+            "live": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9,
+              11
+            ],
+            "offsets": [
+              154,
+              171,
+              155,
+              170,
+              155,
+              168,
+              155,
+              169,
+              169,
+              168
+            ],
+            "state": "50737e746065baa3bf8e3e2fcf4b530699c108f059dccf4db318c7c976e29d00"
+          },
+          {
+            "step": 128,
+            "live": [
+              3,
+              5,
+              7,
+              9,
+              11
+            ],
+            "offsets": [
+              234,
+              232,
+              233,
+              233,
+              232
+            ],
+            "state": "291b3f8a9b81daa68b1c1ac4f576fd526b6927c69d2db03d863d9bb76dbcc59e"
+          },
+          {
+            "step": 160,
+            "live": [
+              3,
+              9
+            ],
+            "offsets": [
+              266,
+              265
+            ],
+            "state": "556d2a79a87aa615db41e6b9161a7f80aaa265fba85f8f690ffd62a85285940c"
+          },
+          {
+            "step": 176,
+            "live": [
+              3
+            ],
+            "offsets": [
+              282
+            ],
+            "state": "4f0ef5e2b814c92fe4d74aeb2581a5bbb109ccb8ffab896e7c1641a00e4012b2"
+          }
+        ],
+        "forced": [],
+        "pair_cycles": 0
+      }
+    },
+    {
+      "suite": 7,
+      "workload": "ce53a0b60919f14f7ef32c1ec16a9b636e4500cce06c65d1279130af78a553a0",
+      "effort": "xhigh",
+      "rows": [
+        {
+          "id": "math-0",
+          "ok": true,
+          "finish": "stop",
+          "text": "242",
+          "tokens": 42,
+          "thinking": 38
+        },
+        {
+          "id": "python-1",
+          "ok": true,
+          "finish": "stop",
+          "text": "301",
+          "tokens": 81,
+          "thinking": 77
+        },
+        {
+          "id": "math-2",
+          "ok": true,
+          "finish": "stop",
+          "text": "105",
+          "tokens": 42,
+          "thinking": 38
+        },
+        {
+          "id": "python-3",
+          "ok": true,
+          "finish": "stop",
+          "text": "1176",
+          "tokens": 207,
+          "thinking": 202
+        },
+        {
+          "id": "math-4",
+          "ok": true,
+          "finish": "stop",
+          "text": "92",
+          "tokens": 40,
+          "thinking": 37
+        },
+        {
+          "id": "python-5",
+          "ok": true,
+          "finish": "stop",
+          "text": "126",
+          "tokens": 96,
+          "thinking": 92
+        },
+        {
+          "id": "math-6",
+          "ok": true,
+          "finish": "stop",
+          "text": "180",
+          "tokens": 42,
+          "thinking": 38
+        },
+        {
+          "id": "python-7",
+          "ok": true,
+          "finish": "stop",
+          "text": "404",
+          "tokens": 204,
+          "thinking": 200
+        },
+        {
+          "id": "math-8",
+          "ok": true,
+          "finish": "stop",
+          "text": "88",
+          "tokens": 41,
+          "thinking": 38
+        },
+        {
+          "id": "python-9",
+          "ok": true,
+          "finish": "stop",
+          "text": "536",
+          "tokens": 105,
+          "thinking": 101
+        },
+        {
+          "id": "math-10",
+          "ok": true,
+          "finish": "stop",
+          "text": "122",
+          "tokens": 43,
+          "thinking": 39
+        },
+        {
+          "id": "python-11",
+          "ok": true,
+          "finish": "stop",
+          "text": "972",
+          "tokens": 178,
+          "thinking": 174
+        }
+      ],
+      "turn": {
+        "inputs": "75305c47c8c5c2ff8764a8f9aeb498c09b93622b63740718b6923c945c5e70a3",
+        "outputs": "73f0d9ef73e86f618abb22aa20cf13ed3cee2539d69bdf7898e223a99e55c865",
+        "rows": 12,
+        "lengths": [
+          93,
+          107,
+          93,
+          109,
+          93,
+          107,
+          93,
+          106,
+          93,
+          108,
+          93,
+          109
+        ],
+        "steps": 208,
+        "stopped": 12,
+        "stops": [
+          43,
+          82,
+          43,
+          208,
+          41,
+          97,
+          43,
+          205,
+          42,
+          106,
+          44,
+          179
+        ],
+        "ends": [
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046
+        ],
+        "padded_steps": 208,
+        "checkpoints": [
+          {
+            "step": 64,
+            "live": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "offsets": [
+              156,
+              170,
+              156,
+              172,
+              156,
+              170,
+              156,
+              169,
+              156,
+              171,
+              156,
+              172
+            ],
+            "state": "0cf9c44dd1c6bca6aeeb796bdbb91528fe9334ccd2e6d83954a0ba1a8fe067c6"
+          },
+          {
+            "step": 96,
+            "live": [
+              1,
+              3,
+              5,
+              7,
+              9,
+              11
+            ],
+            "offsets": [
+              202,
+              204,
+              202,
+              201,
+              203,
+              204
+            ],
+            "state": "e8e8f999f1da4605a8f426e238fca65c681916429c1951c51b41ff772a7c8bd8"
+          },
+          {
+            "step": 128,
+            "live": [
+              3,
+              5,
+              7,
+              9,
+              11
+            ],
+            "offsets": [
+              236,
+              234,
+              233,
+              235,
+              236
+            ],
+            "state": "c0871562e3933022bdf1443623572b28c14eb3830866d9a6c037751891e57478"
+          },
+          {
+            "step": 192,
+            "live": [
+              3,
+              7,
+              11
+            ],
+            "offsets": [
+              300,
+              297,
+              300
+            ],
+            "state": "559ccb199c3e0e377705884de72acdb2e39161194975ed13cb3d0d9071c1cb14"
+          },
+          {
+            "step": 208,
+            "live": [
+              3,
+              7
+            ],
+            "offsets": [
+              316,
+              313
+            ],
+            "state": "c65399158ea44214592f58b12e4514dba0488e1bb5fbd8fc5221d5202a796649"
+          }
+        ],
+        "forced": [],
+        "pair_cycles": 0
+      }
+    },
+    {
+      "suite": 7,
+      "workload": "ce53a0b60919f14f7ef32c1ec16a9b636e4500cce06c65d1279130af78a553a0",
+      "effort": "high",
+      "rows": [
+        {
+          "id": "math-0",
+          "ok": true,
+          "finish": "stop",
+          "text": "242",
+          "tokens": 42,
+          "thinking": 38
+        },
+        {
+          "id": "python-1",
+          "ok": true,
+          "finish": "stop",
+          "text": "301",
+          "tokens": 81,
+          "thinking": 77
+        },
+        {
+          "id": "math-2",
+          "ok": true,
+          "finish": "stop",
+          "text": "105",
+          "tokens": 40,
+          "thinking": 36
+        },
+        {
+          "id": "python-3",
+          "ok": true,
+          "finish": "stop",
+          "text": "1176",
+          "tokens": 191,
+          "thinking": 186
+        },
+        {
+          "id": "math-4",
+          "ok": true,
+          "finish": "stop",
+          "text": "92",
+          "tokens": 40,
+          "thinking": 37
+        },
+        {
+          "id": "python-5",
+          "ok": true,
+          "finish": "stop",
+          "text": "126",
+          "tokens": 51,
+          "thinking": 47
+        },
+        {
+          "id": "math-6",
+          "ok": true,
+          "finish": "stop",
+          "text": "180",
+          "tokens": 42,
+          "thinking": 38
+        },
+        {
+          "id": "python-7",
+          "ok": true,
+          "finish": "stop",
+          "text": "404",
+          "tokens": 176,
+          "thinking": 172
+        },
+        {
+          "id": "math-8",
+          "ok": true,
+          "finish": "stop",
+          "text": "88",
+          "tokens": 38,
+          "thinking": 35
+        },
+        {
+          "id": "python-9",
+          "ok": true,
+          "finish": "stop",
+          "text": "536",
+          "tokens": 102,
+          "thinking": 98
+        },
+        {
+          "id": "math-10",
+          "ok": true,
+          "finish": "stop",
+          "text": "122",
+          "tokens": 43,
+          "thinking": 39
+        },
+        {
+          "id": "python-11",
+          "ok": true,
+          "finish": "stop",
+          "text": "972",
+          "tokens": 148,
+          "thinking": 144
+        }
+      ],
+      "turn": {
+        "inputs": "f5461624fae82d0032894ab598a3fdf9074373897374698628dd4013dfd664c6",
+        "outputs": "111e3b1d8560d4a6f04aae812dd29ad70e270c9013e2e5baba5dcf169503644f",
+        "rows": 12,
+        "lengths": [
+          92,
+          106,
+          92,
+          108,
+          92,
+          106,
+          92,
+          105,
+          92,
+          107,
+          92,
+          108
+        ],
+        "steps": 192,
+        "stopped": 12,
+        "stops": [
+          43,
+          82,
+          41,
+          192,
+          41,
+          52,
+          43,
+          177,
+          39,
+          103,
+          44,
+          149
+        ],
+        "ends": [
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046
+        ],
+        "padded_steps": 192,
+        "checkpoints": [
+          {
+            "step": 64,
+            "live": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "offsets": [
+              155,
+              169,
+              155,
+              171,
+              155,
+              169,
+              155,
+              168,
+              155,
+              170,
+              155,
+              171
+            ],
+            "state": "6e9957b294ee29b919bf97a9bc6d51d83d7a677eaaaf0308c5934214cc77ea23"
+          },
+          {
+            "step": 96,
+            "live": [
+              1,
+              3,
+              7,
+              9,
+              11
+            ],
+            "offsets": [
+              201,
+              203,
+              200,
+              202,
+              203
+            ],
+            "state": "b03badba01717baf6cde60d2b47942819028020048adeaa4c65ba1a18d75b5f9"
+          },
+          {
+            "step": 128,
+            "live": [
+              3,
+              7,
+              9,
+              11
+            ],
+            "offsets": [
+              235,
+              232,
+              234,
+              235
+            ],
+            "state": "5de14cf1b1e636cd5931aa8fb4d7e9beada2f2c8f6d643e6d8d2da16644d7f6f"
+          },
+          {
+            "step": 160,
+            "live": [
+              3,
+              7,
+              11
+            ],
+            "offsets": [
+              267,
+              264,
+              267
+            ],
+            "state": "860289237b6c3f3390408d0d758f5e3d2a5af4aa4be0f33f4ea1e3d044a2c528"
+          },
+          {
+            "step": 192,
+            "live": [
+              3,
+              7
+            ],
+            "offsets": [
+              299,
+              296
+            ],
+            "state": "8a7b4084f5e61f8ae176c94b4e02655ce7fd3d2c927278709a0f0206f685d6cc"
+          }
+        ],
+        "forced": [],
+        "pair_cycles": 0
+      }
+    },
+    {
+      "suite": 7,
+      "workload": "ce53a0b60919f14f7ef32c1ec16a9b636e4500cce06c65d1279130af78a553a0",
+      "effort": "low",
+      "rows": [
+        {
+          "id": "math-0",
+          "ok": true,
+          "finish": "stop",
+          "text": "242",
+          "tokens": 40,
+          "thinking": 36
+        },
+        {
+          "id": "python-1",
+          "ok": true,
+          "finish": "stop",
+          "text": "301",
+          "tokens": 143,
+          "thinking": 139
+        },
+        {
+          "id": "math-2",
+          "ok": true,
+          "finish": "stop",
+          "text": "105",
+          "tokens": 40,
+          "thinking": 36
+        },
+        {
+          "id": "python-3",
+          "ok": true,
+          "finish": "stop",
+          "text": "1176",
+          "tokens": 147,
+          "thinking": 142
+        },
+        {
+          "id": "math-4",
+          "ok": true,
+          "finish": "stop",
+          "text": "92",
+          "tokens": 37,
+          "thinking": 34
+        },
+        {
+          "id": "python-5",
+          "ok": true,
+          "finish": "stop",
+          "text": "126",
+          "tokens": 51,
+          "thinking": 47
+        },
+        {
+          "id": "math-6",
+          "ok": true,
+          "finish": "stop",
+          "text": "180",
+          "tokens": 39,
+          "thinking": 35
+        },
+        {
+          "id": "python-7",
+          "ok": true,
+          "finish": "stop",
+          "text": "404",
+          "tokens": 122,
+          "thinking": 118
+        },
+        {
+          "id": "math-8",
+          "ok": true,
+          "finish": "stop",
+          "text": "88",
+          "tokens": 37,
+          "thinking": 34
+        },
+        {
+          "id": "python-9",
+          "ok": true,
+          "finish": "stop",
+          "text": "536",
+          "tokens": 95,
+          "thinking": 91
+        },
+        {
+          "id": "math-10",
+          "ok": true,
+          "finish": "stop",
+          "text": "122",
+          "tokens": 31,
+          "thinking": 27
+        },
+        {
+          "id": "python-11",
+          "ok": true,
+          "finish": "stop",
+          "text": "972",
+          "tokens": 108,
+          "thinking": 104
+        }
+      ],
+      "turn": {
+        "inputs": "3b0cab8239e8233495b71641044ed063d8ab2edc34fea19407abdf5af43c45f3",
+        "outputs": "21c8f94d3cd594ce20ab8d2e0259d72af280519cb6c85e42ad372d6e32ee0cb9",
+        "rows": 12,
+        "lengths": [
+          92,
+          106,
+          92,
+          108,
+          92,
+          106,
+          92,
+          105,
+          92,
+          107,
+          92,
+          108
+        ],
+        "steps": 148,
+        "stopped": 12,
+        "stops": [
+          41,
+          144,
+          41,
+          148,
+          38,
+          52,
+          40,
+          123,
+          38,
+          96,
+          32,
+          109
+        ],
+        "ends": [
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046
+        ],
+        "padded_steps": 160,
+        "checkpoints": [
+          {
+            "step": 32,
+            "live": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "offsets": [
+              123,
+              137,
+              123,
+              139,
+              123,
+              137,
+              123,
+              136,
+              123,
+              138,
+              123,
+              139
+            ],
+            "state": "151d7107fac3ee68db303d22f45ac3230ad284dbba80b8921c903d25a7f38c11"
+          },
+          {
+            "step": 64,
+            "live": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              11
+            ],
+            "offsets": [
+              155,
+              169,
+              155,
+              171,
+              155,
+              169,
+              155,
+              168,
+              155,
+              170,
+              171
+            ],
+            "state": "08acd71a4423b30e60bc70956c519ea51b06fcfcf4387d339cd7fc54b0e9295f"
+          },
+          {
+            "step": 96,
+            "live": [
+              1,
+              3,
+              7,
+              9,
+              11
+            ],
+            "offsets": [
+              201,
+              203,
+              200,
+              202,
+              203
+            ],
+            "state": "248683b9b94fcaf8dcbb77e7b165f722bd22f048181583492c6d35bee9628e4a"
+          },
+          {
+            "step": 128,
+            "live": [
+              1,
+              3,
+              7,
+              11
+            ],
+            "offsets": [
+              233,
+              235,
+              232,
+              235
+            ],
+            "state": "ed090c4df2ccbf890478cbd802764ca5e1d243833ba31759bc99f1a8c34ad769"
+          },
+          {
+            "step": 160,
+            "live": [
+              1,
+              3
+            ],
+            "offsets": [
+              265,
+              267
+            ],
+            "state": "9bc0e2fc24c069148d8639ab4b3a5305ce820fc290faee98f1747004bfdc0a1e"
+          }
+        ],
+        "forced": [],
+        "pair_cycles": 0
+      }
+    },
+    {
+      "suite": 8,
+      "workload": "be4aa1083ca6496f7f1bf85a8bb2a86efa0986fe582f03a4b515b66f59103751",
+      "effort": "xhigh",
+      "rows": [
+        {
+          "id": "math-0",
+          "ok": true,
+          "finish": "stop",
+          "text": "11",
+          "tokens": 36,
+          "thinking": 33
+        },
+        {
+          "id": "python-1",
+          "ok": true,
+          "finish": "stop",
+          "text": "315",
+          "tokens": 219,
+          "thinking": 215
+        },
+        {
+          "id": "math-2",
+          "ok": true,
+          "finish": "stop",
+          "text": "58",
+          "tokens": 40,
+          "thinking": 37
+        },
+        {
+          "id": "python-3",
+          "ok": true,
+          "finish": "stop",
+          "text": "873",
+          "tokens": 302,
+          "thinking": 298
+        },
+        {
+          "id": "math-4",
+          "ok": true,
+          "finish": "stop",
+          "text": "108",
+          "tokens": 44,
+          "thinking": 40
+        },
+        {
+          "id": "python-5",
+          "ok": true,
+          "finish": "stop",
+          "text": "826",
+          "tokens": 186,
+          "thinking": 182
+        },
+        {
+          "id": "math-6",
+          "ok": true,
+          "finish": "stop",
+          "text": "115",
+          "tokens": 42,
+          "thinking": 38
+        },
+        {
+          "id": "python-7",
+          "ok": true,
+          "finish": "stop",
+          "text": "115",
+          "tokens": 152,
+          "thinking": 148
+        },
+        {
+          "id": "math-8",
+          "ok": true,
+          "finish": "stop",
+          "text": "76",
+          "tokens": 40,
+          "thinking": 37
+        },
+        {
+          "id": "python-9",
+          "ok": true,
+          "finish": "stop",
+          "text": "466",
+          "tokens": 183,
+          "thinking": 179
+        },
+        {
+          "id": "math-10",
+          "ok": true,
+          "finish": "stop",
+          "text": "43",
+          "tokens": 40,
+          "thinking": 37
+        },
+        {
+          "id": "python-11",
+          "ok": true,
+          "finish": "stop",
+          "text": "786",
+          "tokens": 285,
+          "thinking": 281
+        }
+      ],
+      "turn": {
+        "inputs": "761a07cb39ea9fb9222b7bb841d8d2f092148f0fdbe1f25f94bbf9793fd74145",
+        "outputs": "891d46e98d4966468756994b8f2bf8eee7393184d89ea7dfff33a0d85ec83bb6",
+        "rows": 12,
+        "lengths": [
+          93,
+          106,
+          93,
+          107,
+          93,
+          107,
+          93,
+          104,
+          93,
+          107,
+          93,
+          107
+        ],
+        "steps": 303,
+        "stopped": 12,
+        "stops": [
+          37,
+          220,
+          41,
+          303,
+          45,
+          187,
+          43,
+          153,
+          41,
+          184,
+          41,
+          286
+        ],
+        "ends": [
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046,
+          248046
+        ],
+        "padded_steps": 304,
+        "checkpoints": [
+          {
+            "step": 64,
+            "live": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "offsets": [
+              156,
+              169,
+              156,
+              170,
+              156,
+              170,
+              156,
+              167,
+              156,
+              170,
+              156,
+              170
+            ],
+            "state": "22c5f5e5ad441b2b1242666317c40235f9c5c0286b1276bb484750fcdd55d83c"
+          },
+          {
+            "step": 160,
+            "live": [
+              1,
+              3,
+              5,
+              7,
+              9,
+              11
+            ],
+            "offsets": [
+              265,
+              266,
+              266,
+              263,
+              266,
+              266
+            ],
+            "state": "fdf91eec79e6ec9332241c9d084bef0cf84fc8d3a4ced554c0cb9f7cc3ba0c82"
+          },
+          {
+            "step": 192,
+            "live": [
+              1,
+              3,
+              5,
+              9,
+              11
+            ],
+            "offsets": [
+              297,
+              298,
+              298,
+              298,
+              298
+            ],
+            "state": "c61ef8ea254de0f95ce9a98cd87e31b0b48ebfc7ab39c12be6979a5b5964d939"
+          },
+          {
+            "step": 224,
+            "live": [
+              1,
+              3,
+              11
+            ],
+            "offsets": [
+              329,
+              330,
+              330
+            ],
+            "state": "9d60e4028d74b126a825fe19907da25d03434824768886d42b3e78a8ec2e53b5"
+          },
+          {
+            "step": 288,
+            "live": [
+              3,
+              11
+            ],
+            "offsets": [
+              394,
+              394
+            ],
+            "state": "4532f67f64b9d3cd5179919bac7bfc509641d6e4ae13b4aaf509a15984494cce"
+          },
+          {
+            "step": 304,
+            "live": [
+              3
+            ],
+            "offsets": [
+              410
+            ],
+            "state": "6f2d77487a4eb24e17e04e89a10016583a92027a1fb57f673b7df2bcbe97c8dc"
+          }
+        ],
+        "forced": [],
+        "pair_cycles": 0
+      }
+    }
+  ],
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "invalid": "Port 8300 reports normal memory and fair thermal state"
+}

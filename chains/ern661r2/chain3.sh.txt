@@ -1,0 +1,8 @@
+#!/bin/bash
+# ERN-661 r2 chain 3: after chain 2 (smoke), stock calibration on pool4 (level-4 families, seed 0).
+cd ~/qwen4-35b-mlx-lab/think-eff
+PY=~/models/rt/venv-mlx/bin/python; L=~/models/rt/gpu-lock
+until /usr/bin/grep -q "CHAIN2 DONE" ~/models/logs/ern661r2-chain2.log; do sleep 20; done
+[ -e ~/models/rt/pause ] && exit 0
+$L $PY te2.py calib --name stock-pool4 --set pool4 --seeds 0
+echo CHAIN3 DONE

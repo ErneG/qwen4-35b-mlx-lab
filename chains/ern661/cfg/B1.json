@@ -1,0 +1,1 @@
+{"name":"B1","arm":"B","rollouts":"r1","rank":8,"scale":2.0,"lr":1e-4,"lam":1.0,"abs":4,"per_step":2,"epochs":2,"beta":2.0,"q":0.9,"clip":3.0,"G":8,"save_every":8,"warmup":4,"seed":0}

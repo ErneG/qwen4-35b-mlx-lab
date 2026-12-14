@@ -1,0 +1,9 @@
+#!/bin/bash
+# ERN-661 r2 chain 1: long-path smoke (exactness, grad time/memory), stock calibration on the pool (2 parts, seed 0).
+cd ~/qwen4-35b-mlx-lab/think-eff
+PY=~/models/rt/venv-mlx/bin/python; L=~/models/rt/gpu-lock
+halt() { [ -e ~/models/rt/pause ] && { echo HALT; exit 0; }; }
+halt; $L $PY te2.py smoke --check 3000 --tokens 2000,3072,4096
+for k in 0 1; do halt; $L $PY te2.py calib --name stock-pool --part $k/2 --seeds 0; done
+$PY te2.py merge --name stock-pool --n 2 --set pool
+echo CHAIN1 DONE

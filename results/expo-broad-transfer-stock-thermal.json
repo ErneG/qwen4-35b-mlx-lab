@@ -1,0 +1,455 @@
+{
+  "role": "stock",
+  "suite": "transfer",
+  "runs": [
+    {
+      "block": 0,
+      "policy": "auto",
+      "tasks": "f5ae755a8fcd8889a39446f753a31969be20bd6c44ca67292c15bdfe57950a82",
+      "rows": [
+        {
+          "id": "math-clocks-1",
+          "ok": true,
+          "wall_s": 0.27029,
+          "calls": [
+            {
+              "input": 93,
+              "output": 50,
+              "thinking": 45,
+              "cached": 0,
+              "ttft_ms": 85.542,
+              "decode": 341.99487705633146,
+              "prefill": 1089.158771241524,
+              "finish": "stop"
+            }
+          ],
+          "profile": "integer",
+          "inputs": "cd09a73c7a3080833a4763423d6d7c9876fe05eccf3729edb1ecc51e4cb27fe5",
+          "replies": [
+            {
+              "finish_reason": "stop",
+              "message": {
+                "content": "108",
+                "tool_calls": []
+              }
+            }
+          ]
+        },
+        {
+          "id": "python-slice-1",
+          "ok": true,
+          "wall_s": 0.69453,
+          "calls": [
+            {
+              "input": 116,
+              "output": 147,
+              "thinking": 142,
+              "cached": 0,
+              "ttft_ms": 90.05799999999999,
+              "decode": 257.7788292956812,
+              "prefill": 1291.2274452619745,
+              "finish": "stop"
+            }
+          ],
+          "profile": "integer",
+          "inputs": "8d37f536b020436137c6b7e79767b152e06e09dcd72e55af8afb99ae0957fa53",
+          "replies": [
+            {
+              "finish_reason": "stop",
+              "message": {
+                "content": "-11",
+                "tool_calls": []
+              }
+            }
+          ]
+        },
+        {
+          "id": "math-exclusive-1",
+          "ok": true,
+          "wall_s": 0.99672,
+          "calls": [
+            {
+              "input": 80,
+              "output": 252,
+              "thinking": 248,
+              "cached": 0,
+              "ttft_ms": 81.25700000000006,
+              "decode": 289.857415557375,
+              "prefill": 986.1811368203055,
+              "finish": "stop"
+            }
+          ],
+          "profile": "integer",
+          "inputs": "573a61c43f7b72be16439a55eb2c2ec421b874b280f2b1d9e9b2a0d07eb4808a",
+          "replies": [
+            {
+              "finish_reason": "stop",
+              "message": {
+                "content": "38",
+                "tool_calls": []
+              }
+            }
+          ]
+        },
+        {
+          "id": "python-division-1",
+          "ok": true,
+          "wall_s": 0.9444,
+          "calls": [
+            {
+              "input": 119,
+              "output": 234,
+              "thinking": 230,
+              "cached": 0,
+              "ttft_ms": 94.13600000000008,
+              "decode": 288.8761601539351,
+              "prefill": 1267.2786522118804,
+              "finish": "stop"
+            }
+          ],
+          "profile": "integer",
+          "inputs": "4a1de0e93129766e418a256c31cf8486e500297b6db2c2c071035afbe0201bc3",
+          "replies": [
+            {
+              "finish_reason": "stop",
+              "message": {
+                "content": "-3",
+                "tool_calls": []
+              }
+            }
+          ]
+        },
+        {
+          "id": "math-rounding-1",
+          "ok": true,
+          "wall_s": 0.93977,
+          "calls": [
+            {
+              "input": 107,
+              "output": 192,
+              "thinking": 186,
+              "cached": 0,
+              "ttft_ms": 93.65600000000006,
+              "decode": 234.61433579576024,
+              "prefill": 1144.103589491355,
+              "finish": "stop"
+            }
+          ],
+          "profile": "integer",
+          "inputs": "dff5a95ee97dba60ad80d7a1c3fc6a8e05cd47b69417a7a6806d57493738372c",
+          "replies": [
+            {
+              "finish_reason": "stop",
+              "message": {
+                "content": "1192",
+                "tool_calls": []
+              }
+            }
+          ]
+        },
+        {
+          "id": "python-overwrite-1",
+          "ok": true,
+          "wall_s": 0.81246,
+          "calls": [
+            {
+              "input": 113,
+              "output": 207,
+              "thinking": 203,
+              "cached": 0,
+              "ttft_ms": 92.62200000000007,
+              "decode": 299.58537965175384,
+              "prefill": 1221.3839469076288,
+              "finish": "stop"
+            }
+          ],
+          "profile": "integer",
+          "inputs": "71bedc96db69c83cb2e849857fab5c4f9e2806731d583a06c5de291bbb31675f",
+          "replies": [
+            {
+              "finish_reason": "stop",
+              "message": {
+                "content": "24",
+                "tool_calls": []
+              }
+            }
+          ]
+        },
+        {
+          "id": "math-border-1",
+          "ok": true,
+          "wall_s": 0.53894,
+          "calls": [
+            {
+              "input": 95,
+              "output": 112,
+              "thinking": 107,
+              "cached": 0,
+              "ttft_ms": 85.77700000000004,
+              "decode": 265.5604042259991,
+              "prefill": 1109.0486697253061,
+              "finish": "stop"
+            }
+          ],
+          "profile": "integer",
+          "inputs": "811aa080dd953820ed8e132e8f456f1033682e7b212412e93298a1334a4e3369",
+          "replies": [
+            {
+              "finish_reason": "stop",
+              "message": {
+                "content": "259",
+                "tool_calls": []
+              }
+            }
+          ]
+        },
+        {
+          "id": "python-alias-1",
+          "ok": true,
+          "wall_s": 1.21484,
+          "calls": [
+            {
+              "input": 134,
+              "output": 281,
+              "thinking": 276,
+              "cached": 0,
+              "ttft_ms": 103.16599999999994,
+              "decode": 257.93234066229655,
+              "prefill": 1300.4532176512262,
+              "finish": "stop"
+            }
+          ],
+          "profile": "integer",
+          "inputs": "50fe5baee372a2b7f461ec9cad2644ea09ef5abbdc7add265460d8f122cd451e",
+          "replies": [
+            {
+              "finish_reason": "stop",
+              "message": {
+                "content": "-24",
+                "tool_calls": []
+              }
+            }
+          ]
+        },
+        {
+          "id": "math-coins-1",
+          "ok": true,
+          "wall_s": 0.67648,
+          "calls": [
+            {
+              "input": 93,
+              "output": 152,
+              "thinking": 149,
+              "cached": 0,
+              "ttft_ms": 90.25599999999997,
+              "decode": 273.0990228119071,
+              "prefill": 1031.8543421096429,
+              "finish": "stop"
+            }
+          ],
+          "profile": "integer",
+          "inputs": "f39247486e35c36551491bb46f85a5f4042d6afd350af7c69452dfb7faab075c",
+          "replies": [
+            {
+              "finish_reason": "stop",
+              "message": {
+                "content": "3",
+                "tool_calls": []
+              }
+            }
+          ]
+        },
+        {
+          "id": "python-prefix-1",
+          "ok": true,
+          "wall_s": 1.06586,
+          "calls": [
+            {
+              "input": 118,
+              "output": 315,
+              "thinking": 311,
+              "cached": 0,
+              "ttft_ms": 91.91999999999996,
+              "decode": 333.97327150218837,
+              "prefill": 1285.7111726121727,
+              "finish": "stop"
+            }
+          ],
+          "profile": "integer",
+          "inputs": "42888d08db46e395f6f4827bf65dd4c6c5138ac98b31de5b88616de4f37e94dc",
+          "replies": [
+            {
+              "finish_reason": "stop",
+              "message": {
+                "content": "59",
+                "tool_calls": []
+              }
+            }
+          ]
+        },
+        {
+          "id": "math-climb-1",
+          "ok": true,
+          "wall_s": 0.57698,
+          "calls": [
+            {
+              "input": 109,
+              "output": 110,
+              "thinking": 107,
+              "cached": 0,
+              "ttft_ms": 93.97299999999996,
+              "decode": 239.0681168670233,
+              "prefill": 1161.2916972970668,
+              "finish": "stop"
+            }
+          ],
+          "profile": "integer",
+          "inputs": "5a0e544bb46881b6a8c344381deec8de08729f033bc3e0f02cb744c6c66ce271",
+          "replies": [
+            {
+              "finish_reason": "stop",
+              "message": {
+                "content": "8",
+                "tool_calls": []
+              }
+            }
+          ]
+        },
+        {
+          "id": "python-adjacent-1",
+          "ok": true,
+          "wall_s": 0.52552,
+          "calls": [
+            {
+              "input": 114,
+              "output": 100,
+              "thinking": 96,
+              "cached": 0,
+              "ttft_ms": 88.16699999999997,
+              "decode": 287.51822400864296,
+              "prefill": 1295.6606732889322,
+              "finish": "stop"
+            }
+          ],
+          "profile": "integer",
+          "inputs": "295e6bef0ad28491ee39619be3a853e993970efd8eeee40a0689de9945bcee7d",
+          "replies": [
+            {
+              "finish_reason": "stop",
+              "message": {
+                "content": "29",
+                "tool_calls": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "block": 0,
+      "policy": "indexed",
+      "tasks": "f5ae755a8fcd8889a39446f753a31969be20bd6c44ca67292c15bdfe57950a82",
+      "rows": [
+        {
+          "id": "math-clocks-1",
+          "ok": true,
+          "wall_s": 0.23281,
+          "calls": [
+            {
+              "input": 92,
+              "output": 43,
+              "thinking": 38,
+              "cached": 0,
+              "ttft_ms": 83.60799999999999,
+              "decode": 364.71313575143927,
+              "prefill": 1101.8755838742904,
+              "finish": "stop"
+            }
+          ],
+          "profile": "integer-indexed",
+          "inputs": "e6d69c8961cd326053b5b83d1e5b35b992ec7f55516cc8ffbe53908d29c8c085",
+          "replies": [
+            {
+              "finish_reason": "stop",
+              "message": {
+                "content": "108",
+                "tool_calls": []
+              }
+            }
+          ]
+        },
+        {
+          "id": "python-slice-1",
+          "ok": false,
+          "wall_s": 0.51452,
+          "calls": [
+            {
+              "input": 148,
+              "output": 87,
+              "thinking": 83,
+              "cached": 0,
+              "ttft_ms": 95.24900000000002,
+              "decode": 220.50942806008115,
+              "prefill": 1556.3220324724489,
+              "finish": "stop"
+            }
+          ],
+          "visible_excerpt": "34",
+          "profile": "integer-indexed",
+          "inputs": "64ce998dd1f4726ccf523cdd4a64b7446c5fdb7868c271a4979633f1d2db1cb3",
+          "replies": [
+            {
+              "finish_reason": "stop",
+              "message": {
+                "content": "34",
+                "tool_calls": []
+              }
+            }
+          ]
+        },
+        {
+          "id": "math-exclusive-1",
+          "ok": true,
+          "wall_s": 0.62475,
+          "calls": [
+            {
+              "input": 79,
+              "output": 154,
+              "thinking": 150,
+              "cached": 0,
+              "ttft_ms": 72.38999999999999,
+              "decode": 292.61239758566086,
+              "prefill": 1093.062512106705,
+              "finish": "stop"
+            }
+          ],
+          "profile": "integer-indexed",
+          "inputs": "504a4f7f9a49d914812dfcc1dc33d09d4ee46cbef4bb6133c205ed91522844b9",
+          "replies": [
+            {
+              "finish_reason": "stop",
+              "message": {
+                "content": "38",
+                "tool_calls": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "verifier": "all",
+  "deploy": false,
+  "start_free_pct": 66,
+  "min_free_pct": 36,
+  "startup_s": 11.027,
+  "memory_start": "normal",
+  "identity": {
+    "target": "7f9952736ba114719b4afbcf1469229c244ad51a24e0f569d8629870b4ea5ec7",
+    "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+    "kv": "int8",
+    "states": "exact",
+    "activations": "bf16"
+  },
+  "invalid": "Port 8300 reports normal memory and fair thermal state"
+}

@@ -1,0 +1,8 @@
+[
+ {"name": "A-r16-l1-lr1e4", "variant": "A", "modules": "writers+attn", "rank": 16, "scale": 2.0, "lam": 1.0, "lr": 1e-4,
+  "bs": 4, "abs": 4, "targets": "bwtet+t44", "pmin": 0.8, "evals": [25, 50, 100]},
+ {"name": "A-r16-l5-lr1e4", "variant": "A", "modules": "writers+attn", "rank": 16, "scale": 2.0, "lam": 5.0, "lr": 1e-4,
+  "bs": 4, "abs": 4, "targets": "bwtet+t44", "pmin": 0.8, "evals": [25, 50, 100]},
+ {"name": "B-r16-l2-lr1e4", "variant": "B", "base_edit": "bwtet", "modules": "writers+attn", "rank": 16, "scale": 2.0,
+  "lam": 2.0, "lr": 1e-4, "bs": 4, "abs": 4, "targets": "bwtet+t44", "pmin": 0.8, "evals": [25, 50, 100]}
+]

@@ -1,0 +1,1155 @@
+{
+  "date": "2026-12-14",
+  "stock_revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+  "swift_revision": "b4be5d497ee6c2ac6312aa32f88fdfead364422e",
+  "swift_verified_shards": 34,
+  "swift_changed_projections": 130,
+  "swift_changed_bytes": 2558525440,
+  "swift_q8_matrices": 100,
+  "adapter_projections": 170,
+  "overlap": 130,
+  "target_ids": {
+    "stock": "7f9952736ba114719b4afbcf1469229c244ad51a24e0f569d8629870b4ea5ec7",
+    "updated": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+    "swift": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5"
+  },
+  "draft": "Qwen4-35B-A3B-Dflash2",
+  "verify_rows": "all",
+  "speed_verdict": "withheld",
+  "trials": [
+    {
+      "time": "2026-12-14T13:15:05.691009+02:00",
+      "panel_sha256": "27a029e61b49c5c4c986f954871e4a5ab9286fd6a34386182b2f2fc8192d73d0",
+      "settings": {
+        "temperature": 0,
+        "max_tokens": 4096,
+        "reasoning_effort": "high"
+      },
+      "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+      "passes": [
+        {
+          "role": "swift",
+          "memory_start": "warning",
+          "memory_end": "warning",
+          "summary": {
+            "passed": 16,
+            "tasks": 18,
+            "seconds": 10.954,
+            "median_decode": 309.33308066487103,
+            "thinking": 1850,
+            "cold_tokens": 6339,
+            "cold_prefill": 4763.529355183898,
+            "warm_ttft_ms": 37.185
+          },
+          "target": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+          "failures": [
+            "repair",
+            "multi-file"
+          ],
+          "truncated": []
+        },
+        {
+          "role": "stock",
+          "memory_start": "warning",
+          "memory_end": "warning",
+          "summary": {
+            "passed": 16,
+            "tasks": 18,
+            "seconds": 11.002,
+            "median_decode": 308.06677939879586,
+            "thinking": 1811,
+            "cold_tokens": 6339,
+            "cold_prefill": 4829.052015723558,
+            "warm_ttft_ms": 37.108000000000004
+          },
+          "target": "7f9952736ba114719b4afbcf1469229c244ad51a24e0f569d8629870b4ea5ec7",
+          "failures": [
+            "repair",
+            "multi-file"
+          ],
+          "truncated": []
+        },
+        {
+          "role": "swift",
+          "memory_start": "warning",
+          "memory_end": "warning",
+          "summary": {
+            "passed": 16,
+            "tasks": 18,
+            "seconds": 11.176,
+            "median_decode": 306.04207325944844,
+            "thinking": 1850,
+            "cold_tokens": 6339,
+            "cold_prefill": 4188.128153153748,
+            "warm_ttft_ms": 36.839
+          },
+          "target": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+          "failures": [
+            "repair",
+            "multi-file"
+          ],
+          "truncated": []
+        }
+      ],
+      "decision": {
+        "vs_first": {
+          "reference_pass": 16,
+          "candidate_pass": 16,
+          "lost": [],
+          "gained": [],
+          "both_failed": [
+            "multi-file",
+            "repair"
+          ]
+        },
+        "vs_last": {
+          "reference_pass": 16,
+          "candidate_pass": 16,
+          "lost": [],
+          "gained": [],
+          "both_failed": [
+            "multi-file",
+            "repair"
+          ]
+        },
+        "warnings": [
+          "memory pressure, quality only",
+          "unsolved tasks"
+        ],
+        "shared_successes": [
+          "cold",
+          "edit",
+          "math-0",
+          "math-10",
+          "math-2",
+          "math-4",
+          "math-6",
+          "math-8",
+          "python-1",
+          "python-11",
+          "python-3",
+          "python-5",
+          "python-7",
+          "python-9",
+          "tool",
+          "warm"
+        ],
+        "shared_cost": [
+          {
+            "role": "swift",
+            "thinking": 1549
+          },
+          {
+            "role": "stock",
+            "thinking": 1540
+          },
+          {
+            "role": "swift",
+            "thinking": 1549
+          }
+        ],
+        "repeat_candidate": false
+      }
+    },
+    {
+      "time": "2026-12-14T13:19:13.030960+02:00",
+      "panel_sha256": "27a029e61b49c5c4c986f954871e4a5ab9286fd6a34386182b2f2fc8192d73d0",
+      "settings": {
+        "temperature": 0,
+        "max_tokens": 4096,
+        "reasoning_effort": "xhigh"
+      },
+      "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+      "passes": [
+        {
+          "role": "stock",
+          "memory_start": "normal",
+          "memory_end": "warning",
+          "summary": {
+            "passed": 14,
+            "tasks": 18,
+            "seconds": 9.669,
+            "median_decode": 314.50882926006045,
+            "thinking": 1916,
+            "cold_tokens": 6340,
+            "cold_prefill": 4858.918913533469,
+            "warm_ttft_ms": 16.477000000000004
+          },
+          "target": "7f9952736ba114719b4afbcf1469229c244ad51a24e0f569d8629870b4ea5ec7",
+          "failures": [
+            "python-3",
+            "python-5",
+            "python-11",
+            "repair"
+          ],
+          "truncated": []
+        },
+        {
+          "role": "swift",
+          "memory_start": "normal",
+          "memory_end": "warning",
+          "summary": {
+            "passed": 16,
+            "tasks": 18,
+            "seconds": 9.85,
+            "median_decode": 304.70004068341325,
+            "thinking": 1802,
+            "cold_tokens": 6340,
+            "cold_prefill": 4731.682269774551,
+            "warm_ttft_ms": 16.564999999999998
+          },
+          "target": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+          "failures": [
+            "python-3",
+            "repair"
+          ],
+          "truncated": []
+        },
+        {
+          "role": "stock",
+          "memory_start": "normal",
+          "memory_end": "warning",
+          "summary": {
+            "passed": 14,
+            "tasks": 18,
+            "seconds": 9.786,
+            "median_decode": 308.45625230710107,
+            "thinking": 1916,
+            "cold_tokens": 6340,
+            "cold_prefill": 4867.659546370984,
+            "warm_ttft_ms": 16.52000000000001
+          },
+          "target": "7f9952736ba114719b4afbcf1469229c244ad51a24e0f569d8629870b4ea5ec7",
+          "failures": [
+            "python-3",
+            "python-5",
+            "python-11",
+            "repair"
+          ],
+          "truncated": []
+        }
+      ],
+      "decision": {
+        "vs_first": {
+          "reference_pass": 14,
+          "candidate_pass": 16,
+          "lost": [],
+          "gained": [
+            "python-11",
+            "python-5"
+          ],
+          "both_failed": [
+            "python-3",
+            "repair"
+          ]
+        },
+        "vs_last": {
+          "reference_pass": 14,
+          "candidate_pass": 16,
+          "lost": [],
+          "gained": [
+            "python-11",
+            "python-5"
+          ],
+          "both_failed": [
+            "python-3",
+            "repair"
+          ]
+        },
+        "warnings": [
+          "memory pressure, quality only",
+          "unsolved tasks",
+          "review median_decode"
+        ],
+        "shared_successes": [
+          "cold",
+          "edit",
+          "math-0",
+          "math-10",
+          "math-2",
+          "math-4",
+          "math-6",
+          "math-8",
+          "multi-file",
+          "python-1",
+          "python-7",
+          "python-9",
+          "tool",
+          "warm"
+        ],
+        "shared_cost": [
+          {
+            "role": "stock",
+            "thinking": 1207
+          },
+          {
+            "role": "swift",
+            "thinking": 1178
+          },
+          {
+            "role": "stock",
+            "thinking": 1207
+          }
+        ],
+        "repeat_candidate": false
+      }
+    },
+    {
+      "time": "2026-12-14T13:20:09.131066+02:00",
+      "panel_sha256": "27a029e61b49c5c4c986f954871e4a5ab9286fd6a34386182b2f2fc8192d73d0",
+      "settings": {
+        "temperature": 0,
+        "max_tokens": 4096,
+        "reasoning_effort": "high"
+      },
+      "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+      "passes": [
+        {
+          "role": "updated",
+          "memory_start": "normal",
+          "memory_end": "normal",
+          "summary": {
+            "passed": 16,
+            "tasks": 18,
+            "seconds": 10.488,
+            "median_decode": 305.15444370048647,
+            "thinking": 1909,
+            "cold_tokens": 6339,
+            "cold_prefill": 4868.289685892021,
+            "warm_ttft_ms": 36.878000000000014
+          },
+          "target": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+          "failures": [
+            "repair",
+            "multi-file"
+          ],
+          "truncated": []
+        },
+        {
+          "role": "swift",
+          "memory_start": "normal",
+          "memory_end": "normal",
+          "summary": {
+            "passed": 16,
+            "tasks": 18,
+            "seconds": 10.774,
+            "median_decode": 307.53289355206033,
+            "thinking": 1848,
+            "cold_tokens": 6339,
+            "cold_prefill": 4873.934331442912,
+            "warm_ttft_ms": 38.946
+          },
+          "target": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+          "failures": [
+            "repair",
+            "multi-file"
+          ],
+          "truncated": []
+        },
+        {
+          "role": "updated",
+          "memory_start": "warning",
+          "memory_end": "warning",
+          "summary": {
+            "passed": 16,
+            "tasks": 18,
+            "seconds": 10.694,
+            "median_decode": 306.7562315443687,
+            "thinking": 1905,
+            "cold_tokens": 6339,
+            "cold_prefill": 4538.860637860642,
+            "warm_ttft_ms": 40.43300000000002
+          },
+          "target": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+          "failures": [
+            "repair",
+            "multi-file"
+          ],
+          "truncated": []
+        }
+      ],
+      "decision": {
+        "vs_first": {
+          "reference_pass": 16,
+          "candidate_pass": 16,
+          "lost": [],
+          "gained": [],
+          "both_failed": [
+            "multi-file",
+            "repair"
+          ]
+        },
+        "vs_last": {
+          "reference_pass": 16,
+          "candidate_pass": 16,
+          "lost": [],
+          "gained": [],
+          "both_failed": [
+            "multi-file",
+            "repair"
+          ]
+        },
+        "warnings": [
+          "memory pressure, quality only",
+          "unsolved tasks",
+          "review warm_ttft_ms"
+        ],
+        "shared_successes": [
+          "cold",
+          "edit",
+          "math-0",
+          "math-10",
+          "math-2",
+          "math-4",
+          "math-6",
+          "math-8",
+          "python-1",
+          "python-11",
+          "python-3",
+          "python-5",
+          "python-7",
+          "python-9",
+          "tool",
+          "warm"
+        ],
+        "shared_cost": [
+          {
+            "role": "updated",
+            "thinking": 1650
+          },
+          {
+            "role": "swift",
+            "thinking": 1547
+          },
+          {
+            "role": "updated",
+            "thinking": 1646
+          }
+        ],
+        "repeat_candidate": false
+      }
+    },
+    {
+      "time": "2026-12-14T13:21:12.248170+02:00",
+      "panel_sha256": "f2726ad2239dfa912bc2d01d4f4c539f150e38762f9fa4fbda5fb18649edccd8",
+      "settings": {
+        "temperature": 0,
+        "max_tokens": 4096,
+        "reasoning_effort": "xhigh"
+      },
+      "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+      "passes": [
+        {
+          "role": "updated",
+          "memory_start": "warning",
+          "memory_end": "warning",
+          "summary": {
+            "passed": 24,
+            "tasks": 26,
+            "seconds": 31.08,
+            "median_decode": 303.4805424714697,
+            "thinking": 7065,
+            "cold_tokens": 6340,
+            "cold_prefill": 4310.447395884678,
+            "warm_ttft_ms": 18.726
+          },
+          "target": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+          "failures": [
+            "repair",
+            "multi-file"
+          ],
+          "truncated": [],
+          "held": {
+            "solved": 8,
+            "tasks": 8,
+            "thinking": 4946,
+            "common_thinking": 4554
+          }
+        },
+        {
+          "role": "swift",
+          "memory_start": "warning",
+          "memory_end": "warning",
+          "summary": {
+            "passed": 23,
+            "tasks": 26,
+            "seconds": 27.179,
+            "median_decode": 314.86097498861716,
+            "thinking": 6515,
+            "cold_tokens": 6340,
+            "cold_prefill": 4890.032124580124,
+            "warm_ttft_ms": 15.930999999999983
+          },
+          "target": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+          "failures": [
+            "python-3",
+            "held-dice3-L1-1",
+            "repair"
+          ],
+          "truncated": [],
+          "held": {
+            "solved": 7,
+            "tasks": 8,
+            "thinking": 4713,
+            "common_thinking": 4179
+          }
+        },
+        {
+          "role": "updated",
+          "memory_start": "warning",
+          "memory_end": "warning",
+          "summary": {
+            "passed": 24,
+            "tasks": 26,
+            "seconds": 30.737,
+            "median_decode": 309.6189912548761,
+            "thinking": 7065,
+            "cold_tokens": 6340,
+            "cold_prefill": 4527.536563071299,
+            "warm_ttft_ms": 16.593999999999994
+          },
+          "target": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+          "failures": [
+            "repair",
+            "multi-file"
+          ],
+          "truncated": [],
+          "held": {
+            "solved": 8,
+            "tasks": 8,
+            "thinking": 4946,
+            "common_thinking": 4554
+          }
+        }
+      ],
+      "decision": {
+        "vs_first": {
+          "reference_pass": 24,
+          "candidate_pass": 23,
+          "lost": [
+            "held-dice3-L1-1",
+            "python-3"
+          ],
+          "gained": [
+            "multi-file"
+          ],
+          "both_failed": [
+            "repair"
+          ]
+        },
+        "vs_last": {
+          "reference_pass": 24,
+          "candidate_pass": 23,
+          "lost": [
+            "held-dice3-L1-1",
+            "python-3"
+          ],
+          "gained": [
+            "multi-file"
+          ],
+          "both_failed": [
+            "repair"
+          ]
+        },
+        "warnings": [
+          "memory pressure, quality only",
+          "lost tasks",
+          "unsolved tasks"
+        ],
+        "shared_successes": [
+          "cold",
+          "edit",
+          "held-collatz2-L1-1",
+          "held-collatz2-L2-1",
+          "held-dice3-L2-1",
+          "held-order2-L1-1",
+          "held-order2-L2-1",
+          "held-paths2-L1-1",
+          "held-paths2-L2-1",
+          "math-0",
+          "math-10",
+          "math-2",
+          "math-4",
+          "math-6",
+          "math-8",
+          "python-1",
+          "python-11",
+          "python-5",
+          "python-7",
+          "python-9",
+          "tool",
+          "warm"
+        ],
+        "shared_cost": [
+          {
+            "role": "updated",
+            "thinking": 6145
+          },
+          {
+            "role": "swift",
+            "thinking": 5586
+          },
+          {
+            "role": "updated",
+            "thinking": 6145
+          }
+        ],
+        "repeat_candidate": false
+      }
+    },
+    {
+      "time": "2026-12-14T13:23:30.640000+02:00",
+      "panel_sha256": "f2726ad2239dfa912bc2d01d4f4c539f150e38762f9fa4fbda5fb18649edccd8",
+      "settings": {
+        "temperature": 0,
+        "max_tokens": 4096,
+        "reasoning_effort": "xhigh"
+      },
+      "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+      "passes": [
+        {
+          "role": "stock",
+          "memory_start": "warning",
+          "memory_end": "warning",
+          "summary": {
+            "passed": 21,
+            "tasks": 26,
+            "seconds": 28.471,
+            "median_decode": 306.6093683685638,
+            "thinking": 6846,
+            "cold_tokens": 6340,
+            "cold_prefill": 4838.737989969922,
+            "warm_ttft_ms": 16.39699999999999
+          },
+          "target": "7f9952736ba114719b4afbcf1469229c244ad51a24e0f569d8629870b4ea5ec7",
+          "failures": [
+            "python-3",
+            "python-5",
+            "python-11",
+            "held-paths2-L2-1",
+            "repair"
+          ],
+          "truncated": [],
+          "held": {
+            "solved": 7,
+            "tasks": 8,
+            "thinking": 4930,
+            "common_thinking": 3837
+          }
+        },
+        {
+          "role": "swift",
+          "memory_start": "warning",
+          "memory_end": "warning",
+          "summary": {
+            "passed": 23,
+            "tasks": 26,
+            "seconds": 27.265,
+            "median_decode": 314.0075932745283,
+            "thinking": 6515,
+            "cold_tokens": 6340,
+            "cold_prefill": 4846.316722850307,
+            "warm_ttft_ms": 16.25400000000002
+          },
+          "target": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+          "failures": [
+            "python-3",
+            "held-dice3-L1-1",
+            "repair"
+          ],
+          "truncated": [],
+          "held": {
+            "solved": 7,
+            "tasks": 8,
+            "thinking": 4713,
+            "common_thinking": 3942
+          }
+        },
+        {
+          "role": "stock",
+          "memory_start": "warning",
+          "memory_end": "warning",
+          "summary": {
+            "passed": 21,
+            "tasks": 26,
+            "seconds": 28.248,
+            "median_decode": 314.026517794836,
+            "thinking": 6846,
+            "cold_tokens": 6340,
+            "cold_prefill": 4882.000357294663,
+            "warm_ttft_ms": 16.045000000000016
+          },
+          "target": "7f9952736ba114719b4afbcf1469229c244ad51a24e0f569d8629870b4ea5ec7",
+          "failures": [
+            "python-3",
+            "python-5",
+            "python-11",
+            "held-paths2-L2-1",
+            "repair"
+          ],
+          "truncated": [],
+          "held": {
+            "solved": 7,
+            "tasks": 8,
+            "thinking": 4930,
+            "common_thinking": 3837
+          }
+        }
+      ],
+      "decision": {
+        "vs_first": {
+          "reference_pass": 21,
+          "candidate_pass": 23,
+          "lost": [
+            "held-dice3-L1-1"
+          ],
+          "gained": [
+            "held-paths2-L2-1",
+            "python-11",
+            "python-5"
+          ],
+          "both_failed": [
+            "python-3",
+            "repair"
+          ]
+        },
+        "vs_last": {
+          "reference_pass": 21,
+          "candidate_pass": 23,
+          "lost": [
+            "held-dice3-L1-1"
+          ],
+          "gained": [
+            "held-paths2-L2-1",
+            "python-11",
+            "python-5"
+          ],
+          "both_failed": [
+            "python-3",
+            "repair"
+          ]
+        },
+        "warnings": [
+          "memory pressure, quality only",
+          "lost tasks",
+          "unsolved tasks"
+        ],
+        "shared_successes": [
+          "cold",
+          "edit",
+          "held-collatz2-L1-1",
+          "held-collatz2-L2-1",
+          "held-dice3-L2-1",
+          "held-order2-L1-1",
+          "held-order2-L2-1",
+          "held-paths2-L1-1",
+          "math-0",
+          "math-10",
+          "math-2",
+          "math-4",
+          "math-6",
+          "math-8",
+          "multi-file",
+          "python-1",
+          "python-7",
+          "python-9",
+          "tool",
+          "warm"
+        ],
+        "shared_cost": [
+          {
+            "role": "stock",
+            "thinking": 5044
+          },
+          {
+            "role": "swift",
+            "thinking": 5120
+          },
+          {
+            "role": "stock",
+            "thinking": 5044
+          }
+        ],
+        "repeat_candidate": false
+      }
+    }
+  ],
+  "incomplete": [
+    [
+      "2026-12-14T11:59:45.107259+02:00",
+      "Port 8300 still in use or weights resident"
+    ],
+    [
+      "2026-12-14T12:35:18.462671+02:00",
+      "['Port 8300 reports memory or thermal pressure']"
+    ],
+    [
+      "2026-12-14T13:03:24.667572+02:00",
+      "Low memory (33% free)"
+    ],
+    [
+      "2026-12-14T13:08:22.481584+02:00",
+      "Port 8300 reports warning memory and nominal thermal state"
+    ],
+    [
+      "2026-12-14T13:09:12.369732+02:00",
+      "Port 8300 still in use or weights resident"
+    ],
+    [
+      "2026-12-14T13:12:52.351477+02:00",
+      "Port 8301 reports warning memory and nominal thermal state"
+    ],
+    [
+      "2026-12-14T13:14:24.418659+02:00",
+      "[Errno 48] Address already in use"
+    ],
+    [
+      "2026-12-14T13:16:42.632671+02:00",
+      "['Port 8300 still in use or weights resident']"
+    ],
+    [
+      "2026-12-14T13:23:07.914732+02:00",
+      "Splash startup failed"
+    ],
+    [
+      "2026-12-14T13:29:35.920765+02:00",
+      "Splash startup failed"
+    ]
+  ],
+  "llama_quality": {
+    "time": "2026-12-14T13:33:44.457781+02:00",
+    "engine": "llama.cpp b13077",
+    "options": [
+      "--offline",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8359",
+      "--ctx-size",
+      "2048",
+      "--threads",
+      "1",
+      "--threads-batch",
+      "1",
+      "--parallel",
+      "1",
+      "--no-warmup",
+      "--override-tensor",
+      "per_layer_token_embd.weight=CPU",
+      "--reasoning",
+      "off",
+      "--load-mode",
+      "mmap",
+      "--lazy-mode",
+      "on",
+      "--no-repack",
+      "--n-cpu-moe",
+      "5",
+      "--jinja",
+      "--no-cache-prompt"
+    ],
+    "settings": {
+      "temperature": 0,
+      "max_tokens": 128
+    },
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "swift_revision": "b4be5d497ee6c2ac6312aa32f88fdfead364422e",
+    "panel_sha256": "e1f72605110d6a2a1303d361e7d55dde4974578cbdf21f40dbd43630aefb64f5",
+    "runs": [
+      {
+        "role": "original",
+        "file": "Qwen4-35B-A3B-BF16.gguf",
+        "bytes": 111092612544,
+        "rows": [
+          {
+            "id": "math-0",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "python-1",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "286"
+          },
+          {
+            "id": "math-2",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "python-3",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "109"
+          },
+          {
+            "id": "math-4",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "python-5",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "244"
+          },
+          {
+            "id": "edit",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "repair",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "multi-file",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "sum as sumTotal"
+          },
+          {
+            "id": "tool",
+            "ok": true,
+            "finish": "stop"
+          }
+        ],
+        "min_free_pct": 22,
+        "passed": 6
+      },
+      {
+        "role": "stock",
+        "file": "Qwen4-35B-A3B-Q8_0.gguf",
+        "bytes": 59065773504,
+        "rows": [
+          {
+            "id": "math-0",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "python-1",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "266"
+          },
+          {
+            "id": "math-2",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "113"
+          },
+          {
+            "id": "python-3",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "289"
+          },
+          {
+            "id": "math-4",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "python-5",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "10"
+          },
+          {
+            "id": "edit",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "repair",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "multi-file",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "sum as sum"
+          },
+          {
+            "id": "tool",
+            "ok": true,
+            "finish": "stop"
+          }
+        ],
+        "min_free_pct": 43,
+        "vs_original": {
+          "reference_pass": 6,
+          "candidate_pass": 5,
+          "lost": [
+            "math-2"
+          ],
+          "gained": [],
+          "both_failed": [
+            "multi-file",
+            "python-1",
+            "python-3",
+            "python-5"
+          ]
+        },
+        "passed": 5
+      },
+      {
+        "role": "updated",
+        "file": "Qwen4-35B-A3B-r4-expo40-ls30-Q8_0.gguf",
+        "bytes": 59979715008,
+        "rows": [
+          {
+            "id": "math-0",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "python-1",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "101"
+          },
+          {
+            "id": "math-2",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "113"
+          },
+          {
+            "id": "python-3",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "109"
+          },
+          {
+            "id": "math-4",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "python-5",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "10"
+          },
+          {
+            "id": "edit",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "repair",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "multi-file",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "export { sumTotal as sum } from './a';"
+          },
+          {
+            "id": "tool",
+            "ok": true,
+            "finish": "stop"
+          }
+        ],
+        "min_free_pct": 41,
+        "vs_original": {
+          "reference_pass": 6,
+          "candidate_pass": 5,
+          "lost": [
+            "math-2"
+          ],
+          "gained": [],
+          "both_failed": [
+            "multi-file",
+            "python-1",
+            "python-3",
+            "python-5"
+          ]
+        },
+        "passed": 5
+      },
+      {
+        "role": "swift",
+        "file": "Swift-Qwen4-35B-A3B-Q8_0.gguf",
+        "bytes": 59065773504,
+        "rows": [
+          {
+            "id": "math-0",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "python-1",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "51"
+          },
+          {
+            "id": "math-2",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "python-3",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "289"
+          },
+          {
+            "id": "math-4",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "python-5",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "34"
+          },
+          {
+            "id": "edit",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "repair",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "multi-file",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "tool",
+            "ok": true,
+            "finish": "stop"
+          }
+        ],
+        "min_free_pct": 41,
+        "vs_original": {
+          "reference_pass": 6,
+          "candidate_pass": 7,
+          "lost": [],
+          "gained": [
+            "multi-file"
+          ],
+          "both_failed": [
+            "python-1",
+            "python-3",
+            "python-5"
+          ]
+        },
+        "passed": 7
+      }
+    ]
+  }
+}

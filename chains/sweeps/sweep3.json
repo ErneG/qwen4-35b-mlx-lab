@@ -1,0 +1,6 @@
+[
+ {"name": "A-r16-l1-aug", "variant": "A", "modules": "writers+attn", "rank": 16, "scale": 2.0, "lam": 1.0, "lr": 1e-4,
+  "bs": 4, "abs": 4, "targets": "t44s4+t44+bwtet+aug-t44s4", "pmin": 0.8, "per_prompt": 2, "evals": [50, 100, 150]},
+ {"name": "A-r32-l1-aug-lr2e4", "variant": "A", "modules": "writers+attn", "rank": 32, "scale": 2.0, "lam": 1.0, "lr": 2e-4,
+  "bs": 4, "abs": 4, "targets": "t44s4+t44+bwtet+aug-t44s4", "pmin": 0.8, "per_prompt": 2, "evals": [50, 100]}
+]

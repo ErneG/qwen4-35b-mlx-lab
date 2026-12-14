@@ -1,0 +1,575 @@
+{
+  "stock": true,
+  "pairs": 1,
+  "deploy": false,
+  "warmup": [],
+  "runs": [
+    {
+      "mode": "finish",
+      "result": {
+        "mode": "grammar",
+        "rows": [
+          {
+            "id": "sort",
+            "actions": [
+              "show"
+            ],
+            "invalid": 0,
+            "failed": 0,
+            "ok": false,
+            "output": 167,
+            "thinking": 75,
+            "calls": 2,
+            "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+            "first_action_s": 5.050949666998349,
+            "seconds": 11.0156759590609
+          },
+          {
+            "id": "port",
+            "actions": [
+              "show",
+              "plus",
+              "test"
+            ],
+            "invalid": 0,
+            "failed": 0,
+            "ok": true,
+            "output": 253,
+            "thinking": 168,
+            "calls": 4,
+            "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+            "first_action_s": 5.032572375028394,
+            "seconds": 15.623878750018775
+          },
+          {
+            "id": "rename",
+            "actions": [
+              "show",
+              "rename",
+              "app"
+            ],
+            "invalid": 0,
+            "failed": 0,
+            "ok": true,
+            "output": 143,
+            "thinking": 60,
+            "calls": 4,
+            "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+            "first_action_s": 5.041703916969709,
+            "seconds": 15.623860499938019
+          }
+        ],
+        "turns": [
+          {
+            "inputs": "136beb95b60c8e098779598ea24c687c822425ee68c5ad6830c179a90bf653f0",
+            "outputs": "0a778d587a7698b29206706a973e9045a65b06dbfd9f44e62c67e6e34e4bf477",
+            "rows": 3,
+            "lengths": [
+              303,
+              295,
+              258
+            ],
+            "steps": 99,
+            "stopped": 3,
+            "stops": [
+              99,
+              67,
+              53
+            ],
+            "ends": [
+              248059,
+              248059,
+              248059
+            ],
+            "padded_steps": 99,
+            "checkpoints": [
+              {
+                "step": 99,
+                "live": [
+                  0,
+                  1,
+                  2
+                ],
+                "offsets": [
+                  401,
+                  393,
+                  356
+                ],
+                "state": "a582e9fc87ce542b8d50bbe272f70cf183f02b72bc9dde9ad88e56b0da6e5b6d"
+              }
+            ],
+            "forced": [],
+            "pair_cycles": 0,
+            "constrained": [
+              0,
+              1,
+              2
+            ],
+            "formats": [
+              {
+                "kind": "one",
+                "boundary": true
+              },
+              {
+                "kind": "one",
+                "boundary": true
+              },
+              {
+                "kind": "one",
+                "boundary": true
+              }
+            ]
+          },
+          {
+            "inputs": "6111b65d0ccf64cf6f19a4c2c2d4f659a5d6cf48a212b0ad9a37254ca2803dea",
+            "outputs": "d522044cd5def993fef692134632307bbb45d309b025e625d757c20f254309c4",
+            "rows": 3,
+            "lengths": [
+              1044,
+              434,
+              343
+            ],
+            "steps": 115,
+            "stopped": 3,
+            "stops": [
+              96,
+              26,
+              115
+            ],
+            "ends": [
+              248059,
+              248059,
+              248046
+            ],
+            "padded_steps": 115,
+            "checkpoints": [
+              {
+                "step": 115,
+                "live": [
+                  0,
+                  1,
+                  2
+                ],
+                "offsets": [
+                  1158,
+                  548,
+                  457
+                ],
+                "state": "f0ef7183d008d005de74739c4a9dd1d78b3b0e520c8469052347c8028b883586"
+              }
+            ],
+            "forced": [],
+            "pair_cycles": 0,
+            "constrained": [
+              0,
+              1
+            ],
+            "formats": [
+              {
+                "kind": "one",
+                "boundary": true
+              },
+              {
+                "kind": "one",
+                "boundary": true
+              },
+              {
+                "kind": "mixed",
+                "boundary": false
+              }
+            ]
+          },
+          {
+            "inputs": "a2e0f15d36138e96ac0dbba96b8d81ce5cdf9ed07da19c7b650e8699524c7c12",
+            "outputs": "49c923611f262874ee804c940463016b7d3241d6b35b694e8638a3c8b22cfb69",
+            "rows": 2,
+            "lengths": [
+              1155,
+              481
+            ],
+            "steps": 26,
+            "stopped": 2,
+            "stops": [
+              26,
+              26
+            ],
+            "ends": [
+              248059,
+              248059
+            ],
+            "padded_steps": 26,
+            "checkpoints": [
+              {
+                "step": 26,
+                "live": [
+                  0,
+                  1
+                ],
+                "offsets": [
+                  1180,
+                  506
+                ],
+                "state": "364c8205d22cb76cf7628503c12f0de37fb3e7f321b99907ca0b9738822ed4cc"
+              }
+            ],
+            "forced": [],
+            "pair_cycles": 0,
+            "constrained": [
+              0,
+              1
+            ],
+            "formats": [
+              {
+                "kind": "one",
+                "boundary": true
+              },
+              {
+                "kind": "one",
+                "boundary": true
+              }
+            ]
+          },
+          {
+            "inputs": "cb0e65c8e5b172efb28f09143d58d7cb4692b114151fb270d88e6ed1461a4252",
+            "outputs": "067de24aca9b8f3444abfc63ed2494140d19d9935e5184207c31f7d47dd97abf",
+            "rows": 2,
+            "lengths": [
+              1194,
+              523
+            ],
+            "steps": 33,
+            "stopped": 2,
+            "stops": [
+              33,
+              25
+            ],
+            "ends": [
+              248046,
+              248046
+            ],
+            "padded_steps": 33,
+            "checkpoints": [
+              {
+                "step": 33,
+                "live": [
+                  0,
+                  1
+                ],
+                "offsets": [
+                  1226,
+                  555
+                ],
+                "state": "f2600d6292c658ce821b2091bc44bc37e6efa22cdec917670261ca6b6d87049c"
+              }
+            ],
+            "forced": [],
+            "pair_cycles": 0,
+            "constrained": [],
+            "formats": [
+              {
+                "kind": "text",
+                "boundary": false
+              },
+              {
+                "kind": "text",
+                "boundary": false
+              }
+            ]
+          }
+        ],
+        "seconds": 15.625057625002228,
+        "passed": 2
+      },
+      "work": {
+        "forwards": 269,
+        "queued": 99,
+        "skipped_heads": 23,
+        "constrained_rows": 168
+      }
+    }
+  ],
+  "rest_s": 0,
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": null,
+    "embedding": "mapped"
+  },
+  "greedy": {
+    "mode": "greedy",
+    "result": {
+      "mode": "grammar",
+      "rows": [
+        {
+          "id": "sort",
+          "actions": [
+            "show"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 167,
+          "thinking": 75,
+          "calls": 2,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 10.634207832976244,
+          "seconds": 16.77861933305394
+        },
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 253,
+          "thinking": 168,
+          "calls": 4,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 10.614050291944295,
+          "seconds": 21.836913791950792
+        },
+        {
+          "id": "rename",
+          "actions": [
+            "show",
+            "rename",
+            "app"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 143,
+          "thinking": 60,
+          "calls": 4,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 10.624807709013112,
+          "seconds": 21.837153709027916
+        }
+      ],
+      "turns": [
+        {
+          "inputs": "136beb95b60c8e098779598ea24c687c822425ee68c5ad6830c179a90bf653f0",
+          "outputs": "0a778d587a7698b29206706a973e9045a65b06dbfd9f44e62c67e6e34e4bf477",
+          "rows": 3,
+          "lengths": [
+            303,
+            295,
+            258
+          ],
+          "steps": 99,
+          "stopped": 3,
+          "stops": [
+            99,
+            67,
+            53
+          ],
+          "ends": [
+            248059,
+            248059,
+            248059
+          ],
+          "padded_steps": 99,
+          "checkpoints": [
+            {
+              "step": 99,
+              "live": [
+                0,
+                1,
+                2
+              ],
+              "offsets": [
+                401,
+                393,
+                356
+              ],
+              "state": "a582e9fc87ce542b8d50bbe272f70cf183f02b72bc9dde9ad88e56b0da6e5b6d"
+            }
+          ],
+          "forced": [],
+          "pair_cycles": 0,
+          "constrained": [
+            0,
+            1,
+            2
+          ],
+          "formats": [
+            {
+              "kind": "one",
+              "boundary": true
+            },
+            {
+              "kind": "one",
+              "boundary": true
+            },
+            {
+              "kind": "one",
+              "boundary": true
+            }
+          ]
+        },
+        {
+          "inputs": "6111b65d0ccf64cf6f19a4c2c2d4f659a5d6cf48a212b0ad9a37254ca2803dea",
+          "outputs": "d522044cd5def993fef692134632307bbb45d309b025e625d757c20f254309c4",
+          "rows": 3,
+          "lengths": [
+            1044,
+            434,
+            343
+          ],
+          "steps": 115,
+          "stopped": 3,
+          "stops": [
+            96,
+            26,
+            115
+          ],
+          "ends": [
+            248059,
+            248059,
+            248046
+          ],
+          "padded_steps": 115,
+          "checkpoints": [
+            {
+              "step": 115,
+              "live": [
+                0,
+                1,
+                2
+              ],
+              "offsets": [
+                1158,
+                548,
+                457
+              ],
+              "state": "f0ef7183d008d005de74739c4a9dd1d78b3b0e520c8469052347c8028b883586"
+            }
+          ],
+          "forced": [],
+          "pair_cycles": 0,
+          "constrained": [
+            0,
+            1
+          ],
+          "formats": [
+            {
+              "kind": "one",
+              "boundary": true
+            },
+            {
+              "kind": "one",
+              "boundary": true
+            },
+            {
+              "kind": "mixed",
+              "boundary": false
+            }
+          ]
+        },
+        {
+          "inputs": "a2e0f15d36138e96ac0dbba96b8d81ce5cdf9ed07da19c7b650e8699524c7c12",
+          "outputs": "49c923611f262874ee804c940463016b7d3241d6b35b694e8638a3c8b22cfb69",
+          "rows": 2,
+          "lengths": [
+            1155,
+            481
+          ],
+          "steps": 26,
+          "stopped": 2,
+          "stops": [
+            26,
+            26
+          ],
+          "ends": [
+            248059,
+            248059
+          ],
+          "padded_steps": 26,
+          "checkpoints": [
+            {
+              "step": 26,
+              "live": [
+                0,
+                1
+              ],
+              "offsets": [
+                1180,
+                506
+              ],
+              "state": "364c8205d22cb76cf7628503c12f0de37fb3e7f321b99907ca0b9738822ed4cc"
+            }
+          ],
+          "forced": [],
+          "pair_cycles": 0,
+          "constrained": [
+            0,
+            1
+          ],
+          "formats": [
+            {
+              "kind": "one",
+              "boundary": true
+            },
+            {
+              "kind": "one",
+              "boundary": true
+            }
+          ]
+        },
+        {
+          "inputs": "cb0e65c8e5b172efb28f09143d58d7cb4692b114151fb270d88e6ed1461a4252",
+          "outputs": "067de24aca9b8f3444abfc63ed2494140d19d9935e5184207c31f7d47dd97abf",
+          "rows": 2,
+          "lengths": [
+            1194,
+            523
+          ],
+          "steps": 33,
+          "stopped": 2,
+          "stops": [
+            33,
+            25
+          ],
+          "ends": [
+            248046,
+            248046
+          ],
+          "padded_steps": 33,
+          "checkpoints": [
+            {
+              "step": 33,
+              "live": [
+                0,
+                1
+              ],
+              "offsets": [
+                1226,
+                555
+              ],
+              "state": "f2600d6292c658ce821b2091bc44bc37e6efa22cdec917670261ca6b6d87049c"
+            }
+          ],
+          "forced": [],
+          "pair_cycles": 0,
+          "constrained": [],
+          "formats": [
+            {
+              "kind": "text",
+              "boundary": false
+            },
+            {
+              "kind": "text",
+              "boundary": false
+            }
+          ]
+        }
+      ],
+      "seconds": 21.83981325000059,
+      "passed": 2
+    },
+    "work": null
+  }
+}

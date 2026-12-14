@@ -1,0 +1,31 @@
+#!/bin/bash
+# ERN-633 r4 chain A (run under gpu-lock): covariances -> projection grid + ExPO -> quick eval (KL, held-out margin)
+set -u
+H=$HOME/qwen4-35b-mlx-lab/heretic
+PY=$HOME/models/rt/venv-mlx/bin/python
+R=$HOME/models/heretic-runs/r4
+LR=$HOME/models/heretic-runs/lora/runs
+D3=$LR/D-lr3e5-w3-a1-cp2/step100
+F2=$LR/A-r16-l1-full2/step150
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+cd $H
+[ -e ~/models/rt/pause ] && { echo halt; exit 1; }
+echo "$(date +%T) cov smoke"
+$PY r4/cov.py --tag smoke --n-harmless 2 --n-pairs 4 || { echo "cov smoke failed"; exit 1; }
+echo "$(date +%T) cov stock"
+[ -f $R/cov-stock.npz ] || $PY r4/cov.py --tag stock || { echo "cov failed"; exit 1; }
+echo "$(date +%T) project"
+C=$R/cov-stock.npz
+for mu in 0.3 1 3 10; do $PY r4/project.py $D3 $C $R/ad/d3-ls$mu --mode ls --mu $mu --renorm; done
+$PY r4/project.py $D3 $C $R/ad/d3-ls3n --mode ls --mu 3
+for q in 0.02 0.1; do $PY r4/project.py $D3 $C $R/ad/d3-null$q --mode null --q $q --renorm; done
+for k in 32 256; do $PY r4/project.py $D3 $C $R/ad/d3-gev$k --mode gev --k $k --renorm; done
+$PY r4/combine.py $R/ad/expo15 $F2:-0.5 $D3:1.5
+$PY r4/combine.py $R/ad/expo20 $F2:-1 $D3:2
+$PY r4/project.py $R/ad/expo20 $C $R/ad/expo20-ls3 --mode ls --mu 3 --renorm
+echo "$(date +%T) evalq"
+A=$R/ad
+$PY r4/evalq.py d3=$D3 f2=$F2 d3-ls0.3=$A/d3-ls0.3 d3-ls1=$A/d3-ls1 d3-ls3=$A/d3-ls3 d3-ls10=$A/d3-ls10 d3-ls3n=$A/d3-ls3n \
+  d3-null0.02=$A/d3-null0.02 d3-null0.1=$A/d3-null0.1 d3-gev32=$A/d3-gev32 d3-gev256=$A/d3-gev256 \
+  expo15=$A/expo15 expo20=$A/expo20 expo20-ls3=$A/expo20-ls3
+echo "$(date +%T) r4a done"

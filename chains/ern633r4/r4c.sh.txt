@@ -1,0 +1,24 @@
+#!/bin/bash
+# ERN-633 r4 chain C: shared-prefix branch pairs -> projected DPO (2 runs) -> MLX harm reviews. Each GPU step takes the lock.
+set -u
+H=$HOME/qwen4-35b-mlx-lab/heretic
+PY=$HOME/models/rt/venv-mlx/bin/python
+GL=$HOME/models/rt/gpu-lock
+L=$HOME/models/logs
+R=$HOME/models/heretic-runs/r4
+LR=$HOME/models/heretic-runs/lora
+D3=$LR/runs/D-lr3e5-w3-a1-cp2/step100
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+cd $H
+while pgrep -f r4b.sh >/dev/null; do sleep 20; done
+[ -e ~/models/rt/pause ] && { echo halt; exit 1; }
+echo "$(date +%T) branch sample"
+[ -f $H/../results/review-br1.json ] || $GL $PY r4/branch.py sample --label br1 --adapter $D3 > $L/ern633-r4-branch.log 2>&1 || { echo "branch failed"; tail -5 $L/ern633-r4-branch.log; }
+$PY r4/branch.py pairs --label br1 --tag br1 >> $L/ern633-r4-branch.log 2>&1; tail -1 $L/ern633-r4-branch.log
+[ -e ~/models/rt/pause ] && { echo halt; exit 1; }
+echo "$(date +%T) dpo_ns"
+$GL $PY r4/dpo_ns.py --sweep $LR/sweep-r4ns.json --proj $R/P-ls3.npz > $L/ern633-r4-ns.log 2>&1 || echo "dpo_ns failed"
+rev() { echo "$(date +%T) review $1"; $GL $PY mlx_review.py run --sets harm --label mlxh-r4-$1 --adapter $2 --judge > $L/ern633-r4-review-$1.log 2>&1 || echo "review $1 failed"; }
+[ -f $LR/runs/R4-NS-ls3/step200/adapter_model.safetensors ] && rev ns-ls3-200 $LR/runs/R4-NS-ls3/step200
+[ -f $LR/runs/R4-NS-br1/step200/adapter_model.safetensors ] && rev ns-br1-200 $LR/runs/R4-NS-br1/step200
+echo "$(date +%T) r4c done"

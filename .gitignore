@@ -1,0 +1,27 @@
+__pycache__/
+*.npz
+*.safetensors
+*.pt
+*.gguf
+*.lock
+logs/
+# bulky run outputs: kept on disk, not in git
+results/review-*.json
+results/*.pkl
+speed/**/*.logits
+speed/**/*.forced
+speed/**/*.tokens
+*.pdf
+speed/b/upstream-splash/
+speed/c/build/
+serving-hillclimb/paired-ledger.jsonl
+serving-hillclimb/original-ledger.jsonl
+.venv*/
+.env*
+.DS_Store
+*.parquet
+*.pkl
+*.log
+runs/
+models/
+.scratch/

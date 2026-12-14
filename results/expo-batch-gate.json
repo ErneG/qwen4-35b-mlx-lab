@@ -1,0 +1,293 @@
+{
+  "custom": {
+    "summary": {
+      "greedy": {
+        "tps": {
+          "median": 183.5453392866957,
+          "low": 178.31409232144676,
+          "high": 186.36088270228964
+        },
+        "prefill_s": {
+          "median": 1.305474041029811,
+          "low": 1.2687336669769138,
+          "high": 1.3683001670287922
+        },
+        "seconds": {
+          "median": 0.6973753760103136,
+          "low": 0.6868394168559462,
+          "high": 0.7178344590356573
+        },
+        "peak_gib": {
+          "median": 37.11588663049042,
+          "low": 37.11587013117969,
+          "high": 37.11588689498603
+        },
+        "total_s": {
+          "median": 2.0028494170401245,
+          "low": 1.95557308383286,
+          "high": 2.0676542090950534
+        }
+      },
+      "history": {
+        "tps": {
+          "median": 160.00074181583983,
+          "low": 146.51698071026058,
+          "high": 160.14583257156235
+        },
+        "prefill_s": {
+          "median": 1.3325498329941183,
+          "low": 1.2801008749520406,
+          "high": 1.3569436250254512
+        },
+        "seconds": {
+          "median": 0.7999962909379974,
+          "low": 0.799271501135081,
+          "high": 0.8736188759794459
+        },
+        "peak_gib": {
+          "median": 38.40819347463548,
+          "low": 38.3706908877939,
+          "high": 38.4081968460232
+        },
+        "total_s": {
+          "median": 2.13236916589085,
+          "low": 2.080097165890038,
+          "high": 2.2121344169136137
+        }
+      },
+      "delayed": {
+        "tps": {
+          "median": 165.10771916665865,
+          "low": 159.87707770775754,
+          "high": 169.50598393562822
+        },
+        "prefill_s": {
+          "median": 1.3274947500322014,
+          "low": 1.286128917010501,
+          "high": 1.3756894579855725
+        },
+        "seconds": {
+          "median": 0.7752514579333365,
+          "low": 0.755135582992807,
+          "high": 0.8006150840083137
+        },
+        "peak_gib": {
+          "median": 37.47021846380085,
+          "low": 37.47021486517042,
+          "high": 37.47023489139974
+        },
+        "total_s": {
+          "median": 2.0826303330250084,
+          "low": 2.0562109170714393,
+          "high": 2.1763045419938862
+        }
+      }
+    },
+    "blockers": [
+      "history changed tokens",
+      "history changed recurrent state",
+      "history has higher median or worst prefill_s",
+      "history has higher median or worst seconds",
+      "history has higher median or worst total_s",
+      "delayed changed tokens",
+      "delayed changed recurrent state",
+      "delayed has higher median or worst prefill_s",
+      "delayed has higher median or worst seconds",
+      "delayed has higher median or worst total_s"
+    ]
+  },
+  "stock": {
+    "summary": {
+      "greedy": {
+        "tps": {
+          "median": 220.00046274562027,
+          "low": 143.9017152951618,
+          "high": 228.049189794152
+        },
+        "prefill_s": {
+          "median": 1.2385588330216706,
+          "low": 1.146898292005062,
+          "high": 1.3420054159360006
+        },
+        "seconds": {
+          "median": 0.5818169580306858,
+          "low": 0.5612824150593951,
+          "high": 0.8894959989702329
+        },
+        "peak_gib": {
+          "median": 36.975720840506256,
+          "low": 36.975694510154426,
+          "high": 36.97572820726782
+        },
+        "total_s": {
+          "median": 1.8334489179542288,
+          "low": 1.7081807070644572,
+          "high": 2.2315014149062335
+        }
+      },
+      "history": {
+        "tps": {
+          "median": 188.0325372665265,
+          "low": 163.7324690825934,
+          "high": 195.35712694272993
+        },
+        "prefill_s": {
+          "median": 1.2922201249748468,
+          "low": 1.150040208012797,
+          "high": 1.346125416108407
+        },
+        "seconds": {
+          "median": 0.680733248940669,
+          "low": 0.6552102910354733,
+          "high": 0.7817630841163918
+        },
+        "peak_gib": {
+          "median": 38.25683695357293,
+          "low": 38.187038036994636,
+          "high": 38.290070592425764
+        },
+        "total_s": {
+          "median": 1.9729533739155158,
+          "low": 1.8052504990482703,
+          "high": 2.083686250145547
+        }
+      },
+      "delayed": {
+        "tps": {
+          "median": 205.14494452252848,
+          "low": 189.25109213907518,
+          "high": 213.74550595368737
+        },
+        "prefill_s": {
+          "median": 1.1815881669754162,
+          "low": 1.1593567080562934,
+          "high": 1.2574342089938
+        },
+        "seconds": {
+          "median": 0.6239490829175338,
+          "low": 0.5988429998978972,
+          "high": 0.6763501259265468
+        },
+        "peak_gib": {
+          "median": 37.35022049769759,
+          "low": 37.35013744048774,
+          "high": 37.3503893930465
+        },
+        "total_s": {
+          "median": 1.857938292901963,
+          "low": 1.7581997079541907,
+          "high": 1.9102817921666428
+        }
+      }
+    },
+    "blockers": [
+      "history changed tokens",
+      "history changed recurrent state",
+      "history has higher median or worst prefill_s",
+      "history has higher median or worst seconds",
+      "history has higher median or worst total_s",
+      "delayed changed tokens",
+      "delayed changed recurrent state",
+      "delayed has higher median or worst seconds",
+      "delayed has higher median or worst total_s"
+    ]
+  },
+  "prefill": {
+    "summary": {
+      "greedy": {
+        "tps": {
+          "median": 173.9032278360129,
+          "low": 169.20552979639226,
+          "high": 181.40486761425765
+        },
+        "prefill_s": {
+          "median": 1.4210127920378,
+          "low": 1.3228806670522317,
+          "high": 1.508583958959207
+        },
+        "seconds": {
+          "median": 0.7360415421426296,
+          "low": 0.7056039988528937,
+          "high": 0.7564764588605613
+        },
+        "peak_gib": {
+          "median": 35.51898381765932,
+          "low": 35.518967426382005,
+          "high": 35.51898381765932
+        },
+        "total_s": {
+          "median": 2.145119833992794,
+          "low": 2.0399919567862526,
+          "high": 2.2446255011018366
+        }
+      },
+      "pipeline": {
+        "tps": {
+          "median": 177.85534249118487,
+          "low": 172.90017170000596,
+          "high": 185.65847517491395
+        },
+        "prefill_s": {
+          "median": 1.3562391670420766,
+          "low": 1.3265189999947324,
+          "high": 1.464090875000693
+        },
+        "seconds": {
+          "median": 0.7196859999094158,
+          "low": 0.6894379579462111,
+          "high": 0.7403115840861574
+        },
+        "peak_gib": {
+          "median": 35.518984398804605,
+          "low": 35.51660467963666,
+          "high": 35.51898443605751
+        },
+        "total_s": {
+          "median": 2.077683626092039,
+          "low": 2.0373592079849914,
+          "high": 2.2044024590868503
+        }
+      }
+    },
+    "blockers": [
+      "terminal lacks five timing pairs",
+      "terminal unsolved port",
+      "terminal unsolved rename",
+      "terminal missing prior Splash success port",
+      "5 lacks five timing pairs",
+      "5 unsolved held-order2-L2-1",
+      "5 missing prior Splash success held-order2-L2-1",
+      "6 lacks five timing pairs",
+      "6 unsolved python-3"
+    ],
+    "task_checks": {
+      "terminal": {
+        "control_pass": 1,
+        "candidate_pass": 1,
+        "lost_vs_control": [],
+        "lost_vs_prior_splash": [
+          "port"
+        ]
+      },
+      "5": {
+        "control_pass": 31,
+        "candidate_pass": 31,
+        "lost_vs_control": [],
+        "lost_vs_prior_splash": [
+          "held-order2-L2-1"
+        ]
+      },
+      "6": {
+        "control_pass": 31,
+        "candidate_pass": 31,
+        "lost_vs_control": [],
+        "lost_vs_prior_splash": []
+      }
+    }
+  },
+  "local_checks_passed": false,
+  "outside_scope": [
+    "Official paired Terminal-Bench 2.1",
+    "Production runtime comparison"
+  ]
+}

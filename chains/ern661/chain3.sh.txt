@@ -1,0 +1,8 @@
+#!/bin/bash
+# ERN-661 chain 3: eval A1 (merged 8-bit, 3 seeds) as soon as A1 training is done (chain 2 skips seeds already in the file).
+cd ~/qwen4-35b-mlx-lab/think-eff
+PY=~/models/rt/venv-mlx/bin/python; L=~/models/rt/gpu-lock; T=~/models/think-eff
+until [ -e $T/runs/A1/done ]; do sleep 20; done
+last=$(ls -d $T/runs/A1/step* | sort -V | tail -1)
+for s in 0 1 2; do [ -e ~/models/rt/pause ] && exit 0; $L $PY te.py eval --name A1-m8 --adapter $last --merge --seeds $s; done
+echo CHAIN3 DONE

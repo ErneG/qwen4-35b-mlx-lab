@@ -1,0 +1,65 @@
+{
+  "teacher": "3d93b0fd7feba27c543064a0a880e0409b8aff480983646a83d0496408563a16",
+  "draft": "50dd263ecee4e8e8ec26c1a7c3d3b9630450305483c35cad2f4b60cb7ad3dc9d",
+  "trace": "766da13d52ca70aaab06f60576525c78158eeeb56e93ed26083b9e0bca8f9e2f",
+  "seed": 662,
+  "rank": 32,
+  "epochs": 3,
+  "prompts": 84,
+  "blocks": {
+    "train": 2888,
+    "dev": 600,
+    "test": 576
+  },
+  "scores": {
+    "relative_error": 0.0019105712417513132,
+    "agreement": 1.0
+  },
+  "adapter": "7473f930beed553887542584fbd7589cef151e5174b7f11aa4efcf6a7214417e",
+  "dev": [
+    {
+      "scale": 0,
+      "mean": 4.883333333333334
+    },
+    {
+      "scale": 0.125,
+      "mean": 4.895
+    },
+    {
+      "scale": 0.25,
+      "mean": 4.933333333333334
+    },
+    {
+      "scale": 0.5,
+      "mean": 4.99
+    },
+    {
+      "scale": 1,
+      "mean": 5.108333333333333
+    }
+  ],
+  "scale": 1,
+  "test": {
+    "code": {
+      "before": 5.314917127071824,
+      "after": 5.30939226519337,
+      "oracle": 7.18232044198895
+    },
+    "reason": {
+      "before": 5.653631284916201,
+      "after": 5.849162011173185,
+      "oracle": 7.391061452513966
+    },
+    "tool": {
+      "before": 4.560185185185185,
+      "after": 4.949074074074074,
+      "oracle": 6.074074074074074
+    },
+    "all": {
+      "before": 5.137152777777778,
+      "after": 5.342013888888889,
+      "oracle": 6.831597222222222
+    }
+  },
+  "merged": "074def10fbaa76d6f9067fd19e2baa2bd8c09e2e4efb22f3cbe56e2120372e9d"
+}

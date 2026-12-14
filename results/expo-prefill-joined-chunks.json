@@ -1,0 +1,233 @@
+{
+  "scope": "MLX fresh cache through final logits, excludes host checks and hashing",
+  "chunks": [
+    2048,
+    2048,
+    198,
+    1
+  ],
+  "layer_stops": [
+    14,
+    27,
+    40
+  ],
+  "pairs": 5,
+  "warmup": [
+    {
+      "mode": "control",
+      "stages_s": [
+        5.9552118339343,
+        4.506260041962378,
+        0.62668170791585,
+        0.137147834058851
+      ],
+      "peak_gib": 36.61239744536579,
+      "joined_layers": 0,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1",
+      "positions": "b2bbbeb3fd3567ca599e654522cfda9bb3567bedfabda0ae10da76d095aaefe7"
+    },
+    {
+      "mode": "joined",
+      "stages_s": [
+        0.6855628750054166,
+        0.6140310410410166,
+        0.6814582500373945,
+        0.2917735839728266
+      ],
+      "peak_gib": 36.3848631195724,
+      "joined_layers": 40,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1",
+      "positions": "b2bbbeb3fd3567ca599e654522cfda9bb3567bedfabda0ae10da76d095aaefe7"
+    }
+  ],
+  "runs": [
+    {
+      "mode": "control",
+      "stages_s": [
+        0.7911932920105755,
+        0.8580488750012591,
+        0.16082929202821106,
+        0.02961999992839992
+      ],
+      "peak_gib": 37.123460195958614,
+      "joined_layers": 0,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1",
+      "positions": "b2bbbeb3fd3567ca599e654522cfda9bb3567bedfabda0ae10da76d095aaefe7"
+    },
+    {
+      "mode": "joined",
+      "stages_s": [
+        0.6414072499610484,
+        0.6099817079957575,
+        0.6712677079485729,
+        0.3019951250171289
+      ],
+      "peak_gib": 36.3848631195724,
+      "joined_layers": 40,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1",
+      "positions": "b2bbbeb3fd3567ca599e654522cfda9bb3567bedfabda0ae10da76d095aaefe7"
+    },
+    {
+      "mode": "joined",
+      "stages_s": [
+        0.634729125071317,
+        0.5872440839884803,
+        0.6933116669533774,
+        0.27443566592410207
+      ],
+      "peak_gib": 36.3848631195724,
+      "joined_layers": 40,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1",
+      "positions": "b2bbbeb3fd3567ca599e654522cfda9bb3567bedfabda0ae10da76d095aaefe7"
+    },
+    {
+      "mode": "control",
+      "stages_s": [
+        0.7950352079933509,
+        0.8917478329967707,
+        0.15522479196079075,
+        0.0358612920390442
+      ],
+      "peak_gib": 37.123460195958614,
+      "joined_layers": 0,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1",
+      "positions": "b2bbbeb3fd3567ca599e654522cfda9bb3567bedfabda0ae10da76d095aaefe7"
+    },
+    {
+      "mode": "control",
+      "stages_s": [
+        0.7988547079730779,
+        0.9108970829984173,
+        0.15330804092809558,
+        0.02840549999382347
+      ],
+      "peak_gib": 37.123460195958614,
+      "joined_layers": 0,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1",
+      "positions": "b2bbbeb3fd3567ca599e654522cfda9bb3567bedfabda0ae10da76d095aaefe7"
+    },
+    {
+      "mode": "joined",
+      "stages_s": [
+        0.6530850830022246,
+        0.5902091669850051,
+        0.6874616669956595,
+        0.25569079210981727
+      ],
+      "peak_gib": 36.3848631195724,
+      "joined_layers": 40,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1",
+      "positions": "b2bbbeb3fd3567ca599e654522cfda9bb3567bedfabda0ae10da76d095aaefe7"
+    },
+    {
+      "mode": "joined",
+      "stages_s": [
+        0.6558162500150502,
+        0.6016708749812096,
+        0.6912411249941215,
+        0.27277033298742026
+      ],
+      "peak_gib": 36.3848631195724,
+      "joined_layers": 40,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1",
+      "positions": "b2bbbeb3fd3567ca599e654522cfda9bb3567bedfabda0ae10da76d095aaefe7"
+    },
+    {
+      "mode": "control",
+      "stages_s": [
+        0.8120263329474255,
+        0.9505622499855235,
+        0.15453545900527388,
+        0.02798437501769513
+      ],
+      "peak_gib": 37.123460195958614,
+      "joined_layers": 0,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1",
+      "positions": "b2bbbeb3fd3567ca599e654522cfda9bb3567bedfabda0ae10da76d095aaefe7"
+    },
+    {
+      "mode": "control",
+      "stages_s": [
+        0.8254443330224603,
+        0.9525984160136431,
+        0.1565377089427784,
+        0.028198666987009346
+      ],
+      "peak_gib": 37.123460195958614,
+      "joined_layers": 0,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1",
+      "positions": "b2bbbeb3fd3567ca599e654522cfda9bb3567bedfabda0ae10da76d095aaefe7"
+    },
+    {
+      "mode": "joined",
+      "stages_s": [
+        0.6650102910352871,
+        0.640042458078824,
+        0.7551857500802726,
+        0.33628641604445875
+      ],
+      "peak_gib": 36.3848631195724,
+      "joined_layers": 40,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1",
+      "positions": "b2bbbeb3fd3567ca599e654522cfda9bb3567bedfabda0ae10da76d095aaefe7"
+    }
+  ],
+  "deploy": false,
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "inputs": "2aa30a6b6720902297e8e4aa8389c7ce44564f9f84c671349d18ff2a0e05e997",
+  "summary": {
+    "exact": true,
+    "correctness_only": false,
+    "control": {
+      "median_s": 1.8914653318934143,
+      "min_s": 1.8396914589684457,
+      "max_s": 1.9627791249658912,
+      "tokens_per_second": 2270.726260523408
+    },
+    "joined": {
+      "median_s": 2.2214985829778016,
+      "min_s": 2.1864467090927064,
+      "max_s": 2.3965249152388424,
+      "tokens_per_second": 1933.379581202694
+    },
+    "speedup": 0.8514366591933652,
+    "pair_speedups": [
+      0.826957039512944,
+      0.8575839195117471,
+      0.8650864089334707,
+      0.8755839107259762,
+      0.8190105233144538
+    ],
+    "wins": 0
+  }
+}

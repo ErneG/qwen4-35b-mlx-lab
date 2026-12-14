@@ -1,0 +1,73 @@
+{
+  "revision": "b4be5d497ee6c2ac6312aa32f88fdfead364422e",
+  "precision": "MLX affine 8-bit group 64",
+  "length": 32,
+  "prompts": 8,
+  "prompt_hash": "a0f88514de025417c2ae91af2adf4f212cb540bda881ee84c2e19781d97dde25",
+  "measure": "KL(Swift || variant), nats per position",
+  "runs": [
+    {
+      "adapter": "reason",
+      "strength": 0.04,
+      "n": 256,
+      "mean_kl": 0.008898363951248647,
+      "changed_top1": 7
+    },
+    {
+      "adapter": "code",
+      "strength": 0.04,
+      "n": 256,
+      "mean_kl": 0.007418622987328233,
+      "changed_top1": 5
+    },
+    {
+      "adapter": "format",
+      "strength": 0.04,
+      "n": 256,
+      "mean_kl": 0.0100841059572441,
+      "changed_top1": 5
+    },
+    {
+      "adapter": "tools",
+      "strength": 0.04,
+      "n": 256,
+      "mean_kl": 0.007764131249425203,
+      "changed_top1": 10
+    },
+    {
+      "adapter": "context",
+      "strength": 0.04,
+      "n": 256,
+      "mean_kl": 0.008239413574336423,
+      "changed_top1": 2
+    },
+    {
+      "adapter": "Task",
+      "strength": 1.0,
+      "n": 256,
+      "mean_kl": 0.009276552593249707,
+      "changed_top1": 5
+    },
+    {
+      "adapter": "Mix",
+      "strength": 1.0,
+      "n": 256,
+      "mean_kl": 0.00919188078578104,
+      "changed_top1": 4
+    },
+    {
+      "adapter": "Mix",
+      "strength": 0.5,
+      "n": 256,
+      "mean_kl": 0.008109145043992919,
+      "changed_top1": 6
+    },
+    {
+      "adapter": "restore",
+      "strength": 0.0,
+      "n": 256,
+      "mean_kl": 0.0,
+      "changed_top1": 0
+    }
+  ]
+}

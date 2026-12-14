@@ -1,0 +1,864 @@
+{
+  "batch": 8,
+  "steps": 16,
+  "pairs": 5,
+  "runs": [
+    {
+      "mode": "greedy",
+      "prefill_s": 1.3766162500251085,
+      "seconds": 0.7065855009714141,
+      "tps": 181.15288216928528,
+      "saturated_tps": 181.27941836266768,
+      "peak_gib": 37.115344752557576,
+      "cycles": 16,
+      "retained": "e9cd2f63abd0e87a9928a5d46054544ddbc4eab8e3ee07cbab21099aad4fe9f9",
+      "ragged": 0,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 0
+    },
+    {
+      "mode": "nax",
+      "prefill_s": 1.474688334041275,
+      "seconds": 0.7926166660618037,
+      "tps": 161.49042214312877,
+      "saturated_tps": 188.27610323067847,
+      "peak_gib": 37.483673431910574,
+      "cycles": 10,
+      "retained": "cf533ee5394aa5cee06497d32f301666fbcc7838edab6a88d36cb4ab2a8f8c37",
+      "ragged": 8,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "lengths_by_round": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "skipped_last_draft": true,
+      "live_stats": {
+        "rounds": 2,
+        "calls": 80,
+        "skipped": 320,
+        "padded": 0
+      },
+      "expert_stats": {
+        "eligible": 40,
+        "calls": 400
+      },
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 0
+    },
+    {
+      "mode": "nax",
+      "prefill_s": 1.6153782500186935,
+      "seconds": 0.8378015409689397,
+      "tps": 152.78081232933113,
+      "saturated_tps": 174.79743221020385,
+      "peak_gib": 37.48367150593549,
+      "cycles": 10,
+      "retained": "cf533ee5394aa5cee06497d32f301666fbcc7838edab6a88d36cb4ab2a8f8c37",
+      "ragged": 8,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "lengths_by_round": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "skipped_last_draft": true,
+      "live_stats": {
+        "rounds": 2,
+        "calls": 80,
+        "skipped": 320,
+        "padded": 0
+      },
+      "expert_stats": {
+        "eligible": 40,
+        "calls": 400
+      },
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 1
+    },
+    {
+      "mode": "greedy",
+      "prefill_s": 1.4108019160339609,
+      "seconds": 0.7243722502607852,
+      "tps": 176.70472599401484,
+      "saturated_tps": 176.83984083970822,
+      "peak_gib": 37.115390808321536,
+      "cycles": 16,
+      "retained": "e9cd2f63abd0e87a9928a5d46054544ddbc4eab8e3ee07cbab21099aad4fe9f9",
+      "ragged": 0,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 1
+    },
+    {
+      "mode": "greedy",
+      "prefill_s": 1.4664652500068769,
+      "seconds": 0.7116448748856783,
+      "tps": 179.86499238199738,
+      "saturated_tps": 179.99547200288558,
+      "peak_gib": 37.11542788427323,
+      "cycles": 16,
+      "retained": "e9cd2f63abd0e87a9928a5d46054544ddbc4eab8e3ee07cbab21099aad4fe9f9",
+      "ragged": 0,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 2
+    },
+    {
+      "mode": "nax",
+      "prefill_s": 1.427250458044,
+      "seconds": 0.7778262911597267,
+      "tps": 164.56116417607078,
+      "saturated_tps": 189.98391652238448,
+      "peak_gib": 37.48367495555431,
+      "cycles": 10,
+      "retained": "cf533ee5394aa5cee06497d32f301666fbcc7838edab6a88d36cb4ab2a8f8c37",
+      "ragged": 8,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "lengths_by_round": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "skipped_last_draft": true,
+      "live_stats": {
+        "rounds": 2,
+        "calls": 80,
+        "skipped": 320,
+        "padded": 0
+      },
+      "expert_stats": {
+        "eligible": 40,
+        "calls": 400
+      },
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 2
+    },
+    {
+      "mode": "nax",
+      "prefill_s": 1.375559291918762,
+      "seconds": 0.7708349999738857,
+      "tps": 166.05369502466334,
+      "saturated_tps": 192.78068991431746,
+      "peak_gib": 37.48367184493691,
+      "cycles": 10,
+      "retained": "cf533ee5394aa5cee06497d32f301666fbcc7838edab6a88d36cb4ab2a8f8c37",
+      "ragged": 8,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "lengths_by_round": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "skipped_last_draft": true,
+      "live_stats": {
+        "rounds": 2,
+        "calls": 80,
+        "skipped": 320,
+        "padded": 0
+      },
+      "expert_stats": {
+        "eligible": 40,
+        "calls": 400
+      },
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 3
+    },
+    {
+      "mode": "greedy",
+      "prefill_s": 1.4170724999858066,
+      "seconds": 0.7051868750713766,
+      "tps": 181.51217007129392,
+      "saturated_tps": 181.6564585516866,
+      "peak_gib": 37.115370334126055,
+      "cycles": 16,
+      "retained": "e9cd2f63abd0e87a9928a5d46054544ddbc4eab8e3ee07cbab21099aad4fe9f9",
+      "ragged": 0,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 3
+    },
+    {
+      "mode": "greedy",
+      "prefill_s": 1.4422672089422122,
+      "seconds": 0.7112161248223856,
+      "tps": 179.9734223292053,
+      "saturated_tps": 180.09312097915085,
+      "peak_gib": 37.11536937300116,
+      "cycles": 16,
+      "retained": "e9cd2f63abd0e87a9928a5d46054544ddbc4eab8e3ee07cbab21099aad4fe9f9",
+      "ragged": 0,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 4
+    },
+    {
+      "mode": "nax",
+      "prefill_s": 1.3958384589059278,
+      "seconds": 0.7676477088825777,
+      "tps": 166.74315381768352,
+      "saturated_tps": 193.0660122575128,
+      "peak_gib": 37.48367354366928,
+      "cycles": 10,
+      "retained": "cf533ee5394aa5cee06497d32f301666fbcc7838edab6a88d36cb4ab2a8f8c37",
+      "ragged": 8,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "lengths_by_round": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "skipped_last_draft": true,
+      "live_stats": {
+        "rounds": 2,
+        "calls": 80,
+        "skipped": 320,
+        "padded": 0
+      },
+      "expert_stats": {
+        "eligible": 40,
+        "calls": 400
+      },
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 4
+    }
+  ],
+  "deploy": false,
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "short_tail": true,
+  "invalidate_decode_padding": true,
+  "paired_experts": true,
+  "live_experts": true,
+  "cache_limit_mib": 128,
+  "names": [
+    "terminal/port",
+    "terminal/rename",
+    "terminal/sort",
+    "math-0",
+    "python-1",
+    "math-2",
+    "python-3",
+    "math-4"
+  ],
+  "inputs": "e930889ffa100ec164c505a98561b721e789736bc8079050a594e26cffb944d2",
+  "lengths": [
+    71,
+    57,
+    64,
+    79,
+    92,
+    79,
+    93,
+    79
+  ],
+  "first_prefill_length": 71,
+  "modes": [
+    "greedy",
+    "nax"
+  ],
+  "warmup": [
+    {
+      "mode": "greedy",
+      "prefill_s": 3.0091585410991684,
+      "seconds": 0.10651662503369153,
+      "tps": 150.21129325998785,
+      "saturated_tps": 150.58581458422492,
+      "peak_gib": 35.514834619127214,
+      "cycles": 2,
+      "retained": "64cbe474fae0d8f942e48fa4dfa16993c6e6a8797c50509ef843fcfcbb8e0c17",
+      "ragged": 0,
+      "state": "bbb0ceec5f2d2fd751cf8565dd89da8ad12dec8b2215c0a3d33d839be64834bd",
+      "output": "1ab6029fe4290aa9be79e3850124511f57b82980d150ffa13aff71f015c4e58a",
+      "abort_checked": false
+    },
+    {
+      "mode": "nax",
+      "prefill_s": 1.4160321250092238,
+      "seconds": 0.15489516698289663,
+      "tps": 103.29566965615334,
+      "saturated_tps": 177.29588865188518,
+      "peak_gib": 37.8991581434384,
+      "cycles": 2,
+      "retained": "8998a0154b4a71a490a1efc20006ff9d59a26890522e981cdcc24cb85b7b0b48",
+      "ragged": 2,
+      "state": "bbb0ceec5f2d2fd751cf8565dd89da8ad12dec8b2215c0a3d33d839be64834bd",
+      "output": "1ab6029fe4290aa9be79e3850124511f57b82980d150ffa13aff71f015c4e58a",
+      "abort_checked": true,
+      "lengths_by_round": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "skipped_last_draft": true,
+      "live_stats": {
+        "rounds": 1,
+        "calls": 40,
+        "skipped": 240,
+        "padded": 0
+      },
+      "expert_stats": {
+        "eligible": 40,
+        "calls": 120
+      }
+    }
+  ]
+}

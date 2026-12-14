@@ -1,0 +1,20 @@
+{
+  "prompt_tokens": 4295,
+  "samples_per_case": 5,
+  "stock_chunk": 2048,
+  "cases": {
+    "routes4": {"routes": 4},
+    "routes2": {"routes": 2},
+    "depth10": {"bypass": 10},
+    "depth20": {"bypass": 20},
+    "spans768": {"keep": 768},
+    "spans384": {"keep": 384},
+    "spans192": {"keep": 192},
+    "spans144": {"keep": 144},
+    "spans192-dense": {"keep": 192, "dense": true},
+    "embedding384": {"keep": 384, "embed": true},
+    "hidden768": {"keep": 768, "select_after": 4},
+    "recent512": {"window": 512},
+    "tile-global256": {"window": 512, "global_keys": 256}
+  }
+}

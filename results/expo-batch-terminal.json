@@ -1,0 +1,222 @@
+{
+  "suite": "terminal",
+  "runs": [
+    {
+      "mode": "greedy",
+      "rows": [
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 123,
+          "thinking": 37,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 8.722183917067014,
+          "seconds": 16.455069375107996
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show",
+            "numeric"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 177,
+          "thinking": 109,
+          "calls": 3,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 8.731432499946095,
+          "seconds": 19.9454498749692
+        },
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 127,
+          "thinking": 16,
+          "calls": 5,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 8.712137041031383,
+          "seconds": 23.88822583295405
+        }
+      ],
+      "turns": [
+        {
+          "inputs": "136beb95b60c8e098779598ea24c687c822425ee68c5ad6830c179a90bf653f0",
+          "outputs": "d9577962ae5330a5d1e30f54cc93bd9674745a4073909bb4580cf1f637d2ac9c",
+          "rows": 3,
+          "steps": 55,
+          "prefill_s": 6.147811417002231,
+          "seconds": 8.589876416954212,
+          "stopped": 3
+        },
+        {
+          "inputs": "149e142e6fba3db9fc6321ddd53ea35f814d691c42e8f0e5e27aa3d34c9fecce",
+          "outputs": "9adfdb9338319063d8990f0d0e7c7085c89c381f61086209274fb2d3b8459fe4",
+          "rows": 3,
+          "steps": 88,
+          "prefill_s": 4.032923208083957,
+          "seconds": 7.6093030830379575,
+          "stopped": 3
+        },
+        {
+          "inputs": "db3c9f897404f551a3e888d0f5a6f5ea2794f135e26c9326bd04da17d4d6b561",
+          "outputs": "218d2cc368000893d46e764488689aca762989dbfeb3a793b1c174e84d2a0682",
+          "rows": 2,
+          "steps": 51,
+          "prefill_s": 1.4422034579329193,
+          "seconds": 3.403242041938938,
+          "stopped": 2
+        },
+        {
+          "inputs": "d823f8dbf88c071bddd636ac810228d0d816c04b379bf1a9026987f844c82ee7",
+          "outputs": "47d899cdb6ac4f3182173faaa1f150d4bcbe3d9038307b75b8ab8381108f6a6f",
+          "rows": 1,
+          "steps": 27,
+          "prefill_s": 1.1209271249826998,
+          "seconds": 1.8850986249744892,
+          "stopped": 1
+        },
+        {
+          "inputs": "742be9b24eb3838ddd842325a0d3e7c0f765e3816401f394751240c51d52a4bd",
+          "outputs": "76c97f374ffd5d881d9889cc284fe9bb845757f7db12d3c365562b6dfa1da5d5",
+          "rows": 1,
+          "steps": 24,
+          "prefill_s": 1.1337412919383496,
+          "seconds": 1.8304293749388307,
+          "stopped": 1
+        }
+      ],
+      "seconds": 23.889302083058283,
+      "passed": 1,
+      "pair": 0
+    },
+    {
+      "mode": "pipeline",
+      "rows": [
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 123,
+          "thinking": 37,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 2.958993999985978,
+          "seconds": 7.756470125052147
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show",
+            "numeric"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 177,
+          "thinking": 109,
+          "calls": 3,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 2.964191332925111,
+          "seconds": 10.897516957949847
+        },
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 127,
+          "thinking": 16,
+          "calls": 5,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 2.9527555409586057,
+          "seconds": 14.413154916022904
+        }
+      ],
+      "turns": [
+        {
+          "inputs": "136beb95b60c8e098779598ea24c687c822425ee68c5ad6830c179a90bf653f0",
+          "outputs": "d9577962ae5330a5d1e30f54cc93bd9674745a4073909bb4580cf1f637d2ac9c",
+          "rows": 3,
+          "steps": 55,
+          "prefill_s": 0.9740803750464693,
+          "seconds": 2.854154125088826,
+          "stopped": 3
+        },
+        {
+          "inputs": "149e142e6fba3db9fc6321ddd53ea35f814d691c42e8f0e5e27aa3d34c9fecce",
+          "outputs": "9adfdb9338319063d8990f0d0e7c7085c89c381f61086209274fb2d3b8459fe4",
+          "rows": 3,
+          "steps": 88,
+          "prefill_s": 1.2470609589945525,
+          "seconds": 4.680067959008738,
+          "stopped": 3
+        },
+        {
+          "inputs": "db3c9f897404f551a3e888d0f5a6f5ea2794f135e26c9326bd04da17d4d6b561",
+          "outputs": "218d2cc368000893d46e764488689aca762989dbfeb3a793b1c174e84d2a0682",
+          "rows": 2,
+          "steps": 51,
+          "prefill_s": 1.304352083010599,
+          "seconds": 3.0143718330655247,
+          "stopped": 2
+        },
+        {
+          "inputs": "d823f8dbf88c071bddd636ac810228d0d816c04b379bf1a9026987f844c82ee7",
+          "outputs": "47d899cdb6ac4f3182173faaa1f150d4bcbe3d9038307b75b8ab8381108f6a6f",
+          "rows": 1,
+          "steps": 27,
+          "prefill_s": 1.0198822090169415,
+          "seconds": 1.6522131250239909,
+          "stopped": 1
+        },
+        {
+          "inputs": "742be9b24eb3838ddd842325a0d3e7c0f765e3816401f394751240c51d52a4bd",
+          "outputs": "76c97f374ffd5d881d9889cc284fe9bb845757f7db12d3c365562b6dfa1da5d5",
+          "rows": 1,
+          "steps": 24,
+          "prefill_s": 1.0281554999528453,
+          "seconds": 1.661810833029449,
+          "stopped": 1
+        }
+      ],
+      "seconds": 14.414167165989056,
+      "passed": 1,
+      "pair": 0
+    }
+  ],
+  "deploy": false,
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "identical": true
+}

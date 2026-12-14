@@ -1,0 +1,621 @@
+{
+  "label": "before",
+  "policy": "fixed",
+  "time": "2026-12-14T15:27:53.906813+02:00",
+  "panel_sha256": "9479428b988c6fe58b501a18657bffa03a26fb61dc41e8a0e054ac83880fac89",
+  "offset": 5,
+  "role": "updated",
+  "settings": {
+    "temperature": 0,
+    "max_tokens": 4096,
+    "reasoning_effort": "xhigh"
+  },
+  "rows": [
+    {
+      "id": "math-0",
+      "ok": true,
+      "wall_s": 0.19152,
+      "calls": [
+        {
+          "input": 68,
+          "output": 42,
+          "thinking": 37,
+          "cached": 0,
+          "ttft_ms": 74.172,
+          "decode": 355.4738640009017,
+          "prefill": 918.0257047197322,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "python-1",
+      "ok": true,
+      "wall_s": 0.27014,
+      "calls": [
+        {
+          "input": 85,
+          "output": 61,
+          "thinking": 56,
+          "cached": 0,
+          "ttft_ms": 78.494,
+          "decode": 316.48741171319915,
+          "prefill": 1084.4464857554765,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "math-2",
+      "ok": true,
+      "wall_s": 0.18841,
+      "calls": [
+        {
+          "input": 69,
+          "output": 41,
+          "thinking": 37,
+          "cached": 0,
+          "ttft_ms": 71.55899999999998,
+          "decode": 348.19244596488477,
+          "prefill": 965.8184261358865,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "python-3",
+      "ok": true,
+      "wall_s": 0.95081,
+      "calls": [
+        {
+          "input": 84,
+          "output": 268,
+          "thinking": 263,
+          "cached": 0,
+          "ttft_ms": 76.39499999999998,
+          "decode": 306.16351883937654,
+          "prefill": 1101.1194714626538,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "math-4",
+      "ok": true,
+      "wall_s": 0.18143,
+      "calls": [
+        {
+          "input": 69,
+          "output": 43,
+          "thinking": 38,
+          "cached": 0,
+          "ttft_ms": 70.22800000000001,
+          "decode": 384.85503793571087,
+          "prefill": 984.1677364142063,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "python-5",
+      "ok": true,
+      "wall_s": 0.5714,
+      "calls": [
+        {
+          "input": 82,
+          "output": 163,
+          "thinking": 158,
+          "cached": 0,
+          "ttft_ms": 75.21200000000005,
+          "decode": 327.9750576993157,
+          "prefill": 1092.153807221534,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "math-6",
+      "ok": true,
+      "wall_s": 0.18737,
+      "calls": [
+        {
+          "input": 69,
+          "output": 41,
+          "thinking": 37,
+          "cached": 0,
+          "ttft_ms": 70.41100000000002,
+          "decode": 347.98343598844696,
+          "prefill": 981.45197997269,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "python-7",
+      "ok": true,
+      "wall_s": 0.71605,
+      "calls": [
+        {
+          "input": 83,
+          "output": 200,
+          "thinking": 195,
+          "cached": 0,
+          "ttft_ms": 75.21400000000006,
+          "decode": 311.5055108299039,
+          "prefill": 1104.9135371876623,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "math-8",
+      "ok": true,
+      "wall_s": 0.18314,
+      "calls": [
+        {
+          "input": 69,
+          "output": 36,
+          "thinking": 32,
+          "cached": 0,
+          "ttft_ms": 70.834,
+          "decode": 317.2042523495772,
+          "prefill": 975.4994132865847,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "python-9",
+      "ok": false,
+      "wall_s": 0.81925,
+      "calls": [
+        {
+          "input": 83,
+          "output": 230,
+          "thinking": 223,
+          "cached": 0,
+          "ttft_ms": 73.98900000000003,
+          "decode": 308.1659951608519,
+          "prefill": 1123.5498761387787,
+          "finish": "stop"
+        }
+      ],
+      "visible_excerpt": "**432**"
+    },
+    {
+      "id": "math-10",
+      "ok": true,
+      "wall_s": 0.18673,
+      "calls": [
+        {
+          "input": 69,
+          "output": 41,
+          "thinking": 37,
+          "cached": 0,
+          "ttft_ms": 71.131,
+          "decode": 353.44119180369876,
+          "prefill": 971.4889123548046,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "python-11",
+      "ok": true,
+      "wall_s": 0.62881,
+      "calls": [
+        {
+          "input": 82,
+          "output": 165,
+          "thinking": 161,
+          "cached": 0,
+          "ttft_ms": 75.55100000000004,
+          "decode": 297.6968429612849,
+          "prefill": 1087.9949049994693,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "held-collatz2-L1-1",
+      "ok": true,
+      "wall_s": 1.2592,
+      "calls": [
+        {
+          "input": 148,
+          "output": 377,
+          "thinking": 371,
+          "cached": 0,
+          "ttft_ms": 97.52999999999997,
+          "decode": 324.28106198598,
+          "prefill": 1518.9145918430181,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "held-collatz2-L2-1",
+      "ok": false,
+      "wall_s": 12.03133,
+      "calls": [
+        {
+          "input": 149,
+          "output": 4096,
+          "thinking": 4096,
+          "cached": 0,
+          "ttft_ms": 90.10900000000038,
+          "decode": 343.00771444871623,
+          "prefill": 1655.2980647454842,
+          "finish": "length"
+        }
+      ],
+      "visible_excerpt": ""
+    },
+    {
+      "id": "held-dice3-L1-1",
+      "ok": true,
+      "wall_s": 1.30001,
+      "calls": [
+        {
+          "input": 74,
+          "output": 307,
+          "thinking": 301,
+          "cached": 0,
+          "ttft_ms": 74.33699999999999,
+          "decode": 250.07539037503952,
+          "prefill": 996.7940946684986,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "held-dice3-L2-1",
+      "ok": true,
+      "wall_s": 2.3965,
+      "calls": [
+        {
+          "input": 73,
+          "output": 567,
+          "thinking": 559,
+          "cached": 0,
+          "ttft_ms": 71.154,
+          "decode": 243.645837099943,
+          "prefill": 1027.2864158962018,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "held-order2-L1-1",
+      "ok": false,
+      "wall_s": 2.41856,
+      "calls": [
+        {
+          "input": 109,
+          "output": 529,
+          "thinking": 525,
+          "cached": 0,
+          "ttft_ms": 84.06100000000015,
+          "decode": 226.38218543702266,
+          "prefill": 1298.4228331824463,
+          "finish": "stop"
+        }
+      ],
+      "visible_excerpt": "Hugo"
+    },
+    {
+      "id": "held-order2-L2-1",
+      "ok": false,
+      "wall_s": 20.93961,
+      "calls": [
+        {
+          "input": 116,
+          "output": 4096,
+          "thinking": 4096,
+          "cached": 0,
+          "ttft_ms": 80.51499999999942,
+          "decode": 196.3438332932974,
+          "prefill": 1442.6963497294944,
+          "finish": "length"
+        }
+      ],
+      "visible_excerpt": ""
+    },
+    {
+      "id": "held-paths2-L1-1",
+      "ok": true,
+      "wall_s": 0.876,
+      "calls": [
+        {
+          "input": 91,
+          "output": 242,
+          "thinking": 237,
+          "cached": 0,
+          "ttft_ms": 75.59100000000001,
+          "decode": 301.81363696703596,
+          "prefill": 1205.4736451668455,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "held-paths2-L2-1",
+      "ok": true,
+      "wall_s": 1.06279,
+      "calls": [
+        {
+          "input": 91,
+          "output": 326,
+          "thinking": 320,
+          "cached": 0,
+          "ttft_ms": 72.82200000000012,
+          "decode": 328.95003198406465,
+          "prefill": 1251.271897258202,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "edit",
+      "ok": true,
+      "wall_s": 1.1318,
+      "calls": [
+        {
+          "input": 66,
+          "output": 227,
+          "thinking": 206,
+          "cached": 0,
+          "ttft_ms": 77.57500000000005,
+          "decode": 214.80194500309847,
+          "prefill": 851.9316905680835,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "repair",
+      "ok": false,
+      "wall_s": 0.70464,
+      "calls": [
+        {
+          "input": 59,
+          "output": 169,
+          "thinking": 158,
+          "cached": 0,
+          "ttft_ms": 52.13599999999997,
+          "decode": 258.2458038899811,
+          "prefill": 1133.525456292027,
+          "finish": "stop"
+        }
+      ],
+      "visible_excerpt": "```python\nxs[:n]\n```"
+    },
+    {
+      "id": "multi-file",
+      "ok": false,
+      "wall_s": 1.35982,
+      "calls": [
+        {
+          "input": 85,
+          "output": 292,
+          "thinking": 198,
+          "cached": 0,
+          "ttft_ms": 79.70299999999997,
+          "decode": 227.69169136586845,
+          "prefill": 1067.8794426925638,
+          "finish": "stop"
+        }
+      ],
+      "visible_excerpt": "**`sumTotal as sum`**\n\n```ts\nexport { sumTotal as sum } from './a';\n```\n\nThe import side of the re-export uses the name that actually exists in `a.ts` (`sumTotal`), and `as sum` renames it on the way out, so `b.ts` still publicly exposes `sum` and `c.ts`'s"
+    },
+    {
+      "id": "tool",
+      "ok": true,
+      "wall_s": 0.66439,
+      "calls": [
+        {
+          "input": 188,
+          "output": 35,
+          "thinking": 8,
+          "cached": 0,
+          "ttft_ms": 103.589,
+          "decode": 196.073908329681,
+          "prefill": 1816.4426709436807,
+          "finish": "tool_calls"
+        },
+        {
+          "input": 239,
+          "output": 59,
+          "thinking": 52,
+          "cached": 192,
+          "ttft_ms": 39.90899999999999,
+          "decode": 169.14108407769993,
+          "prefill": 1216.2616774059984,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "cold",
+      "ok": true,
+      "wall_s": 1.71659,
+      "calls": [
+        {
+          "input": 6340,
+          "output": 62,
+          "thinking": 40,
+          "cached": 0,
+          "ttft_ms": 1533.399,
+          "decode": 342.3542749385446,
+          "prefill": 4134.899464550085,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "warm",
+      "ok": true,
+      "wall_s": 0.1919,
+      "calls": [
+        {
+          "input": 6340,
+          "output": 62,
+          "thinking": 40,
+          "cached": 6336,
+          "ttft_ms": 16.904999999999973,
+          "decode": 352.8867291449728,
+          "prefill": 255.29742149604292,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "json",
+      "ok": true,
+      "wall_s": 0.19172,
+      "calls": [
+        {
+          "input": 43,
+          "output": 45,
+          "thinking": 32,
+          "cached": 0,
+          "ttft_ms": 39.80000000000001,
+          "decode": 293.30204778156997,
+          "prefill": 1082.9597541933208,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "csv",
+      "ok": true,
+      "wall_s": 0.51969,
+      "calls": [
+        {
+          "input": 45,
+          "output": 129,
+          "thinking": 124,
+          "cached": 0,
+          "ttft_ms": 40.40300000000002,
+          "decode": 268.13358079828396,
+          "prefill": 1116.3206072784103,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "expression",
+      "ok": false,
+      "wall_s": 0.37329,
+      "calls": [
+        {
+          "input": 39,
+          "output": 72,
+          "thinking": 60,
+          "cached": 0,
+          "ttft_ms": 37.57899999999995,
+          "decode": 212.67036094054214,
+          "prefill": 1040.5827263267429,
+          "finish": "stop"
+        }
+      ],
+      "visible_excerpt": "```python\n':'.join(words)\n```"
+    },
+    {
+      "id": "fix",
+      "ok": false,
+      "wall_s": 0.46713,
+      "calls": [
+        {
+          "input": 56,
+          "output": 116,
+          "thinking": 100,
+          "cached": 0,
+          "ttft_ms": 48.478999999999985,
+          "decode": 276.0448296803401,
+          "prefill": 1157.2878133460083,
+          "finish": "stop"
+        }
+      ],
+      "visible_excerpt": "```python\nrange(1, n + 1)\n```"
+    },
+    {
+      "id": "tool/release-13",
+      "ok": true,
+      "wall_s": 0.66376,
+      "calls": [
+        {
+          "input": 191,
+          "output": 41,
+          "thinking": 11,
+          "cached": 160,
+          "ttft_ms": 31.593000000000018,
+          "decode": 213.8774375344209,
+          "prefill": 1019.2674426251068,
+          "finish": "tool_calls"
+        },
+        {
+          "input": 247,
+          "output": 80,
+          "thinking": 74,
+          "cached": 224,
+          "ttft_ms": 26.701000000000022,
+          "decode": 190.77241092860282,
+          "prefill": 899.1399530883504,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "tool/docs",
+      "ok": true,
+      "wall_s": 0.32162,
+      "calls": [
+        {
+          "input": 188,
+          "output": 35,
+          "thinking": 8,
+          "cached": 160,
+          "ttft_ms": 30.131,
+          "decode": 195.39780694696674,
+          "prefill": 962.9935341862705,
+          "finish": "tool_calls"
+        },
+        {
+          "input": 239,
+          "output": 16,
+          "thinking": 9,
+          "cached": 192,
+          "ttft_ms": 39.712999999999994,
+          "decode": 205.4625647207079,
+          "prefill": 1219.5438387088404,
+          "finish": "stop"
+        }
+      ]
+    }
+  ],
+  "start_free_pct": 85,
+  "min_free_pct": 52,
+  "startup_s": 8.075,
+  "memory_start": "normal",
+  "identity": {
+    "target": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+    "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+    "kv": "int8",
+    "states": "exact",
+    "activations": "bf16"
+  },
+  "memory_end": "normal",
+  "peak_engine_bytes": 44337709056,
+  "end_free_pct": 52,
+  "summary": {
+    "passed": 24,
+    "tasks": 32,
+    "seconds": 55.665,
+    "median_decode": 297.6968429612849,
+    "thinking": 12899,
+    "cold_tokens": 6340,
+    "cold_prefill": 4134.899464550085,
+    "warm_ttft_ms": 16.904999999999973
+  }
+}

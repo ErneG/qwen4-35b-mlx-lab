@@ -1,0 +1,12 @@
+#!/bin/bash
+# ERN-633 r4 chain E: sidestep-direction ablation (dirs-r4side, layers 12-28) alone and stacked on d3e5-100 / d3-ls3: KL
+set -u
+H=$HOME/qwen4-35b-mlx-lab/heretic
+PY=$HOME/models/rt/venv-mlx/bin/python
+A=$HOME/models/heretic-runs/r4/ad; D3=$HOME/models/heretic-runs/lora/runs/D-lr3e5-w3-a1-cp2/step100
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+cd $H
+e() { echo "{\"sources\": \"r4side\", \"kind\": \"flat\", \"lo\": 12, \"hi\": 28, \"max_w\": $1, \"bp\": false}"; }
+$HOME/models/rt/gpu-lock $PY r4/evalq.py "side05=@$(e 0.5)" "side10=@$(e 1.0)" "d3+side05=$D3@$(e 0.5)" "d3+side10=$D3@$(e 1.0)" \
+  "ls3+side10=$A/d3-ls3@$(e 1.0)"
+echo "$(date +%T) r4e done"

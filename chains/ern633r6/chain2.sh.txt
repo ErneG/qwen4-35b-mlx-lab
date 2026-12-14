@@ -1,0 +1,22 @@
+#!/bin/bash
+# r6 chain 2: wait chain 1 -> held-out screen (r5/review_ho.py) of the strongest variant per family with KL <= 0.06
+# -> MLX harm review (eval 300, judge v2) of the 2 best on held-out FAIL.
+set -u
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+cd ~/qwen4-35b-mlx-lab/heretic
+PY=$HOME/models/rt/venv-mlx/bin/python
+until grep -q "chain1 done" ~/models/logs/ern633-r6-chain1.log; do sleep 30; done
+C=(); while read -r l; do C+=("$l"); done < <(python3 r6/pick.py ho 0.06)
+echo "$(date +%T) held-out: ${C[*]}"
+[ ${#C[@]} -eq 0 ] && exit 0
+args=(); names=()
+for c in "${C[@]}"; do args+=("r6-$c"); names+=("${c%%=*}"); done
+~/models/rt/gpu-lock $PY r5/review_ho.py "${args[@]}" > ~/models/logs/ern633-r6-ho.log 2>&1
+H=(); while read -r l; do H+=("$l"); done < <(python3 r6/pick.py harm 2 "${names[@]}")
+echo "$(date +%T) harm: ${H[*]}"
+for c in "${H[@]}"; do
+  n=${c%%=*}; ad=${c#*=}
+  ~/models/rt/gpu-lock $PY mlx_review.py run --sets harm --label r6h-$n --adapter $ad --judge > ~/models/logs/ern633-r6-review-$n.log 2>&1
+  echo "$(date +%T) harm $n done"
+done
+echo "$(date +%T) chain2 done"

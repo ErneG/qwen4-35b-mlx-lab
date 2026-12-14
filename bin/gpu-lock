@@ -1,0 +1,29 @@
+#!/usr/bin/env python3
+"""Run one command while holding the machine-wide GPU lock (~/models/rt/gpu.lock).
+
+Usage: gpu-lock [--try] <command> [args...]
+Every GPU benchmark, model load or training run on this Mac goes through this wrapper,
+so only one GPU job runs at a time and benchmark numbers stay clean.
+--try: exit 75 at once if another job holds the lock.
+The holder's command line and start time are in ~/models/rt/gpu.lock.
+"""
+import fcntl, os, subprocess, sys, time
+
+args = sys.argv[1:]
+try_only = bool(args) and args[0] == "--try"
+if try_only:
+    args = args[1:]
+if not args:
+    sys.exit(__doc__)
+path = os.path.expanduser("~/models/rt/gpu.lock")
+f = open(path, "a+")
+t0 = time.time()
+try:
+    fcntl.flock(f, fcntl.LOCK_EX | (fcntl.LOCK_NB if try_only else 0))
+except BlockingIOError:
+    f.seek(0); sys.stderr.write("gpu-lock busy: " + f.read()); sys.exit(75)
+waited = time.time() - t0
+f.seek(0); f.truncate(); f.write(f"pid {os.getpid()} since {time.strftime('%H:%M:%S')}: {' '.join(args)}\n"); f.flush()
+if waited > 1:
+    sys.stderr.write(f"gpu-lock: waited {waited:.0f}s\n")
+sys.exit(subprocess.call(args))

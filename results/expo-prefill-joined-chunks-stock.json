@@ -1,0 +1,59 @@
+{
+  "scope": "MLX fresh cache through final logits, excludes host checks and hashing",
+  "chunks": [
+    2048,
+    2048,
+    198,
+    1
+  ],
+  "layer_stops": [
+    14,
+    27,
+    40
+  ],
+  "pairs": 1,
+  "warmup": [],
+  "runs": [
+    {
+      "mode": "control",
+      "stages_s": [
+        3.0275842919945717,
+        1.4916686670621857,
+        0.34965220792219043,
+        0.11011374997906387
+      ],
+      "peak_gib": 36.39348339475691,
+      "joined_layers": 0,
+      "hidden": "238d5afea8967eeb46876fd43db0c48bbcc0674a6ac80a639eb7baf89cfa281c",
+      "logits": "3fd8449ade9fae230bdb10491d3bd18dd499b1780e3087a50f0b857b49af123c",
+      "states": "8e5c84a51f337cd50aabc023d5d3067d3f2f3a5add4945c03192b1041d62ff00",
+      "positions": "b2bbbeb3fd3567ca599e654522cfda9bb3567bedfabda0ae10da76d095aaefe7"
+    },
+    {
+      "mode": "joined",
+      "stages_s": [
+        0.5974896249826998,
+        0.4968922910047695,
+        0.6156350839883089,
+        0.22889024997130036
+      ],
+      "peak_gib": 36.293990585953,
+      "joined_layers": 40,
+      "hidden": "238d5afea8967eeb46876fd43db0c48bbcc0674a6ac80a639eb7baf89cfa281c",
+      "logits": "3fd8449ade9fae230bdb10491d3bd18dd499b1780e3087a50f0b857b49af123c",
+      "states": "8e5c84a51f337cd50aabc023d5d3067d3f2f3a5add4945c03192b1041d62ff00",
+      "positions": "b2bbbeb3fd3567ca599e654522cfda9bb3567bedfabda0ae10da76d095aaefe7"
+    }
+  ],
+  "deploy": false,
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": null,
+    "embedding": "mapped"
+  },
+  "inputs": "2aa30a6b6720902297e8e4aa8389c7ce44564f9f84c671349d18ff2a0e05e997",
+  "summary": {
+    "exact": true,
+    "correctness_only": true
+  }
+}

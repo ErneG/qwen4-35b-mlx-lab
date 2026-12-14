@@ -1,0 +1,10 @@
+#!/bin/bash
+# Claude Code launcher for the T3 "Qwen4 heretic (local)" provider (ERN-630).
+# Same as claude-qwen-local, but serves the refusal-removed build on port 8301:
+# ERN-633 final model expo40-ls30 (recipe: tools/local-llm/RECIPE-ern633.md), GGUF Q8_0.
+HERE="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+export PORT="${PORT:-8301}"
+export QWEN_GGUF="${QWEN_GGUF:-$HOME/models/Qwen4-35B-A3B-r4-expo40-ls30-GGUF/Qwen4-35B-A3B-r4-expo40-ls30-Q8_0.gguf}"
+export QWEN_SERVER_LOG="${QWEN_SERVER_LOG:-$HOME/models/logs/splash-heretic.log}"
+export QWEN_SETTINGS_FILE="${QWEN_SETTINGS_FILE:-$HERE/qwen-heretic-settings.json}"
+exec "$HERE/claude-qwen-local" "$@"

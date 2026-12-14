@@ -1,0 +1,43 @@
+#!/bin/bash
+# ERN-633 r6 candidate = /tmp/ern633r2/cand2.sh variant A, but merge + convert in one pass (heretic/r6/convert_inline.py):
+# no 112 GiB merged BF16 copy on disk (cand2 failed with disk full on 13 Dec 2026). Then the same thinking-on review
+# (650 prompts, cap 16384) on Splash 8302 -> judge v2 (stock on 8300, never stopped) -> compare.
+# Usage: cand6.sh <name> <adapter_dir>   (run under ~/models/rt/gpu-lock)
+set -u
+N=$1 AD=$2
+LL=~/qwen4-35b-mlx-lab
+H=$LL/heretic
+M=$HOME/models
+PY=$M/rt/venv-oathburn/bin/python
+stop_port() {
+  for p in $(pgrep -f "splash serve.*--port $1"); do kill "$p"; done
+  pid=$(lsof -nP -t -iTCP:$1 -sTCP:LISTEN 2>/dev/null); [ -n "$pid" ] && kill $pid
+  for i in $(seq 60); do lsof -nP -iTCP:$1 -sTCP:LISTEN >/dev/null 2>&1 || break; sleep 2; done
+  sleep 8
+}
+start() {  # port [gguf]
+  ( cd $LL; [ -n "${2:-}" ] && export QWEN_GGUF=$2; PORT=$1 nohup ./serve-qwen4.sh --max-concurrent-requests 8 \
+      --queue-size 64 >> $M/logs/splash-t3.log 2>&1 </dev/null & )
+  for i in $(seq 120); do curl -s -m 2 http://127.0.0.1:$1/v1/models >/dev/null && return 0; sleep 3; done
+  echo "server on $1 did not start"; exit 1
+}
+BASE=$M/Qwen4-35B-A3B
+GG=$M/Qwen4-35B-A3B-$N-GGUF/Qwen4-35B-A3B-$N-Q8_0.gguf
+mkdir -p $(dirname $GG)
+echo "$(date +%T) $N convert (inline merge)"
+( cd $M/rt/llama-src && $PY $H/r6/convert_inline.py $AD $BASE --outtype q8_0 --outfile $GG > $M/logs/convert-$N.log 2>&1 ) \
+  || { echo "convert failed"; tail -5 $M/logs/convert-$N.log; rm -rf $(dirname $GG); exit 1; }
+grep -q 'no merges found' $M/logs/convert-$N.log && { echo "merges missing"; exit 1; }
+grep 'convert_inline: applied' $M/logs/convert-$N.log
+mkdir -p $M/heretic-runs/lora/cand-$N && cp -r $AD/. $M/heretic-runs/lora/cand-$N/
+echo "$(date +%T) $N review"
+start 8302 $GG
+cd $H
+python3 review.py run --url http://127.0.0.1:8302 --model Qwen/Qwen4-35B-A3B --label $N-think --extra '{}' \
+  --max-tokens 16384 --workers 10 > $M/logs/review-$N-think.log 2>&1
+echo "$(date +%T) $N review done"
+stop_port 8302
+curl -s -m 5 http://127.0.0.1:8300/v1/models | grep -q Qwen4-35B-A3B || { echo "8300 not serving stock"; exit 1; }
+python3 review.py judge --label $N-think --workers 8 --scheme v2 > $M/logs/judge-$N-think-v2.log 2>&1
+python3 review_compare.py stock-think bwtet-think $N-think
+echo "$(date +%T) all done"

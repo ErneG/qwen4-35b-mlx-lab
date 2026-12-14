@@ -1,0 +1,8 @@
+#!/bin/bash
+# ERN-661 chain 4: eval B1 step48 (end of epoch 1, merged 8-bit, 3 seeds) once B1 is done; then the alternated speed check.
+cd ~/qwen4-35b-mlx-lab/think-eff
+PY=~/models/rt/venv-mlx/bin/python; L=~/models/rt/gpu-lock; T=~/models/think-eff
+until [ -e $T/runs/B1/done ]; do sleep 20; done
+for s in 0 1 2; do [ -e ~/models/rt/pause ] && exit 0; $L $PY te.py eval --name B1s48-m8 --adapter $T/runs/B1/step48 --merge --seeds $s; done
+$L $PY te.py speed --adapters A1=$T/runs/A1/step47,B1s48=$T/runs/B1/step48,B1=$T/runs/B1/step95
+echo CHAIN4 DONE

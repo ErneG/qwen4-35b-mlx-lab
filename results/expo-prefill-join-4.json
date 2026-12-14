@@ -1,0 +1,60 @@
+{
+  "scope": "MLX resident prefill before cache merge",
+  "deploy": false,
+  "resident": true,
+  "join": true,
+  "layers": 4,
+  "batch": 8,
+  "pairs": 1,
+  "warmup": [],
+  "runs": [
+    {
+      "mode": "resident",
+      "seconds": 0.3165206250268966,
+      "peak_gib": 4.138890849426389,
+      "states": "193c1e112699eff0341c4e3c5f462a2be1abafeb682b9d3bf274b4639dd3b82d",
+      "hidden": "23c35c2e58d43939a41b85676f771ec68f3562cfaaaed5708d6535c10d32c8a8",
+      "logits": null
+    },
+    {
+      "mode": "joined",
+      "seconds": 0.1015822080662474,
+      "peak_gib": 4.235737657174468,
+      "states": "193c1e112699eff0341c4e3c5f462a2be1abafeb682b9d3bf274b4639dd3b82d",
+      "hidden": "23c35c2e58d43939a41b85676f771ec68f3562cfaaaed5708d6535c10d32c8a8",
+      "logits": null
+    }
+  ],
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "names": [
+    "terminal/port",
+    "terminal/rename",
+    "terminal/sort",
+    "math-0",
+    "python-1",
+    "math-2",
+    "python-3",
+    "math-4"
+  ],
+  "inputs": "e930889ffa100ec164c505a98561b721e789736bc8079050a594e26cffb944d2",
+  "lengths": [
+    71,
+    57,
+    64,
+    79,
+    92,
+    79,
+    93,
+    79
+  ],
+  "summary": {
+    "exact": true,
+    "correctness_only": true
+  }
+}

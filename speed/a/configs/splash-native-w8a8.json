@@ -1,0 +1,10 @@
+{
+  "upstream_commit": "5c70870d77156074615081e173eecc09db3fee31",
+  "prompt_tokens": 4295,
+  "weights": "Qwen4-35B-A3B Q8_0 GGUF",
+  "cases": ["stock:auto", "w8a8:auto", "stock:auto"],
+  "samples_per_case": 5,
+  "verify_rows": "all",
+  "ple_memory": "336M",
+  "candidate_change": "Use the existing fused int8 prefill tile for Q8_0 routed and shared experts"
+}

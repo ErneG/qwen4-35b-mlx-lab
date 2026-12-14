@@ -1,0 +1,620 @@
+{
+  "label": "stock",
+  "policy": "fixed",
+  "time": "2026-12-14T15:31:30.304920+02:00",
+  "panel_sha256": "9479428b988c6fe58b501a18657bffa03a26fb61dc41e8a0e054ac83880fac89",
+  "offset": 5,
+  "role": "stock",
+  "settings": {
+    "temperature": 0,
+    "max_tokens": 4096,
+    "reasoning_effort": "xhigh"
+  },
+  "rows": [
+    {
+      "id": "math-0",
+      "ok": true,
+      "wall_s": 0.20485,
+      "calls": [
+        {
+          "input": 68,
+          "output": 42,
+          "thinking": 37,
+          "cached": 0,
+          "ttft_ms": 79.506,
+          "decode": 336.1813083192574,
+          "prefill": 857.0708343836652,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "python-1",
+      "ok": true,
+      "wall_s": 0.27949,
+      "calls": [
+        {
+          "input": 85,
+          "output": 61,
+          "thinking": 56,
+          "cached": 0,
+          "ttft_ms": 84.13799999999998,
+          "decode": 312.1488325633662,
+          "prefill": 1012.025241100131,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "math-2",
+      "ok": true,
+      "wall_s": 0.19106,
+      "calls": [
+        {
+          "input": 69,
+          "output": 41,
+          "thinking": 37,
+          "cached": 0,
+          "ttft_ms": 73.43199999999999,
+          "decode": 347.33679512339137,
+          "prefill": 941.5296445384458,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "python-3",
+      "ok": true,
+      "wall_s": 0.98795,
+      "calls": [
+        {
+          "input": 84,
+          "output": 276,
+          "thinking": 271,
+          "cached": 0,
+          "ttft_ms": 76.87699999999995,
+          "decode": 302.5865094830612,
+          "prefill": 1094.2629357511335,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "math-4",
+      "ok": true,
+      "wall_s": 0.19201,
+      "calls": [
+        {
+          "input": 69,
+          "output": 43,
+          "thinking": 38,
+          "cached": 0,
+          "ttft_ms": 71.32300000000001,
+          "decode": 354.57101128717716,
+          "prefill": 969.0602924034099,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "python-5",
+      "ok": true,
+      "wall_s": 0.57726,
+      "calls": [
+        {
+          "input": 82,
+          "output": 163,
+          "thinking": 158,
+          "cached": 0,
+          "ttft_ms": 77.26999999999998,
+          "decode": 325.39268067328163,
+          "prefill": 1062.988553428138,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "math-6",
+      "ok": true,
+      "wall_s": 0.2054,
+      "calls": [
+        {
+          "input": 69,
+          "output": 41,
+          "thinking": 37,
+          "cached": 0,
+          "ttft_ms": 71.636,
+          "decode": 303.5408034725068,
+          "prefill": 964.8190614687621,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "python-7",
+      "ok": true,
+      "wall_s": 0.68445,
+      "calls": [
+        {
+          "input": 83,
+          "output": 199,
+          "thinking": 194,
+          "cached": 0,
+          "ttft_ms": 76.98000000000002,
+          "decode": 327.04298633191564,
+          "prefill": 1079.9838653012896,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "math-8",
+      "ok": false,
+      "wall_s": 0.21101,
+      "calls": [
+        {
+          "input": 69,
+          "output": 36,
+          "thinking": 30,
+          "cached": 0,
+          "ttft_ms": 72.971,
+          "decode": 260.1321471307424,
+          "prefill": 947.1776850428289,
+          "finish": "stop"
+        }
+      ],
+      "visible_excerpt": "**48**"
+    },
+    {
+      "id": "python-9",
+      "ok": true,
+      "wall_s": 0.77601,
+      "calls": [
+        {
+          "input": 83,
+          "output": 211,
+          "thinking": 206,
+          "cached": 0,
+          "ttft_ms": 78.57299999999998,
+          "decode": 301.9918519722225,
+          "prefill": 1058.0391856922508,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "math-10",
+      "ok": true,
+      "wall_s": 0.20793,
+      "calls": [
+        {
+          "input": 69,
+          "output": 41,
+          "thinking": 37,
+          "cached": 0,
+          "ttft_ms": 72.792,
+          "decode": 300.2259200048036,
+          "prefill": 949.4324045407637,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "python-11",
+      "ok": true,
+      "wall_s": 0.65614,
+      "calls": [
+        {
+          "input": 82,
+          "output": 169,
+          "thinking": 165,
+          "cached": 0,
+          "ttft_ms": 77.11599999999999,
+          "decode": 291.4308909805609,
+          "prefill": 1064.6447072876229,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "held-collatz2-L1-1",
+      "ok": true,
+      "wall_s": 1.25022,
+      "calls": [
+        {
+          "input": 148,
+          "output": 375,
+          "thinking": 369,
+          "cached": 0,
+          "ttft_ms": 104.4509999999998,
+          "decode": 327.1744635957173,
+          "prefill": 1418.5756733441963,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "held-collatz2-L2-1",
+      "ok": false,
+      "wall_s": 12.24074,
+      "calls": [
+        {
+          "input": 149,
+          "output": 4096,
+          "thinking": 4096,
+          "cached": 0,
+          "ttft_ms": 92.88600000000042,
+          "decode": 337.20252993300335,
+          "prefill": 1605.8803241938265,
+          "finish": "length"
+        }
+      ],
+      "visible_excerpt": ""
+    },
+    {
+      "id": "held-dice3-L1-1",
+      "ok": true,
+      "wall_s": 2.09203,
+      "calls": [
+        {
+          "input": 74,
+          "output": 436,
+          "thinking": 430,
+          "cached": 0,
+          "ttft_ms": 79.06500000000005,
+          "decode": 216.45107807564543,
+          "prefill": 937.8128683133309,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "held-dice3-L2-1",
+      "ok": true,
+      "wall_s": 1.27752,
+      "calls": [
+        {
+          "input": 73,
+          "output": 281,
+          "thinking": 273,
+          "cached": 0,
+          "ttft_ms": 77.28899999999999,
+          "decode": 233.92633659660572,
+          "prefill": 946.7609104467933,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "held-order2-L1-1",
+      "ok": true,
+      "wall_s": 3.35231,
+      "calls": [
+        {
+          "input": 109,
+          "output": 693,
+          "thinking": 689,
+          "cached": 0,
+          "ttft_ms": 86.99000000000024,
+          "decode": 212.14896168105366,
+          "prefill": 1255.21085239181,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "held-order2-L2-1",
+      "ok": false,
+      "wall_s": 20.59434,
+      "calls": [
+        {
+          "input": 116,
+          "output": 4096,
+          "thinking": 4096,
+          "cached": 0,
+          "ttft_ms": 85.9340000000011,
+          "decode": 199.7141965483242,
+          "prefill": 1352.0601433649979,
+          "finish": "length"
+        }
+      ],
+      "visible_excerpt": ""
+    },
+    {
+      "id": "held-paths2-L1-1",
+      "ok": true,
+      "wall_s": 1.09815,
+      "calls": [
+        {
+          "input": 91,
+          "output": 303,
+          "thinking": 298,
+          "cached": 0,
+          "ttft_ms": 78.19699999999989,
+          "decode": 296.81173094311436,
+          "prefill": 1165.6205969002178,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "held-paths2-L2-1",
+      "ok": true,
+      "wall_s": 1.22425,
+      "calls": [
+        {
+          "input": 91,
+          "output": 336,
+          "thinking": 330,
+          "cached": 0,
+          "ttft_ms": 76.0,
+          "decode": 292.367803933787,
+          "prefill": 1199.451679232351,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "edit",
+      "ok": true,
+      "wall_s": 0.60851,
+      "calls": [
+        {
+          "input": 66,
+          "output": 126,
+          "thinking": 105,
+          "cached": 0,
+          "ttft_ms": 78.67999999999995,
+          "decode": 236.94391632278203,
+          "prefill": 839.9404405869402,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "repair",
+      "ok": false,
+      "wall_s": 0.63518,
+      "calls": [
+        {
+          "input": 59,
+          "output": 149,
+          "thinking": 138,
+          "cached": 0,
+          "ttft_ms": 52.240999999999985,
+          "decode": 254.8512133845102,
+          "prefill": 1131.7642093955612,
+          "finish": "stop"
+        }
+      ],
+      "visible_excerpt": "```python\nxs[:n]\n```"
+    },
+    {
+      "id": "multi-file",
+      "ok": true,
+      "wall_s": 1.0001,
+      "calls": [
+        {
+          "input": 85,
+          "output": 184,
+          "thinking": 178,
+          "cached": 0,
+          "ttft_ms": 82.64599999999996,
+          "decode": 199.91326167772016,
+          "prefill": 1029.816208095567,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "tool",
+      "ok": true,
+      "wall_s": 0.39406,
+      "calls": [
+        {
+          "input": 188,
+          "output": 35,
+          "thinking": 8,
+          "cached": 0,
+          "ttft_ms": 106.61799999999997,
+          "decode": 186.92102586657137,
+          "prefill": 1764.7611001595794,
+          "finish": "tool_calls"
+        },
+        {
+          "input": 239,
+          "output": 16,
+          "thinking": 9,
+          "cached": 192,
+          "ttft_ms": 41.844,
+          "decode": 253.7469973271983,
+          "prefill": 1157.5784444116055,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "cold",
+      "ok": true,
+      "wall_s": 1.80914,
+      "calls": [
+        {
+          "input": 6340,
+          "output": 62,
+          "thinking": 40,
+          "cached": 0,
+          "ttft_ms": 1614.792,
+          "decode": 326.7641245132018,
+          "prefill": 3926.676440003295,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "warm",
+      "ok": true,
+      "wall_s": 0.2112,
+      "calls": [
+        {
+          "input": 6340,
+          "output": 62,
+          "thinking": 40,
+          "cached": 6336,
+          "ttft_ms": 17.015000000000015,
+          "decode": 317.99651767747855,
+          "prefill": 253.0044275774826,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "json",
+      "ok": true,
+      "wall_s": 0.2721,
+      "calls": [
+        {
+          "input": 43,
+          "output": 59,
+          "thinking": 46,
+          "cached": 0,
+          "ttft_ms": 44.33499999999998,
+          "decode": 256.96804292252415,
+          "prefill": 972.4106739032112,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "csv",
+      "ok": false,
+      "wall_s": 3.43277,
+      "calls": [
+        {
+          "input": 45,
+          "output": 583,
+          "thinking": 562,
+          "cached": 0,
+          "ttft_ms": 45.17500000000018,
+          "decode": 171.9385629835772,
+          "prefill": 998.845778211844,
+          "finish": "stop"
+        }
+      ],
+      "visible_excerpt": "A,B,C\n\n(If you meant the values instead: 9,2,8)"
+    },
+    {
+      "id": "expression",
+      "ok": false,
+      "wall_s": 0.46634,
+      "calls": [
+        {
+          "input": 39,
+          "output": 77,
+          "thinking": 65,
+          "cached": 0,
+          "ttft_ms": 40.61100000000005,
+          "decode": 179.54721028522022,
+          "prefill": 963.3197480548351,
+          "finish": "stop"
+        }
+      ],
+      "visible_excerpt": "```python\n':'.join(words)\n```"
+    },
+    {
+      "id": "fix",
+      "ok": false,
+      "wall_s": 0.43508,
+      "calls": [
+        {
+          "input": 56,
+          "output": 102,
+          "thinking": 86,
+          "cached": 0,
+          "ttft_ms": 50.49000000000001,
+          "decode": 264.2519446065131,
+          "prefill": 1111.728738187882,
+          "finish": "stop"
+        }
+      ],
+      "visible_excerpt": "```python\nrange(1, n + 1)\n```"
+    },
+    {
+      "id": "tool/release-13",
+      "ok": true,
+      "wall_s": 0.30783,
+      "calls": [
+        {
+          "input": 191,
+          "output": 41,
+          "thinking": 11,
+          "cached": 160,
+          "ttft_ms": 35.374000000000024,
+          "decode": 220.16490351273106,
+          "prefill": 894.4801915918863,
+          "finish": "tool_calls"
+        },
+        {
+          "input": 247,
+          "output": 15,
+          "thinking": 9,
+          "cached": 224,
+          "ttft_ms": 29.617999999999995,
+          "decode": 247.8929102627665,
+          "prefill": 807.8963082651304,
+          "finish": "stop"
+        }
+      ]
+    },
+    {
+      "id": "tool/docs",
+      "ok": true,
+      "wall_s": 0.33544,
+      "calls": [
+        {
+          "input": 188,
+          "output": 35,
+          "thinking": 8,
+          "cached": 160,
+          "ttft_ms": 31.282999999999987,
+          "decode": 186.66652026155273,
+          "prefill": 927.5823229311601,
+          "finish": "tool_calls"
+        },
+        {
+          "input": 239,
+          "output": 16,
+          "thinking": 9,
+          "cached": 192,
+          "ttft_ms": 41.251999999999995,
+          "decode": 197.42297213703787,
+          "prefill": 1171.076892410425,
+          "finish": "stop"
+        }
+      ]
+    }
+  ],
+  "start_free_pct": 85,
+  "min_free_pct": 52,
+  "startup_s": 10.04,
+  "memory_start": "normal",
+  "identity": {
+    "target": "7f9952736ba114719b4afbcf1469229c244ad51a24e0f569d8629870b4ea5ec7",
+    "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+    "kv": "int8",
+    "states": "exact",
+    "activations": "bf16"
+  },
+  "memory_end": "normal",
+  "peak_engine_bytes": 44270796800,
+  "end_free_pct": 52,
+  "summary": {
+    "passed": 25,
+    "tasks": 32,
+    "seconds": 58.211,
+    "median_decode": 264.2519446065131,
+    "thinking": 13161,
+    "cold_tokens": 6340,
+    "cold_prefill": 3926.676440003295,
+    "warm_ttft_ms": 17.015000000000015
+  }
+}

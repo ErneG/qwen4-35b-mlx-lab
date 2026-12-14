@@ -1,0 +1,495 @@
+{
+  "mode": "both",
+  "stock": true,
+  "nax": false,
+  "paced": false,
+  "deploy": false,
+  "correctness_only": true,
+  "runs": [
+    {
+      "mode": "control",
+      "rows": [
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 127,
+          "thinking": 41,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 5.901117334025912,
+          "seconds": 11.86308312509209
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 167,
+          "thinking": 75,
+          "calls": 2,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 5.9079161250265315,
+          "seconds": 11.863295249990188
+        },
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 253,
+          "thinking": 168,
+          "calls": 4,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 5.893737415899523,
+          "seconds": 15.783581040916033
+        }
+      ],
+      "turns": [
+        {
+          "inputs": "136beb95b60c8e098779598ea24c687c822425ee68c5ad6830c179a90bf653f0",
+          "outputs": "0a778d587a7698b29206706a973e9045a65b06dbfd9f44e62c67e6e34e4bf477",
+          "rows": 3,
+          "lengths": [
+            303,
+            295,
+            258
+          ],
+          "steps": 100,
+          "stopped": 3,
+          "stops": [
+            100,
+            68,
+            54
+          ],
+          "ends": [
+            248046,
+            248046,
+            248046
+          ],
+          "padded_steps": 112,
+          "checkpoints": [
+            {
+              "step": 112,
+              "live": [
+                0,
+                1,
+                2
+              ],
+              "offsets": [
+                414,
+                406,
+                369
+              ],
+              "state": "d7732a57445968ac998bfe69ed2079c03c2922c686e0ba4e9c1d1f1c436afd67"
+            }
+          ],
+          "forced": [],
+          "pair_cycles": 0,
+          "formats": [
+            {
+              "kind": "one",
+              "boundary": false
+            },
+            {
+              "kind": "one",
+              "boundary": false
+            },
+            {
+              "kind": "one",
+              "boundary": false
+            }
+          ]
+        },
+        {
+          "inputs": "6111b65d0ccf64cf6f19a4c2c2d4f659a5d6cf48a212b0ad9a37254ca2803dea",
+          "outputs": "72fc142ca79f6db6f98b1acfbe241fe5d962cb5e7eacbb3f17943e117f3837f0",
+          "rows": 3,
+          "lengths": [
+            1044,
+            434,
+            343
+          ],
+          "steps": 115,
+          "stopped": 3,
+          "stops": [
+            97,
+            61,
+            115
+          ],
+          "ends": [
+            248046,
+            248046,
+            248046
+          ],
+          "padded_steps": 128,
+          "checkpoints": [
+            {
+              "step": 128,
+              "live": [
+                0,
+                1,
+                2
+              ],
+              "offsets": [
+                1171,
+                561,
+                470
+              ],
+              "state": "e5b1323bb7293ca310aa4d8e5e095ba36bb9851d608268538069eea04c3316c8"
+            }
+          ],
+          "forced": [],
+          "pair_cycles": 0,
+          "formats": [
+            {
+              "kind": "one",
+              "boundary": false
+            },
+            {
+              "kind": "malformed",
+              "boundary": false
+            },
+            {
+              "kind": "mixed",
+              "boundary": false
+            }
+          ]
+        },
+        {
+          "inputs": "bea21f166045c37306f77980f9b17103fc272c66e336f57c9d4687e0154d96e4",
+          "outputs": "47d899cdb6ac4f3182173faaa1f150d4bcbe3d9038307b75b8ab8381108f6a6f",
+          "rows": 1,
+          "lengths": [
+            1155
+          ],
+          "steps": 27,
+          "stopped": 1,
+          "stops": [
+            27
+          ],
+          "ends": [
+            248046
+          ],
+          "padded_steps": 32,
+          "checkpoints": [
+            {
+              "step": 32,
+              "live": [
+                0
+              ],
+              "offsets": [
+                1186
+              ],
+              "state": "6db64bdd84e82514330d10871248252fdbb6754ac2b8e244da927105630322f0"
+            }
+          ],
+          "forced": [],
+          "pair_cycles": 0,
+          "formats": [
+            {
+              "kind": "one",
+              "boundary": false
+            }
+          ]
+        },
+        {
+          "inputs": "4c3332d468ff45348c306c75ef24a4ca9a6abc381b4541daae6c48236b4ca55e",
+          "outputs": "c47695fb3b99dfce3730419679da72bd5683af85c2c9ce4680417860cedb2a9a",
+          "rows": 1,
+          "lengths": [
+            1194
+          ],
+          "steps": 33,
+          "stopped": 1,
+          "stops": [
+            33
+          ],
+          "ends": [
+            248046
+          ],
+          "padded_steps": 48,
+          "checkpoints": [
+            {
+              "step": 48,
+              "live": [
+                0
+              ],
+              "offsets": [
+                1241
+              ],
+              "state": "1fe684d515cec57ff25d0c173033eb34afc30dde43fc470cf60d807dfc1d1c79"
+            }
+          ],
+          "forced": [],
+          "pair_cycles": 0,
+          "formats": [
+            {
+              "kind": "text",
+              "boundary": false
+            }
+          ]
+        }
+      ],
+      "seconds": 15.784490542020649,
+      "passed": 1
+    },
+    {
+      "mode": "serial",
+      "rows": [
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 127,
+          "thinking": 41,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 4.198321875068359,
+          "seconds": 9.617852417053655
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 167,
+          "thinking": 75,
+          "calls": 2,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 4.205103792017326,
+          "seconds": 9.618014875100926
+        },
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 253,
+          "thinking": 168,
+          "calls": 4,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 4.191464792005718,
+          "seconds": 13.593410292058252
+        }
+      ],
+      "turns": [
+        {
+          "inputs": "136beb95b60c8e098779598ea24c687c822425ee68c5ad6830c179a90bf653f0",
+          "outputs": "0a778d587a7698b29206706a973e9045a65b06dbfd9f44e62c67e6e34e4bf477",
+          "rows": 3,
+          "lengths": [
+            303,
+            295,
+            258
+          ],
+          "steps": 99,
+          "stopped": 3,
+          "stops": [
+            99,
+            67,
+            53
+          ],
+          "ends": [
+            248059,
+            248059,
+            248059
+          ],
+          "padded_steps": 112,
+          "checkpoints": [
+            {
+              "step": 112,
+              "live": [
+                0,
+                1,
+                2
+              ],
+              "offsets": [
+                414,
+                406,
+                369
+              ],
+              "state": "d7732a57445968ac998bfe69ed2079c03c2922c686e0ba4e9c1d1f1c436afd67"
+            }
+          ],
+          "forced": [],
+          "pair_cycles": 0,
+          "formats": [
+            {
+              "kind": "one",
+              "boundary": true
+            },
+            {
+              "kind": "one",
+              "boundary": true
+            },
+            {
+              "kind": "one",
+              "boundary": true
+            }
+          ]
+        },
+        {
+          "inputs": "6111b65d0ccf64cf6f19a4c2c2d4f659a5d6cf48a212b0ad9a37254ca2803dea",
+          "outputs": "72fc142ca79f6db6f98b1acfbe241fe5d962cb5e7eacbb3f17943e117f3837f0",
+          "rows": 3,
+          "lengths": [
+            1044,
+            434,
+            343
+          ],
+          "steps": 115,
+          "stopped": 3,
+          "stops": [
+            96,
+            61,
+            115
+          ],
+          "ends": [
+            248059,
+            248046,
+            248046
+          ],
+          "padded_steps": 128,
+          "checkpoints": [
+            {
+              "step": 128,
+              "live": [
+                0,
+                1,
+                2
+              ],
+              "offsets": [
+                1171,
+                561,
+                470
+              ],
+              "state": "e5b1323bb7293ca310aa4d8e5e095ba36bb9851d608268538069eea04c3316c8"
+            }
+          ],
+          "forced": [],
+          "pair_cycles": 0,
+          "formats": [
+            {
+              "kind": "one",
+              "boundary": true
+            },
+            {
+              "kind": "malformed",
+              "boundary": false
+            },
+            {
+              "kind": "mixed",
+              "boundary": false
+            }
+          ]
+        },
+        {
+          "inputs": "bea21f166045c37306f77980f9b17103fc272c66e336f57c9d4687e0154d96e4",
+          "outputs": "47d899cdb6ac4f3182173faaa1f150d4bcbe3d9038307b75b8ab8381108f6a6f",
+          "rows": 1,
+          "lengths": [
+            1155
+          ],
+          "steps": 26,
+          "stopped": 1,
+          "stops": [
+            26
+          ],
+          "ends": [
+            248059
+          ],
+          "padded_steps": 32,
+          "checkpoints": [
+            {
+              "step": 32,
+              "live": [
+                0
+              ],
+              "offsets": [
+                1186
+              ],
+              "state": "6db64bdd84e82514330d10871248252fdbb6754ac2b8e244da927105630322f0"
+            }
+          ],
+          "forced": [],
+          "pair_cycles": 0,
+          "formats": [
+            {
+              "kind": "one",
+              "boundary": true
+            }
+          ]
+        },
+        {
+          "inputs": "4c3332d468ff45348c306c75ef24a4ca9a6abc381b4541daae6c48236b4ca55e",
+          "outputs": "c47695fb3b99dfce3730419679da72bd5683af85c2c9ce4680417860cedb2a9a",
+          "rows": 1,
+          "lengths": [
+            1194
+          ],
+          "steps": 33,
+          "stopped": 1,
+          "stops": [
+            33
+          ],
+          "ends": [
+            248046
+          ],
+          "padded_steps": 48,
+          "checkpoints": [
+            {
+              "step": 48,
+              "live": [
+                0
+              ],
+              "offsets": [
+                1241
+              ],
+              "state": "1fe684d515cec57ff25d0c173033eb34afc30dde43fc470cf60d807dfc1d1c79"
+            }
+          ],
+          "forced": [],
+          "pair_cycles": 0,
+          "formats": [
+            {
+              "kind": "text",
+              "boundary": false
+            }
+          ]
+        }
+      ],
+      "seconds": 13.59434820804745,
+      "passed": 1
+    }
+  ],
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": null,
+    "embedding": "mapped"
+  }
+}

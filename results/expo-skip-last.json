@@ -1,0 +1,826 @@
+{
+  "batch": 8,
+  "steps": 16,
+  "pairs": 5,
+  "runs": [
+    {
+      "mode": "greedy",
+      "prefill_s": 1.55302174994722,
+      "seconds": 0.7543518738821149,
+      "tps": 169.6820866120139,
+      "saturated_tps": 169.81999156751263,
+      "peak_gib": 37.11543625500053,
+      "cycles": 16,
+      "retained": "e9cd2f63abd0e87a9928a5d46054544ddbc4eab8e3ee07cbab21099aad4fe9f9",
+      "ragged": 0,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 0
+    },
+    {
+      "mode": "nax",
+      "prefill_s": 1.5346588330576196,
+      "seconds": 0.836391708930023,
+      "tps": 153.03834152510612,
+      "saturated_tps": 182.66652089901143,
+      "peak_gib": 37.483696709387004,
+      "cycles": 10,
+      "retained": "cf533ee5394aa5cee06497d32f301666fbcc7838edab6a88d36cb4ab2a8f8c37",
+      "ragged": 8,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "lengths_by_round": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "skipped_last_draft": true,
+      "expert_stats": {
+        "eligible": 40,
+        "calls": 400
+      },
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 0
+    },
+    {
+      "mode": "nax",
+      "prefill_s": 1.563601499889046,
+      "seconds": 0.8316439159680158,
+      "tps": 153.91202597930476,
+      "saturated_tps": 176.46275922947447,
+      "peak_gib": 37.48370950575918,
+      "cycles": 10,
+      "retained": "cf533ee5394aa5cee06497d32f301666fbcc7838edab6a88d36cb4ab2a8f8c37",
+      "ragged": 8,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "lengths_by_round": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "skipped_last_draft": true,
+      "expert_stats": {
+        "eligible": 40,
+        "calls": 400
+      },
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 1
+    },
+    {
+      "mode": "greedy",
+      "prefill_s": 1.589576833997853,
+      "seconds": 0.8068430002313107,
+      "tps": 158.6430073301797,
+      "saturated_tps": 158.78818154163255,
+      "peak_gib": 37.115435048006475,
+      "cycles": 16,
+      "retained": "e9cd2f63abd0e87a9928a5d46054544ddbc4eab8e3ee07cbab21099aad4fe9f9",
+      "ragged": 0,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 1
+    },
+    {
+      "mode": "greedy",
+      "prefill_s": 1.7966030410025269,
+      "seconds": 0.7893507920671254,
+      "tps": 162.15857548555553,
+      "saturated_tps": 162.307754133853,
+      "peak_gib": 37.115474224090576,
+      "cycles": 16,
+      "retained": "e9cd2f63abd0e87a9928a5d46054544ddbc4eab8e3ee07cbab21099aad4fe9f9",
+      "ragged": 0,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 2
+    },
+    {
+      "mode": "nax",
+      "prefill_s": 1.634585625026375,
+      "seconds": 0.8682547509670258,
+      "tps": 147.4221705754434,
+      "saturated_tps": 167.7783861788201,
+      "peak_gib": 37.48370415251702,
+      "cycles": 10,
+      "retained": "cf533ee5394aa5cee06497d32f301666fbcc7838edab6a88d36cb4ab2a8f8c37",
+      "ragged": 8,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "lengths_by_round": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "skipped_last_draft": true,
+      "expert_stats": {
+        "eligible": 40,
+        "calls": 400
+      },
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 2
+    },
+    {
+      "mode": "nax",
+      "prefill_s": 1.6431879579322413,
+      "seconds": 0.8165793330408633,
+      "tps": 156.75145674253136,
+      "saturated_tps": 182.28619727343937,
+      "peak_gib": 37.48370263259858,
+      "cycles": 10,
+      "retained": "cf533ee5394aa5cee06497d32f301666fbcc7838edab6a88d36cb4ab2a8f8c37",
+      "ragged": 8,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "lengths_by_round": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "skipped_last_draft": true,
+      "expert_stats": {
+        "eligible": 40,
+        "calls": 400
+      },
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 3
+    },
+    {
+      "mode": "greedy",
+      "prefill_s": 1.5669747920474038,
+      "seconds": 0.7581543328706175,
+      "tps": 168.83106044563593,
+      "saturated_tps": 168.96192534189723,
+      "peak_gib": 37.115435619838536,
+      "cycles": 16,
+      "retained": "e9cd2f63abd0e87a9928a5d46054544ddbc4eab8e3ee07cbab21099aad4fe9f9",
+      "ragged": 0,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 3
+    },
+    {
+      "mode": "greedy",
+      "prefill_s": 1.5642965829465538,
+      "seconds": 0.7412960851797834,
+      "tps": 172.6705463026379,
+      "saturated_tps": 172.81522020884395,
+      "peak_gib": 37.11541176494211,
+      "cycles": 16,
+      "retained": "e9cd2f63abd0e87a9928a5d46054544ddbc4eab8e3ee07cbab21099aad4fe9f9",
+      "ragged": 0,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 4
+    },
+    {
+      "mode": "nax",
+      "prefill_s": 1.5351457920623943,
+      "seconds": 0.8310243748128414,
+      "tps": 154.02676970675793,
+      "saturated_tps": 176.7877554427581,
+      "peak_gib": 37.48369805794209,
+      "cycles": 10,
+      "retained": "cf533ee5394aa5cee06497d32f301666fbcc7838edab6a88d36cb4ab2a8f8c37",
+      "ragged": 8,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "lengths_by_round": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "skipped_last_draft": true,
+      "expert_stats": {
+        "eligible": 40,
+        "calls": 400
+      },
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 4
+    }
+  ],
+  "deploy": false,
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "short_tail": true,
+  "paired_experts": true,
+  "cache_limit_mib": 128,
+  "names": [
+    "terminal/port",
+    "terminal/rename",
+    "terminal/sort",
+    "math-0",
+    "python-1",
+    "math-2",
+    "python-3",
+    "math-4"
+  ],
+  "inputs": "e930889ffa100ec164c505a98561b721e789736bc8079050a594e26cffb944d2",
+  "lengths": [
+    71,
+    57,
+    64,
+    79,
+    92,
+    79,
+    93,
+    79
+  ],
+  "first_prefill_length": 71,
+  "modes": [
+    "greedy",
+    "nax"
+  ],
+  "warmup": [
+    {
+      "mode": "greedy",
+      "prefill_s": 3.312118500005454,
+      "seconds": 0.12011016707401723,
+      "tps": 133.211037747871,
+      "saturated_tps": 133.38270381865982,
+      "peak_gib": 35.51480856444687,
+      "cycles": 2,
+      "retained": "64cbe474fae0d8f942e48fa4dfa16993c6e6a8797c50509ef843fcfcbb8e0c17",
+      "ragged": 0,
+      "state": "bbb0ceec5f2d2fd751cf8565dd89da8ad12dec8b2215c0a3d33d839be64834bd",
+      "output": "1ab6029fe4290aa9be79e3850124511f57b82980d150ffa13aff71f015c4e58a",
+      "abort_checked": false
+    },
+    {
+      "mode": "nax",
+      "prefill_s": 1.6962443749653175,
+      "seconds": 0.19254283292684704,
+      "tps": 83.09839300057922,
+      "saturated_tps": 155.7480774960934,
+      "peak_gib": 37.90215257089585,
+      "cycles": 2,
+      "retained": "8998a0154b4a71a490a1efc20006ff9d59a26890522e981cdcc24cb85b7b0b48",
+      "ragged": 2,
+      "state": "bbb0ceec5f2d2fd751cf8565dd89da8ad12dec8b2215c0a3d33d839be64834bd",
+      "output": "1ab6029fe4290aa9be79e3850124511f57b82980d150ffa13aff71f015c4e58a",
+      "abort_checked": true,
+      "lengths_by_round": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "skipped_last_draft": true,
+      "expert_stats": {
+        "eligible": 40,
+        "calls": 120
+      }
+    }
+  ]
+}

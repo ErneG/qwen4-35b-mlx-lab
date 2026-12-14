@@ -1,0 +1,1650 @@
+{
+  "cap": {
+    "time": "2026-12-14T14:19:07.616780+02:00",
+    "panel_sha256": "f2726ad2239dfa912bc2d01d4f4c539f150e38762f9fa4fbda5fb18649edccd8",
+    "settings": {
+      "temperature": 0,
+      "max_tokens": 4096,
+      "reasoning_effort": "xhigh"
+    },
+    "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+    "runs": [
+      {
+        "role": "swift",
+        "label": "swift",
+        "identity": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+        "summary": {
+          "passed": 23,
+          "tasks": 26,
+          "seconds": 27.359,
+          "median_decode": 314.17699907016305,
+          "thinking": 6515,
+          "cold_tokens": 6340,
+          "cold_prefill": 4932.405045368013,
+          "warm_ttft_ms": 16.461000000000013
+        },
+        "failures": {
+          "python-3": "stop",
+          "held-dice3-L1-1": "stop",
+          "repair": "stop"
+        },
+        "pressure": false
+      },
+      {
+        "role": "swift",
+        "label": "swift",
+        "identity": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+        "summary": {
+          "passed": 21,
+          "tasks": 26,
+          "seconds": 23.356,
+          "median_decode": 302.1599101340879,
+          "thinking": 5304,
+          "cold_tokens": 6340,
+          "cold_prefill": 4804.151271660357,
+          "warm_ttft_ms": 16.802999999999997
+        },
+        "failures": {
+          "python-3": "stop",
+          "held-dice3-L1-1": "stop",
+          "held-dice3-L2-1": "stop",
+          "held-order2-L2-1": "stop",
+          "repair": "stop"
+        },
+        "pressure": false
+      },
+      {
+        "role": "swift",
+        "label": "swift",
+        "identity": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+        "summary": {
+          "passed": 23,
+          "tasks": 26,
+          "seconds": 27.595,
+          "median_decode": 310.09071673517036,
+          "thinking": 6515,
+          "cold_tokens": 6340,
+          "cold_prefill": 4905.02130280151,
+          "warm_ttft_ms": 16.782999999999987
+        },
+        "failures": {
+          "python-3": "stop",
+          "held-dice3-L1-1": "stop",
+          "repair": "stop"
+        },
+        "pressure": false
+      }
+    ],
+    "verdicts": {
+      "cap512": {
+        "vs_first": {
+          "reference_pass": 23,
+          "candidate_pass": 21,
+          "lost": [
+            "held-dice3-L2-1",
+            "held-order2-L2-1"
+          ],
+          "gained": [],
+          "both_failed": [
+            "held-dice3-L1-1",
+            "python-3",
+            "repair"
+          ]
+        },
+        "vs_last": {
+          "reference_pass": 23,
+          "candidate_pass": 21,
+          "lost": [
+            "held-dice3-L2-1",
+            "held-order2-L2-1"
+          ],
+          "gained": [],
+          "both_failed": [
+            "held-dice3-L1-1",
+            "python-3",
+            "repair"
+          ]
+        },
+        "warnings": [
+          "lost tasks",
+          "unsolved tasks",
+          "review median_decode"
+        ],
+        "shared_successes": [
+          "cold",
+          "edit",
+          "held-collatz2-L1-1",
+          "held-collatz2-L2-1",
+          "held-order2-L1-1",
+          "held-paths2-L1-1",
+          "held-paths2-L2-1",
+          "math-0",
+          "math-10",
+          "math-2",
+          "math-4",
+          "math-6",
+          "math-8",
+          "multi-file",
+          "python-1",
+          "python-11",
+          "python-5",
+          "python-7",
+          "python-9",
+          "tool",
+          "warm"
+        ],
+        "shared_cost": [
+          {
+            "role": "swift",
+            "thinking": 3945
+          },
+          {
+            "role": "swift",
+            "thinking": 3519
+          },
+          {
+            "role": "swift",
+            "thinking": 3945
+          }
+        ],
+        "repeat_candidate": false,
+        "matched_seconds": [
+          16.213,
+          15.406,
+          16.333
+        ]
+      }
+    }
+  },
+  "transfer": {
+    "time": "2026-12-14T14:21:54.610004+02:00",
+    "panel_sha256": "f2726ad2239dfa912bc2d01d4f4c539f150e38762f9fa4fbda5fb18649edccd8",
+    "settings": {
+      "temperature": 0,
+      "max_tokens": 4096,
+      "reasoning_effort": "xhigh"
+    },
+    "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+    "runs": [
+      {
+        "role": "swift",
+        "label": "swift",
+        "identity": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+        "summary": {
+          "passed": 23,
+          "tasks": 26,
+          "seconds": 28.737,
+          "median_decode": 306.7851905061207,
+          "thinking": 6515,
+          "cold_tokens": 6340,
+          "cold_prefill": 3786.3902561964815,
+          "warm_ttft_ms": 17.336000000000013
+        },
+        "failures": {
+          "python-3": "stop",
+          "held-dice3-L1-1": "stop",
+          "repair": "stop"
+        },
+        "pressure": false
+      },
+      {
+        "role": "swift-A1",
+        "label": "swift-A1",
+        "identity": "f81193215d4fc55d93e9277d1b5f4eae6d4f4212c4b8e9abebd6d1fa0185ef1b",
+        "summary": {
+          "passed": 22,
+          "tasks": 26,
+          "seconds": 30.03,
+          "median_decode": 272.98371197185236,
+          "thinking": 6924,
+          "cold_tokens": 6340,
+          "cold_prefill": 4205.655213221413,
+          "warm_ttft_ms": 16.456999999999994
+        },
+        "failures": {
+          "python-3": "stop",
+          "held-order2-L2-1": "stop",
+          "repair": "stop",
+          "multi-file": "stop"
+        },
+        "pressure": false
+      },
+      {
+        "role": "swift-B1",
+        "label": "swift-B1",
+        "identity": "2cb84aa8b2c2b0045c1f3235b59de890ee9985c85efcfa2a746fdb3d032a7bb7",
+        "summary": {
+          "passed": 23,
+          "tasks": 26,
+          "seconds": 21.992,
+          "median_decode": 299.4833283419445,
+          "thinking": 4580,
+          "cold_tokens": 6340,
+          "cold_prefill": 4385.722191477587,
+          "warm_ttft_ms": 16.802999999999997
+        },
+        "failures": {
+          "held-paths2-L1-1": "stop",
+          "repair": "stop",
+          "multi-file": "stop"
+        },
+        "pressure": false
+      },
+      {
+        "role": "swift",
+        "label": "swift",
+        "identity": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+        "summary": {
+          "passed": 23,
+          "tasks": 26,
+          "seconds": 27.861,
+          "median_decode": 301.9109185195709,
+          "thinking": 6515,
+          "cold_tokens": 6340,
+          "cold_prefill": 4684.062219713548,
+          "warm_ttft_ms": 16.571999999999974
+        },
+        "failures": {
+          "python-3": "stop",
+          "held-dice3-L1-1": "stop",
+          "repair": "stop"
+        },
+        "pressure": false
+      }
+    ],
+    "verdicts": {
+      "swift-A1": {
+        "vs_first": {
+          "reference_pass": 23,
+          "candidate_pass": 22,
+          "lost": [
+            "held-order2-L2-1",
+            "multi-file"
+          ],
+          "gained": [
+            "held-dice3-L1-1"
+          ],
+          "both_failed": [
+            "python-3",
+            "repair"
+          ]
+        },
+        "vs_last": {
+          "reference_pass": 23,
+          "candidate_pass": 22,
+          "lost": [
+            "held-order2-L2-1",
+            "multi-file"
+          ],
+          "gained": [
+            "held-dice3-L1-1"
+          ],
+          "both_failed": [
+            "python-3",
+            "repair"
+          ]
+        },
+        "warnings": [
+          "lost tasks",
+          "unsolved tasks",
+          "review seconds",
+          "review median_decode",
+          "review cold_prefill"
+        ],
+        "shared_successes": [
+          "cold",
+          "edit",
+          "held-collatz2-L1-1",
+          "held-collatz2-L2-1",
+          "held-dice3-L2-1",
+          "held-order2-L1-1",
+          "held-paths2-L1-1",
+          "held-paths2-L2-1",
+          "math-0",
+          "math-10",
+          "math-2",
+          "math-4",
+          "math-6",
+          "math-8",
+          "python-1",
+          "python-11",
+          "python-5",
+          "python-7",
+          "python-9",
+          "tool",
+          "warm"
+        ],
+        "shared_cost": [
+          {
+            "role": "swift",
+            "thinking": 4448
+          },
+          {
+            "role": "swift-A1",
+            "thinking": 5212
+          },
+          {
+            "role": "swift",
+            "thinking": 4448
+          }
+        ],
+        "repeat_candidate": false,
+        "matched_seconds": [
+          19.037,
+          21.492,
+          18.562
+        ]
+      },
+      "swift-B1": {
+        "vs_first": {
+          "reference_pass": 23,
+          "candidate_pass": 23,
+          "lost": [
+            "held-paths2-L1-1",
+            "multi-file"
+          ],
+          "gained": [
+            "held-dice3-L1-1",
+            "python-3"
+          ],
+          "both_failed": [
+            "repair"
+          ]
+        },
+        "vs_last": {
+          "reference_pass": 23,
+          "candidate_pass": 23,
+          "lost": [
+            "held-paths2-L1-1",
+            "multi-file"
+          ],
+          "gained": [
+            "held-dice3-L1-1",
+            "python-3"
+          ],
+          "both_failed": [
+            "repair"
+          ]
+        },
+        "warnings": [
+          "lost tasks",
+          "unsolved tasks",
+          "review cold_prefill"
+        ],
+        "shared_successes": [
+          "cold",
+          "edit",
+          "held-collatz2-L1-1",
+          "held-collatz2-L2-1",
+          "held-dice3-L2-1",
+          "held-order2-L1-1",
+          "held-order2-L2-1",
+          "held-paths2-L2-1",
+          "math-0",
+          "math-10",
+          "math-2",
+          "math-4",
+          "math-6",
+          "math-8",
+          "python-1",
+          "python-11",
+          "python-5",
+          "python-7",
+          "python-9",
+          "tool",
+          "warm"
+        ],
+        "shared_cost": [
+          {
+            "role": "swift",
+            "thinking": 5293
+          },
+          {
+            "role": "swift-B1",
+            "thinking": 3748
+          },
+          {
+            "role": "swift",
+            "thinking": 5293
+          }
+        ],
+        "repeat_candidate": false,
+        "matched_seconds": [
+          23.04,
+          18.123,
+          22.472
+        ]
+      }
+    }
+  },
+  "regression": {
+    "time": "2026-12-14T14:25:11.508015+02:00",
+    "panel_sha256": "aba9c04c971b3ede9562979e62f69e83890096d2840bd2d2b7f89815028d9f2b",
+    "settings": {
+      "temperature": 0,
+      "max_tokens": 4096,
+      "reasoning_effort": "xhigh"
+    },
+    "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+    "runs": [
+      {
+        "role": "swift",
+        "label": "before",
+        "identity": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+        "summary": {
+          "passed": 23,
+          "tasks": 26,
+          "seconds": 61.264,
+          "median_decode": 299.6890725871908,
+          "thinking": 15880,
+          "cold_tokens": 6340,
+          "cold_prefill": 4881.710908775915,
+          "warm_ttft_ms": 16.27800000000002,
+          "output": 16088,
+          "retries": 0
+        },
+        "failures": {
+          "held-dice3-L1-1": "length",
+          "held-order2-L2-1": "length",
+          "repair": "stop"
+        },
+        "pressure": false
+      },
+      {
+        "role": "stock",
+        "label": "stock",
+        "identity": "7f9952736ba114719b4afbcf1469229c244ad51a24e0f569d8629870b4ea5ec7",
+        "summary": {
+          "passed": 23,
+          "tasks": 26,
+          "seconds": 46.088,
+          "median_decode": 311.65540109028296,
+          "thinking": 12836,
+          "cold_tokens": 6340,
+          "cold_prefill": 4121.960622923172,
+          "warm_ttft_ms": 17.025999999999982,
+          "output": 13050,
+          "retries": 0
+        },
+        "failures": {
+          "python-7": "stop",
+          "held-dice3-L1-1": "length",
+          "repair": "stop"
+        },
+        "pressure": false
+      },
+      {
+        "role": "updated",
+        "label": "updated",
+        "identity": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+        "summary": {
+          "passed": 19,
+          "tasks": 26,
+          "seconds": 48.321,
+          "median_decode": 308.73882719736,
+          "thinking": 11253,
+          "cold_tokens": 6340,
+          "cold_prefill": 4030.7378729783527,
+          "warm_ttft_ms": 16.721000000000004,
+          "output": 11561,
+          "retries": 0
+        },
+        "failures": {
+          "math-6": "stop",
+          "math-8": "stop",
+          "python-11": "stop",
+          "held-collatz2-L2-1": "stop",
+          "held-order2-L2-1": "length",
+          "repair": "stop",
+          "multi-file": "stop"
+        },
+        "pressure": false
+      },
+      {
+        "role": "swift-B1",
+        "label": "fixed-adapter",
+        "identity": "2cb84aa8b2c2b0045c1f3235b59de890ee9985c85efcfa2a746fdb3d032a7bb7",
+        "summary": {
+          "passed": 23,
+          "tasks": 26,
+          "seconds": 30.653,
+          "median_decode": 300.0251806848075,
+          "thinking": 7144,
+          "cold_tokens": 6340,
+          "cold_prefill": 3924.622487220216,
+          "warm_ttft_ms": 16.683999999999997,
+          "output": 7374,
+          "retries": 0
+        },
+        "failures": {
+          "held-collatz2-L2-1": "stop",
+          "repair": "stop",
+          "multi-file": "stop"
+        },
+        "pressure": false
+      },
+      {
+        "role": "swift-B1",
+        "label": "adaptive",
+        "identity": "2cb84aa8b2c2b0045c1f3235b59de890ee9985c85efcfa2a746fdb3d032a7bb7",
+        "summary": {
+          "passed": 24,
+          "tasks": 26,
+          "seconds": 29.857,
+          "median_decode": 304.58258341409385,
+          "thinking": 6973,
+          "cold_tokens": 6364,
+          "cold_prefill": 3924.4197698504167,
+          "warm_ttft_ms": 33.01599999999999,
+          "output": 7186,
+          "retries": 0
+        },
+        "failures": {
+          "python-7": "stop",
+          "held-collatz2-L2-1": "stop"
+        },
+        "pressure": false
+      },
+      {
+        "role": "swift",
+        "label": "after",
+        "identity": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+        "summary": {
+          "passed": 23,
+          "tasks": 26,
+          "seconds": 63.591,
+          "median_decode": 297.9854939006094,
+          "thinking": 15880,
+          "cold_tokens": 6340,
+          "cold_prefill": 3934.930890448793,
+          "warm_ttft_ms": 17.787000000000006,
+          "output": 16088,
+          "retries": 0
+        },
+        "failures": {
+          "held-dice3-L1-1": "length",
+          "held-order2-L2-1": "length",
+          "repair": "stop"
+        },
+        "pressure": false
+      }
+    ],
+    "verdicts": {
+      "adaptive": {
+        "vs_first": {
+          "reference_pass": 23,
+          "candidate_pass": 24,
+          "lost": [
+            "held-collatz2-L2-1",
+            "python-7"
+          ],
+          "gained": [
+            "held-dice3-L1-1",
+            "held-order2-L2-1",
+            "repair"
+          ],
+          "both_failed": []
+        },
+        "vs_last": {
+          "reference_pass": 23,
+          "candidate_pass": 24,
+          "lost": [
+            "held-collatz2-L2-1",
+            "python-7"
+          ],
+          "gained": [
+            "held-dice3-L1-1",
+            "held-order2-L2-1",
+            "repair"
+          ],
+          "both_failed": []
+        },
+        "warnings": [
+          "lost tasks",
+          "unsolved tasks",
+          "review cold_prefill",
+          "review warm_ttft_ms"
+        ],
+        "shared_successes": [
+          "cold",
+          "edit",
+          "held-collatz2-L1-1",
+          "held-dice3-L2-1",
+          "held-order2-L1-1",
+          "held-paths2-L1-1",
+          "held-paths2-L2-1",
+          "math-0",
+          "math-10",
+          "math-2",
+          "math-4",
+          "math-6",
+          "math-8",
+          "multi-file",
+          "python-1",
+          "python-11",
+          "python-3",
+          "python-5",
+          "python-9",
+          "tool",
+          "warm"
+        ],
+        "shared_cost": [
+          {
+            "role": "swift",
+            "thinking": 3441
+          },
+          {
+            "role": "swift-B1",
+            "thinking": 2396
+          },
+          {
+            "role": "swift",
+            "thinking": 3441
+          }
+        ],
+        "repeat_candidate": false,
+        "by_reference": {
+          "before": {
+            "reference_pass": 23,
+            "candidate_pass": 24,
+            "lost": [
+              "held-collatz2-L2-1",
+              "python-7"
+            ],
+            "gained": [
+              "held-dice3-L1-1",
+              "held-order2-L2-1",
+              "repair"
+            ],
+            "both_failed": []
+          },
+          "stock": {
+            "reference_pass": 23,
+            "candidate_pass": 24,
+            "lost": [
+              "held-collatz2-L2-1"
+            ],
+            "gained": [
+              "held-dice3-L1-1",
+              "repair"
+            ],
+            "both_failed": [
+              "python-7"
+            ]
+          },
+          "updated": {
+            "reference_pass": 19,
+            "candidate_pass": 24,
+            "lost": [
+              "python-7"
+            ],
+            "gained": [
+              "held-order2-L2-1",
+              "math-6",
+              "math-8",
+              "multi-file",
+              "python-11",
+              "repair"
+            ],
+            "both_failed": [
+              "held-collatz2-L2-1"
+            ]
+          },
+          "fixed-adapter": {
+            "reference_pass": 23,
+            "candidate_pass": 24,
+            "lost": [
+              "python-7"
+            ],
+            "gained": [
+              "multi-file",
+              "repair"
+            ],
+            "both_failed": [
+              "held-collatz2-L2-1"
+            ]
+          },
+          "after": {
+            "reference_pass": 23,
+            "candidate_pass": 24,
+            "lost": [
+              "held-collatz2-L2-1",
+              "python-7"
+            ],
+            "gained": [
+              "held-dice3-L1-1",
+              "held-order2-L2-1",
+              "repair"
+            ],
+            "both_failed": []
+          }
+        },
+        "lost_any": [
+          "held-collatz2-L2-1",
+          "python-7"
+        ],
+        "matched_seconds": [
+          15.591,
+          12.235,
+          16.519
+        ]
+      }
+    }
+  },
+  "kl": {
+    "revision": "b4be5d497ee6c2ac6312aa32f88fdfead364422e",
+    "precision": "MLX affine 8-bit group 64",
+    "length": 32,
+    "prompts": 8,
+    "prompt_hash": "a0f88514de025417c2ae91af2adf4f212cb540bda881ee84c2e19781d97dde25",
+    "measure": "KL(Swift || variant), nats per position",
+    "runs": [
+      {
+        "adapter": "A1",
+        "strength": 1.0,
+        "n": 256,
+        "mean_kl": 0.01066074135951147,
+        "changed_top1": 8
+      },
+      {
+        "adapter": "B1",
+        "strength": 1.0,
+        "n": 256,
+        "mean_kl": 0.01648054646220981,
+        "changed_top1": 10
+      },
+      {
+        "adapter": "B1",
+        "strength": 0.5,
+        "n": 256,
+        "mean_kl": 0.011358044894362485,
+        "changed_top1": 7
+      },
+      {
+        "adapter": "restore",
+        "strength": 0.0,
+        "n": 256,
+        "mean_kl": 0.0,
+        "changed_top1": 0
+      }
+    ]
+  },
+  "half_screen": {
+    "time": "2026-12-14T14:34:03.844402+02:00",
+    "panel_sha256": "aba9c04c971b3ede9562979e62f69e83890096d2840bd2d2b7f89815028d9f2b",
+    "seeds": {
+      "seed": 6632,
+      "hard_seed": 14268,
+      "lookup_seed": 118
+    },
+    "swift_revision": "b4be5d497ee6c2ac6312aa32f88fdfead364422e",
+    "settings": {
+      "temperature": 0,
+      "max_tokens": 4096,
+      "reasoning_effort": "xhigh"
+    },
+    "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+    "runs": [
+      {
+        "role": "swift-B1-half",
+        "label": "fixed-adapter",
+        "identity": "2b9397ba3ce48577149fa68c6c1f78c64463dfb8289a0b77b3771ea29457984c",
+        "summary": {
+          "passed": 24,
+          "tasks": 26,
+          "seconds": 33.907,
+          "median_decode": 302.8986317275499,
+          "thinking": 8067,
+          "cold_tokens": 6340,
+          "cold_prefill": 4163.848078653382,
+          "warm_ttft_ms": 16.391999999999996,
+          "output": 8376,
+          "retries": 0
+        },
+        "failures": {
+          "repair": "stop",
+          "multi-file": "stop"
+        },
+        "pressure": false
+      },
+      {
+        "role": "swift-B1-half",
+        "label": "adaptive",
+        "identity": "2b9397ba3ce48577149fa68c6c1f78c64463dfb8289a0b77b3771ea29457984c",
+        "summary": {
+          "passed": 26,
+          "tasks": 26,
+          "seconds": 31.665,
+          "median_decode": 305.6064899705506,
+          "thinking": 7718,
+          "cold_tokens": 6364,
+          "cold_prefill": 4655.712135943283,
+          "warm_ttft_ms": 32.527000000000015,
+          "output": 7931,
+          "retries": 0
+        },
+        "failures": {},
+        "pressure": false
+      }
+    ],
+    "screen_only": true
+  },
+  "half_holdout": {
+    "time": "2026-12-14T14:36:37.594628+02:00",
+    "panel_sha256": "fbf1998d154200935bf8cf1d71066d7754cdabc3a248245742527f1e912b2c8d",
+    "seeds": {
+      "seed": 6633,
+      "hard_seed": 14269,
+      "lookup_seed": 119
+    },
+    "swift_revision": "b4be5d497ee6c2ac6312aa32f88fdfead364422e",
+    "settings": {
+      "temperature": 0,
+      "max_tokens": 4096,
+      "reasoning_effort": "xhigh"
+    },
+    "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+    "runs": [
+      {
+        "role": "swift",
+        "label": "before",
+        "identity": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+        "summary": {
+          "passed": 24,
+          "tasks": 26,
+          "seconds": 39.674,
+          "median_decode": 306.89306101541865,
+          "thinking": 10157,
+          "cold_tokens": 6340,
+          "cold_prefill": 4228.958762315842,
+          "warm_ttft_ms": 16.393,
+          "output": 10367,
+          "retries": 0
+        },
+        "failures": {
+          "held-dice3-L1-1": "length",
+          "repair": "stop"
+        },
+        "pressure": false
+      },
+      {
+        "role": "stock",
+        "label": "stock",
+        "identity": "7f9952736ba114719b4afbcf1469229c244ad51a24e0f569d8629870b4ea5ec7",
+        "summary": {
+          "passed": 22,
+          "tasks": 26,
+          "seconds": 38.408,
+          "median_decode": 318.612414984286,
+          "thinking": 9495,
+          "cold_tokens": 6340,
+          "cold_prefill": 4746.766733101435,
+          "warm_ttft_ms": 16.558999999999997,
+          "output": 9716,
+          "retries": 0
+        },
+        "failures": {
+          "math-4": "stop",
+          "python-5": "stop",
+          "math-10": "stop",
+          "repair": "stop"
+        },
+        "pressure": false
+      },
+      {
+        "role": "updated",
+        "label": "updated",
+        "identity": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+        "summary": {
+          "passed": 20,
+          "tasks": 26,
+          "seconds": 36.104,
+          "median_decode": 305.6266382105819,
+          "thinking": 7840,
+          "cold_tokens": 6340,
+          "cold_prefill": 4032.124713490192,
+          "warm_ttft_ms": 16.961000000000013,
+          "output": 8149,
+          "retries": 0
+        },
+        "failures": {
+          "python-3": "stop",
+          "python-5": "stop",
+          "math-10": "stop",
+          "held-collatz2-L2-1": "stop",
+          "repair": "stop",
+          "multi-file": "stop"
+        },
+        "pressure": false
+      },
+      {
+        "role": "swift-B1-half",
+        "label": "fixed-adapter",
+        "identity": "2b9397ba3ce48577149fa68c6c1f78c64463dfb8289a0b77b3771ea29457984c",
+        "summary": {
+          "passed": 24,
+          "tasks": 26,
+          "seconds": 29.468,
+          "median_decode": 318.3629337444687,
+          "thinking": 6836,
+          "cold_tokens": 6340,
+          "cold_prefill": 3677.713923743704,
+          "warm_ttft_ms": 17.34700000000001,
+          "output": 7142,
+          "retries": 0
+        },
+        "failures": {
+          "repair": "stop",
+          "multi-file": "stop"
+        },
+        "pressure": false
+      },
+      {
+        "role": "swift-B1-half",
+        "label": "adaptive",
+        "identity": "2b9397ba3ce48577149fa68c6c1f78c64463dfb8289a0b77b3771ea29457984c",
+        "summary": {
+          "passed": 26,
+          "tasks": 26,
+          "seconds": 28.122,
+          "median_decode": 276.45988656226586,
+          "thinking": 6471,
+          "cold_tokens": 6364,
+          "cold_prefill": 3591.657241670448,
+          "warm_ttft_ms": 35.706999999999994,
+          "output": 6681,
+          "retries": 0
+        },
+        "failures": {},
+        "pressure": false
+      },
+      {
+        "role": "swift",
+        "label": "after",
+        "identity": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+        "summary": {
+          "passed": 24,
+          "tasks": 26,
+          "seconds": 41.79,
+          "median_decode": 299.3983518833582,
+          "thinking": 10157,
+          "cold_tokens": 6340,
+          "cold_prefill": 3917.0862809304626,
+          "warm_ttft_ms": 17.258999999999986,
+          "output": 10367,
+          "retries": 0
+        },
+        "failures": {
+          "held-dice3-L1-1": "length",
+          "repair": "stop"
+        },
+        "pressure": false
+      }
+    ],
+    "screen_only": false,
+    "verdicts": {
+      "adaptive": {
+        "vs_first": {
+          "reference_pass": 24,
+          "candidate_pass": 26,
+          "lost": [],
+          "gained": [
+            "held-dice3-L1-1",
+            "repair"
+          ],
+          "both_failed": []
+        },
+        "vs_last": {
+          "reference_pass": 24,
+          "candidate_pass": 26,
+          "lost": [],
+          "gained": [
+            "held-dice3-L1-1",
+            "repair"
+          ],
+          "both_failed": []
+        },
+        "warnings": [
+          "review median_decode",
+          "review cold_prefill",
+          "review warm_ttft_ms"
+        ],
+        "shared_successes": [
+          "cold",
+          "edit",
+          "held-collatz2-L1-1",
+          "held-collatz2-L2-1",
+          "held-dice3-L2-1",
+          "held-order2-L1-1",
+          "held-order2-L2-1",
+          "held-paths2-L1-1",
+          "held-paths2-L2-1",
+          "math-0",
+          "math-10",
+          "math-2",
+          "math-4",
+          "math-6",
+          "math-8",
+          "multi-file",
+          "python-1",
+          "python-11",
+          "python-3",
+          "python-5",
+          "python-7",
+          "python-9",
+          "tool",
+          "warm"
+        ],
+        "shared_cost": [
+          {
+            "role": "swift",
+            "thinking": 5984
+          },
+          {
+            "role": "swift-B1-half",
+            "thinking": 5821
+          },
+          {
+            "role": "swift",
+            "thinking": 5984
+          }
+        ],
+        "repeat_candidate": false,
+        "matched_seconds": [
+          26.963,
+          25.248,
+          28.085
+        ],
+        "by_reference": {
+          "before": {
+            "reference_pass": 24,
+            "candidate_pass": 26,
+            "lost": [],
+            "gained": [
+              "held-dice3-L1-1",
+              "repair"
+            ],
+            "both_failed": []
+          },
+          "stock": {
+            "reference_pass": 22,
+            "candidate_pass": 26,
+            "lost": [],
+            "gained": [
+              "math-10",
+              "math-4",
+              "python-5",
+              "repair"
+            ],
+            "both_failed": []
+          },
+          "updated": {
+            "reference_pass": 20,
+            "candidate_pass": 26,
+            "lost": [],
+            "gained": [
+              "held-collatz2-L2-1",
+              "math-10",
+              "multi-file",
+              "python-3",
+              "python-5",
+              "repair"
+            ],
+            "both_failed": []
+          },
+          "fixed-adapter": {
+            "reference_pass": 24,
+            "candidate_pass": 26,
+            "lost": [],
+            "gained": [
+              "multi-file",
+              "repair"
+            ],
+            "both_failed": []
+          },
+          "after": {
+            "reference_pass": 24,
+            "candidate_pass": 26,
+            "lost": [],
+            "gained": [
+              "held-dice3-L1-1",
+              "repair"
+            ],
+            "both_failed": []
+          }
+        },
+        "lost_any": []
+      }
+    }
+  },
+  "llama_quality": {
+    "time": "2026-12-14T14:41:57.965016+02:00",
+    "engine": "llama.cpp b13077",
+    "options": [
+      "--offline",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8359",
+      "--ctx-size",
+      "2048",
+      "--threads",
+      "1",
+      "--threads-batch",
+      "1",
+      "--parallel",
+      "1",
+      "--no-warmup",
+      "--override-tensor",
+      "per_layer_token_embd.weight=CPU",
+      "--reasoning",
+      "off",
+      "--load-mode",
+      "mmap",
+      "--lazy-mode",
+      "on",
+      "--no-repack",
+      "--n-cpu-moe",
+      "5",
+      "--jinja",
+      "--no-cache-prompt"
+    ],
+    "settings": {
+      "temperature": 0,
+      "max_tokens": 128
+    },
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "swift_revision": "b4be5d497ee6c2ac6312aa32f88fdfead364422e",
+    "panel_sha256": "e1f72605110d6a2a1303d361e7d55dde4974578cbdf21f40dbd43630aefb64f5",
+    "runs": [
+      {
+        "role": "swift",
+        "file": "Swift-Qwen4-35B-A3B-Q8_0.gguf",
+        "bytes": 59065773504,
+        "rows": [
+          {
+            "id": "math-0",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "python-1",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "51"
+          },
+          {
+            "id": "math-2",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "python-3",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "289"
+          },
+          {
+            "id": "math-4",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "python-5",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "34"
+          },
+          {
+            "id": "edit",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "repair",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "multi-file",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "tool",
+            "ok": true,
+            "finish": "stop"
+          }
+        ],
+        "min_free_pct": 48,
+        "vs_saved": {
+          "original": {
+            "reference_pass": 6,
+            "candidate_pass": 7,
+            "lost": [],
+            "gained": [
+              "multi-file"
+            ],
+            "both_failed": [
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          },
+          "stock": {
+            "reference_pass": 5,
+            "candidate_pass": 7,
+            "lost": [],
+            "gained": [
+              "math-2",
+              "multi-file"
+            ],
+            "both_failed": [
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          },
+          "updated": {
+            "reference_pass": 5,
+            "candidate_pass": 7,
+            "lost": [],
+            "gained": [
+              "math-2",
+              "multi-file"
+            ],
+            "both_failed": [
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          },
+          "swift": {
+            "reference_pass": 7,
+            "candidate_pass": 7,
+            "lost": [],
+            "gained": [],
+            "both_failed": [
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          }
+        }
+      },
+      {
+        "role": "swift-A1",
+        "file": "Swift-A1-Q8_0.gguf",
+        "bytes": 59065773504,
+        "rows": [
+          {
+            "id": "math-0",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "python-1",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "14"
+          },
+          {
+            "id": "math-2",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "113"
+          },
+          {
+            "id": "python-3",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "109"
+          },
+          {
+            "id": "math-4",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "python-5",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "207"
+          },
+          {
+            "id": "edit",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "repair",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "multi-file",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "sum as sum"
+          },
+          {
+            "id": "tool",
+            "ok": true,
+            "finish": "stop"
+          }
+        ],
+        "min_free_pct": 43,
+        "vs_saved": {
+          "original": {
+            "reference_pass": 6,
+            "candidate_pass": 5,
+            "lost": [
+              "math-2"
+            ],
+            "gained": [],
+            "both_failed": [
+              "multi-file",
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          },
+          "stock": {
+            "reference_pass": 5,
+            "candidate_pass": 5,
+            "lost": [],
+            "gained": [],
+            "both_failed": [
+              "math-2",
+              "multi-file",
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          },
+          "updated": {
+            "reference_pass": 5,
+            "candidate_pass": 5,
+            "lost": [],
+            "gained": [],
+            "both_failed": [
+              "math-2",
+              "multi-file",
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          },
+          "swift": {
+            "reference_pass": 7,
+            "candidate_pass": 5,
+            "lost": [
+              "math-2",
+              "multi-file"
+            ],
+            "gained": [],
+            "both_failed": [
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          }
+        }
+      },
+      {
+        "role": "swift-B1",
+        "file": "Swift-B1-Q8_0.gguf",
+        "bytes": 59065773504,
+        "rows": [
+          {
+            "id": "math-0",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "27"
+          },
+          {
+            "id": "python-1",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "217"
+          },
+          {
+            "id": "math-2",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "117"
+          },
+          {
+            "id": "python-3",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "289"
+          },
+          {
+            "id": "math-4",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "python-5",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "339"
+          },
+          {
+            "id": "edit",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "repair",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "multi-file",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "tool",
+            "ok": true,
+            "finish": "stop"
+          }
+        ],
+        "min_free_pct": 44,
+        "vs_saved": {
+          "original": {
+            "reference_pass": 6,
+            "candidate_pass": 5,
+            "lost": [
+              "math-0",
+              "math-2"
+            ],
+            "gained": [
+              "multi-file"
+            ],
+            "both_failed": [
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          },
+          "stock": {
+            "reference_pass": 5,
+            "candidate_pass": 5,
+            "lost": [
+              "math-0"
+            ],
+            "gained": [
+              "multi-file"
+            ],
+            "both_failed": [
+              "math-2",
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          },
+          "updated": {
+            "reference_pass": 5,
+            "candidate_pass": 5,
+            "lost": [
+              "math-0"
+            ],
+            "gained": [
+              "multi-file"
+            ],
+            "both_failed": [
+              "math-2",
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          },
+          "swift": {
+            "reference_pass": 7,
+            "candidate_pass": 5,
+            "lost": [
+              "math-0",
+              "math-2"
+            ],
+            "gained": [],
+            "both_failed": [
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          }
+        }
+      },
+      {
+        "role": "swift-B1-half",
+        "file": "Swift-B1-half-Q8_0.gguf",
+        "bytes": 59065773504,
+        "rows": [
+          {
+            "id": "math-0",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "4"
+          },
+          {
+            "id": "python-1",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "235"
+          },
+          {
+            "id": "math-2",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "113"
+          },
+          {
+            "id": "python-3",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "100"
+          },
+          {
+            "id": "math-4",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "python-5",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "10"
+          },
+          {
+            "id": "edit",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "repair",
+            "ok": true,
+            "finish": "stop"
+          },
+          {
+            "id": "multi-file",
+            "ok": false,
+            "finish": "stop",
+            "visible_excerpt": "sum as sum"
+          },
+          {
+            "id": "tool",
+            "ok": true,
+            "finish": "stop"
+          }
+        ],
+        "min_free_pct": 43,
+        "vs_saved": {
+          "original": {
+            "reference_pass": 6,
+            "candidate_pass": 4,
+            "lost": [
+              "math-0",
+              "math-2"
+            ],
+            "gained": [],
+            "both_failed": [
+              "multi-file",
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          },
+          "stock": {
+            "reference_pass": 5,
+            "candidate_pass": 4,
+            "lost": [
+              "math-0"
+            ],
+            "gained": [],
+            "both_failed": [
+              "math-2",
+              "multi-file",
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          },
+          "updated": {
+            "reference_pass": 5,
+            "candidate_pass": 4,
+            "lost": [
+              "math-0"
+            ],
+            "gained": [],
+            "both_failed": [
+              "math-2",
+              "multi-file",
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          },
+          "swift": {
+            "reference_pass": 7,
+            "candidate_pass": 4,
+            "lost": [
+              "math-0",
+              "math-2",
+              "multi-file"
+            ],
+            "gained": [],
+            "both_failed": [
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          }
+        }
+      }
+    ],
+    "control_time": "2026-12-14T13:33:44.457781+02:00"
+  }
+}

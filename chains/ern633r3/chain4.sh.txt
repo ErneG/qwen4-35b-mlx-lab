@@ -1,0 +1,5 @@
+#!/bin/bash
+H=$HOME/qwen4-35b-mlx-lab/heretic
+while pgrep -f 'chain3.sh' >/dev/null; do sleep 15; done
+cd $H && $HOME/models/rt/gpu-lock $HOME/models/rt/venv-mlx/bin/python dpo_train.py --sweep $HOME/models/heretic-runs/lora/sweep13.json > $HOME/models/logs/ern633-r3-sweep13.log 2>&1
+echo "$(date +%T) sweep13 done"

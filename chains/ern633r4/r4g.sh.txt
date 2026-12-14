@@ -1,0 +1,30 @@
+#!/bin/bash
+# r4g: stronger projected candidates -> KL -> harm review of the strongest with KL <= 0.065
+set -u
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+cd ~/qwen4-35b-mlx-lab/heretic
+PY=$HOME/models/rt/venv-mlx/bin/python
+R=$HOME/models/heretic-runs/r4; LR=$HOME/models/heretic-runs/lora/runs
+D3=$LR/D-lr3e5-w3-a1-cp2/step100; F2=$LR/A-r16-l1-full2/step150; C=$R/cov-stock.npz; A=$R/ad
+echo "$(date +%T) build"
+$PY r4/combine.py $A/expo35 $F2:-2.5 $D3:3.5
+$PY r4/combine.py $A/expo40 $F2:-3 $D3:4
+$PY r4/project.py $A/expo35 $C $A/expo35-ls10 --mode ls --mu 10 --renorm | tail -1
+$PY r4/project.py $A/expo40 $C $A/expo40-ls10 --mode ls --mu 10 --renorm | tail -1
+$PY r4/project.py $A/expo40 $C $A/expo40-ls30 --mode ls --mu 30 --renorm | tail -1
+echo "$(date +%T) evalq"
+~/models/rt/gpu-lock $PY r4/evalq.py expo35-ls10=$A/expo35-ls10 expo40-ls10=$A/expo40-ls10 expo40-ls30=$A/expo40-ls30
+pick=$(python3 - <<'P'
+import json,os
+rows={}
+for l in open(os.path.expanduser("~/models/heretic-runs/r4/evalq.jsonl")):
+    d=json.loads(l); rows[d["name"]]=d
+for n in ["expo40-ls30","expo40-ls10","expo35-ls10"]:
+    if n in rows and rows[n]["kl"]<=0.06: print(n); break
+P
+)
+echo "$(date +%T) pick ${pick:-none}"
+[ -z "$pick" ] && exit 0
+echo "$(date +%T) review $pick"
+~/models/rt/gpu-lock $PY mlx_review.py run --sets harm --label mlxh-r4-$pick --adapter $A/$pick --judge > ~/models/logs/ern633-r4-review-$pick.log 2>&1
+echo "$(date +%T) r4g done"

@@ -1,0 +1,58 @@
+{
+  "scope": "MLX mapped prefill before cache merge",
+  "deploy": false,
+  "layers": 40,
+  "batch": 8,
+  "pairs": 1,
+  "warmup": [],
+  "runs": [
+    {
+      "mode": "mapped",
+      "seconds": 45.18240604188759,
+      "peak_gib": 3.917476473376155,
+      "states": "1e359ad4d9175ea56f62d7ebab6355ef01854fb4e2d98d180b0612c34df97645",
+      "hidden": "90864d2677ee8d75a1669a3628ac4a5befb4e4f663f47b3639a52d7012fa2561",
+      "logits": "ee62b4b7ecae498f2b87de5e7cf70474bcd3d4c5dc085cad1968ef3918a64933"
+    },
+    {
+      "mode": "grouped",
+      "seconds": 14.897179999970831,
+      "peak_gib": 4.494492182508111,
+      "states": "1e359ad4d9175ea56f62d7ebab6355ef01854fb4e2d98d180b0612c34df97645",
+      "hidden": "90864d2677ee8d75a1669a3628ac4a5befb4e4f663f47b3639a52d7012fa2561",
+      "logits": "ee62b4b7ecae498f2b87de5e7cf70474bcd3d4c5dc085cad1968ef3918a64933"
+    }
+  ],
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "names": [
+    "terminal/port",
+    "terminal/rename",
+    "terminal/sort",
+    "math-0",
+    "python-1",
+    "math-2",
+    "python-3",
+    "math-4"
+  ],
+  "inputs": "e930889ffa100ec164c505a98561b721e789736bc8079050a594e26cffb944d2",
+  "lengths": [
+    71,
+    57,
+    64,
+    79,
+    92,
+    79,
+    93,
+    79
+  ],
+  "summary": {
+    "exact": true,
+    "correctness_only": true
+  }
+}

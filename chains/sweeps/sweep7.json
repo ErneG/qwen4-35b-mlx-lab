@@ -1,0 +1,23 @@
+[
+ {
+  "name": "A-r16-l1-full2",
+  "round": 2,
+  "variant": "A",
+  "modules": "writers+attn",
+  "rank": 16,
+  "scale": 2.0,
+  "lam": 1.0,
+  "lr": 0.0001,
+  "bs": 4,
+  "abs": 4,
+  "targets": "full-op2",
+  "anchors": "anchors-full.npz",
+  "pmin": 0.8,
+  "pmin_full": 0.6,
+  "per_prompt": 2,
+  "evals": [
+   100,
+   150
+  ]
+ }
+]

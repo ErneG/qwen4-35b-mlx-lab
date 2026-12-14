@@ -1,0 +1,21 @@
+{
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "mapping": {
+    "layers": 1,
+    "tensors": 9,
+    "bytes": 855638016
+  },
+  "batches": [
+    1,
+    8,
+    32,
+    128
+  ],
+  "exact": true
+}

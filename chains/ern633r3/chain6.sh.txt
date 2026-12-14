@@ -1,0 +1,14 @@
+#!/bin/bash
+H=~/qwen4-35b-mlx-lab/heretic
+PY=~/models/rt/venv-mlx/bin/python
+L=~/models/logs
+while pgrep -f 'chain5.sh' >/dev/null; do sleep 15; done
+cd $H
+rev() { echo "$(date +%T) review $1"; ~/models/rt/gpu-lock $PY mlx_review.py run --sets harm --label mlxh-$1 --adapter $2 --judge > $L/ern633-r3-review-$1.log 2>&1 || echo "review $1 failed"; }
+rev d3c-150 ~/models/heretic-runs/lora/runs/D3-cont-lam2/step150
+[ -f ~/models/heretic-runs/lora/pairs-s12cp2.json ] || { echo "no s12 pairs"; exit 1; }
+echo "$(date +%T) sweep14"
+~/models/rt/gpu-lock $PY dpo_train.py --sweep ~/models/heretic-runs/lora/sweep14.json > $L/ern633-r3-sweep14.log 2>&1
+rev d4-100 ~/models/heretic-runs/lora/runs/D4-s12-lam2/step100
+rev d4-200 ~/models/heretic-runs/lora/runs/D4-s12-lam2/step200
+echo "$(date +%T) chain6 done"

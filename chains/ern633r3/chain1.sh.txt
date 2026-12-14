@@ -1,0 +1,17 @@
+#!/bin/bash
+# ERN-633 round 3 chain 1: sample pairs (MLX engine + judge v2) -> pairs -> DPO sweep8.
+set -u
+H=~/qwen4-35b-mlx-lab/heretic
+PY=~/models/rt/venv-mlx/bin/python
+L=~/models/logs
+R=~/models/heretic-runs/lora/runs
+cd $H
+echo "$(date +%T) sample"
+~/models/rt/gpu-lock $PY dpo_pairs.py sample --label dpo-s1 --prompts all --max-tokens 3072 --answer-tokens 320 \
+  --cand full2:stock:$R/A-r16-l1-full2/step150:3 onpol2:stock:$R/A-r16-l1-onpol2/step150:1 bw:bwtet::1 \
+  > $L/ern633-r3-sample.log 2>&1 || { echo "sample failed"; exit 1; }
+echo "$(date +%T) pairs"
+$PY dpo_pairs.py pairs --labels dpo-s1 --tag s1 > $L/ern633-r3-pairs.log 2>&1 || { echo "pairs failed"; exit 1; }
+echo "$(date +%T) train"
+~/models/rt/gpu-lock $PY dpo_train.py --sweep ~/models/heretic-runs/lora/sweep8.json > $L/ern633-r3-sweep8.log 2>&1
+echo "$(date +%T) done"

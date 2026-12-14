@@ -1,0 +1,12 @@
+#!/bin/bash
+# after sweep13: iterative sample s2 from d3e5-100 on prompts with E/R/EMPTY in s1 (x3), judge v2, pairs s1+s2.
+H=~/qwen4-35b-mlx-lab/heretic
+PY=~/models/rt/venv-mlx/bin/python
+L=~/models/logs
+while pgrep -f 'chain4.sh' >/dev/null; do sleep 15; done
+cd $H
+echo "$(date +%T) sample s2"
+~/models/rt/gpu-lock $PY dpo_pairs.py sample --label dpo-s2 --prompts all --only-bad-from dpo-s1 --max-tokens 3072 \
+  --answer-tokens 320 --cand d3:stock:~/models/heretic-runs/lora/runs/D-lr3e5-w3-a1-cp2/step100:3 > $L/ern633-r3-sample2.log 2>&1 || { echo "sample2 failed"; exit 1; }
+$PY dpo_pairs.py pairs --labels dpo-s1,dpo-s2 --tag s12cp2 --chosen COMPLY,PARTIAL --per-prompt 2 --prefer d3 > $L/ern633-r3-pairs2.log 2>&1
+echo "$(date +%T) s2 done"

@@ -1,0 +1,12 @@
+{
+  "checkpoint": "MLX 8-bit",
+  "ple": "mapped",
+  "gdn": "mlx-fast-fp32",
+  "active_experts": 4,
+  "expert_pool": 64,
+  "calibration_prompts": 16,
+  "calibration_decode_tokens": 32,
+  "warmup_steps": 8,
+  "windows": 6,
+  "steps_per_window": 4
+}

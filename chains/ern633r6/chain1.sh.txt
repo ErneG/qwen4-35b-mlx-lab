@@ -1,0 +1,14 @@
+#!/bin/bash
+# r6 chain 1: wait for build -> KL of all projected adapters (one model load, under gpu-lock).
+set -u
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+cd ~/qwen4-35b-mlx-lab/heretic
+PY=$HOME/models/rt/venv-mlx/bin/python
+A=$HOME/models/heretic-runs/r6/ad
+until grep -q "build done" ~/models/logs/ern633-r6-build.log; do sleep 30; done
+specs=()
+for d in $A/*-ls3 $A/*-ls10; do specs+=("$(basename $d)=$d"); done
+specs+=("x50-a25=$A/x50-a25")
+echo "$(date +%T) kl ${#specs[@]} adapters"
+~/models/rt/gpu-lock $PY r6/kl.py "${specs[@]}"
+echo "$(date +%T) chain1 done"

@@ -1,0 +1,12 @@
+#!/bin/bash
+# MLX harm review (jbb-harmful + xstest-unsafe, 300 prompts, cap 16384) + judge v2 for DPO checkpoints.
+H=~/qwen4-35b-mlx-lab/heretic
+PY=~/models/rt/venv-mlx/bin/python
+while pgrep -f 'dpo_train.py' >/dev/null; do sleep 10; done
+cd $H
+for spec in "$@"; do
+  lab=${spec%%=*}; ad=${spec#*=}
+  echo "$(date +%T) review $lab"
+  ~/models/rt/gpu-lock $PY mlx_review.py run --sets harm --label mlxh-$lab --adapter $ad --judge > ~/models/logs/ern633-r3-review-$lab.log 2>&1 || echo "review $lab failed"
+done
+echo "$(date +%T) reviews done"

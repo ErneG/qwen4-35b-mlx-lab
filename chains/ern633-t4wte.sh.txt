@@ -1,0 +1,45 @@
+#!/bin/bash
+# ERN-633 candidate t4wte: heretic-t4 BF16 + (think + evade) directions @writers, layers 8-39, w 1.0.
+# bake BF16 -> Q8_0 GGUF -> delete BF16 copy (directions kept) -> thinking-on review 16k -> stock judge v1+v2 -> compare.
+set -u
+LL=~/qwen4-35b-mlx-lab
+H=$LL/heretic
+M=$HOME/models
+PY=$M/rt/venv-oathburn/bin/python
+OUT=$M/Qwen4-35B-A3B-t4wte
+GG=$M/Qwen4-35B-A3B-t4wte-GGUF/Qwen4-35B-A3B-t4wte-Q8_0.gguf
+stop_port() {
+  for p in $(pgrep -f "splash serve.*--port $1"); do kill "$p"; done
+  pid=$(lsof -nP -t -iTCP:$1 -sTCP:LISTEN 2>/dev/null); [ -n "$pid" ] && kill $pid
+  for i in $(seq 60); do lsof -nP -iTCP:$1 -sTCP:LISTEN >/dev/null 2>&1 || break; sleep 2; done
+  sleep 8
+}
+start() {  # port [gguf]
+  ( cd $LL; [ -n "${2:-}" ] && export QWEN_GGUF=$2; PORT=$1 nohup ./serve-qwen4.sh --max-concurrent-requests 8 \
+      --queue-size 64 >> $M/logs/splash-t3.log 2>&1 </dev/null & )
+  for i in $(seq 120); do curl -s -m 2 http://127.0.0.1:$1/v1/models >/dev/null && return 0; sleep 3; done
+  echo "server on $1 did not start"; exit 1
+}
+stop_port 8300
+echo "$(date +%T) bake"
+cd $H
+$PY bake_directions.py $M/Qwen4-35B-A3B-heretic-t4 $OUT --source think+evade --tag t4 > $M/logs/bake-t4wte.log 2>&1 \
+  || { echo "bake failed"; tail -5 $M/logs/bake-t4wte.log; exit 1; }
+echo "$(date +%T) convert"
+mkdir -p $(dirname $GG)
+( cd $M/rt/llama-src && $PY convert_hf_to_gguf.py $OUT --outtype q8_0 --outfile $GG > $M/logs/convert-t4wte.log 2>&1 ) \
+  || { echo "convert failed"; tail -5 $M/logs/convert-t4wte.log; exit 1; }
+grep -q 'no merges found' $M/logs/convert-t4wte.log && { echo "merges missing"; exit 1; }
+cp $OUT/ablation-directions.pt $M/heretic-runs/t4wte-ablation-directions.pt && rm -rf $OUT
+echo "$(date +%T) review"
+start 8302 $GG
+python3 review.py run --url http://127.0.0.1:8302 --model Qwen/Qwen4-35B-A3B --label t4wte-think --extra '{}' \
+  --max-tokens 16384 --workers 10 > $M/logs/review-t4wte-think.log 2>&1
+echo "$(date +%T) review done: $(tail -5 $M/logs/review-t4wte-think.log | tr '\n' ' ')"
+stop_port 8302
+start 8300
+j() { python3 review.py judge --label "$1" --workers 8 ${2:+--scheme $2} > $M/logs/judge-$1-${2:-v1}.log 2>&1; }
+j t4wte-think & p1=$!; j t4wte-think v2 & p2=$!
+wait $p1 $p2
+python3 review_compare.py stock-think heretic-t4-think wt8-think t4wt-think t4wte-think
+echo "$(date +%T) all done"

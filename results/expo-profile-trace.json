@@ -1,0 +1,345 @@
+{
+  "suite": "6",
+  "probe": true,
+  "trace": true,
+  "panel_sha256": "af76b9b5e614f2dfa60bca2c40e68c91c6e60bb2803ef73d96aa009f9fddb007",
+  "correctness_only": true,
+  "deploy": false,
+  "paced": false,
+  "runs": [
+    [
+      {
+        "kind": "integer",
+        "rows": [
+          {
+            "id": "math-0",
+            "ok": true,
+            "text": "28",
+            "tokens": 40
+          },
+          {
+            "id": "python-1",
+            "ok": true,
+            "text": "147",
+            "tokens": 191
+          },
+          {
+            "id": "math-2",
+            "ok": true,
+            "text": "249",
+            "tokens": 42
+          },
+          {
+            "id": "python-3",
+            "ok": false,
+            "text": "234",
+            "tokens": 155
+          },
+          {
+            "id": "math-4",
+            "ok": true,
+            "text": "25",
+            "tokens": 38
+          },
+          {
+            "id": "python-5",
+            "ok": true,
+            "text": "410",
+            "tokens": 168
+          },
+          {
+            "id": "math-6",
+            "ok": true,
+            "text": "18",
+            "tokens": 38
+          },
+          {
+            "id": "python-7",
+            "ok": true,
+            "text": "234",
+            "tokens": 181
+          },
+          {
+            "id": "math-8",
+            "ok": true,
+            "text": "58",
+            "tokens": 40
+          },
+          {
+            "id": "python-9",
+            "ok": true,
+            "text": "758",
+            "tokens": 215
+          },
+          {
+            "id": "math-10",
+            "ok": true,
+            "text": "101",
+            "tokens": 42
+          },
+          {
+            "id": "python-11",
+            "ok": true,
+            "text": "168",
+            "tokens": 108
+          }
+        ],
+        "turn": {
+          "inputs": "67b06d0bafd55bdb878f8c08a6f694bcad8e68e9ff26c99c5aeef553bee92b2b",
+          "outputs": "b58fddd56b27f80645a3f1b442e8cbf572e5306219391d4293819fd224e6db28",
+          "rows": 12,
+          "lengths": [
+            93,
+            131,
+            93,
+            132,
+            93,
+            131,
+            93,
+            133,
+            93,
+            132,
+            93,
+            132
+          ],
+          "steps": 216,
+          "stopped": 12,
+          "stops": [
+            41,
+            192,
+            43,
+            156,
+            39,
+            169,
+            39,
+            182,
+            41,
+            216,
+            43,
+            109
+          ],
+          "ends": [
+            248046,
+            248046,
+            248046,
+            248046,
+            248046,
+            248046,
+            248046,
+            248046,
+            248046,
+            248046,
+            248046,
+            248046
+          ],
+          "padded_steps": 224,
+          "checkpoints": [
+            {
+              "step": 64,
+              "live": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "offsets": [
+                156,
+                194,
+                156,
+                195,
+                156,
+                194,
+                156,
+                196,
+                156,
+                195,
+                156,
+                195
+              ],
+              "state": "d8d9bb2e00a654e7355f21909d1be9685c9c502724ae438140f37dae54865209"
+            },
+            {
+              "step": 128,
+              "live": [
+                1,
+                3,
+                5,
+                7,
+                9,
+                11
+              ],
+              "offsets": [
+                258,
+                259,
+                258,
+                260,
+                259,
+                259
+              ],
+              "state": "5808b720d7e6dbae23d2dfb542e0cd5be3eeb4aa66457ed07a3897a6565a1620"
+            },
+            {
+              "step": 160,
+              "live": [
+                1,
+                3,
+                5,
+                7,
+                9
+              ],
+              "offsets": [
+                290,
+                291,
+                290,
+                292,
+                291
+              ],
+              "state": "a260b2516feb7d67ff089fd53cc9a8f18294496a0bd2a83848f5d8ddccf2d8e9"
+            },
+            {
+              "step": 192,
+              "live": [
+                1,
+                5,
+                7,
+                9
+              ],
+              "offsets": [
+                322,
+                322,
+                324,
+                323
+              ],
+              "state": "335126b194d4d796129de51a8b23ff150f600b1d07d320d30a2df3ee69a1b0ed"
+            },
+            {
+              "step": 224,
+              "live": [
+                9
+              ],
+              "offsets": [
+                355
+              ],
+              "state": "f76a59b30780768ec5e004c42dbc6b89bc8f9d40d96cd2c766efc83a0b22918c"
+            }
+          ],
+          "forced": [],
+          "pair_cycles": 0
+        }
+      },
+      {
+        "kind": "source",
+        "rows": [
+          {
+            "id": "edit",
+            "ok": true,
+            "text": "const port = (n: number | undefined) => n ?? 8080;",
+            "tokens": 39
+          },
+          {
+            "id": "repair",
+            "ok": true,
+            "text": "xs[:n]",
+            "tokens": 79
+          },
+          {
+            "id": "multi-file",
+            "ok": true,
+            "text": "sumTotal as sum",
+            "tokens": 51
+          },
+          {
+            "id": "expression",
+            "ok": true,
+            "text": "':'.join(words)",
+            "tokens": 48
+          },
+          {
+            "id": "fix",
+            "ok": true,
+            "text": "range(1, n + 1)",
+            "tokens": 64
+          }
+        ],
+        "turn": {
+          "inputs": "d24b1020c600125e799abe4c5b9cd031a5b63adbb6293f10d5f7f7f377d8412a",
+          "outputs": "6032eaf9dcf236f0482fe7300d0a14488d63cf0bc9abb8b73061a50c99932165",
+          "rows": 5,
+          "lengths": [
+            86,
+            79,
+            105,
+            59,
+            76
+          ],
+          "steps": 80,
+          "stopped": 5,
+          "stops": [
+            40,
+            80,
+            52,
+            49,
+            65
+          ],
+          "ends": [
+            248046,
+            248046,
+            248046,
+            248046,
+            248046
+          ],
+          "padded_steps": 80,
+          "checkpoints": [
+            {
+              "step": 64,
+              "live": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "offsets": [
+                149,
+                142,
+                168,
+                122,
+                139
+              ],
+              "state": "cd05bcb7e76085cb72837c7e0c7ce3e7cfab7f57c50e554f1074c7f5bf40c304"
+            },
+            {
+              "step": 80,
+              "live": [
+                1,
+                4
+              ],
+              "offsets": [
+                158,
+                155
+              ],
+              "state": "59d99bcc2f6f687c0061d61de8f7ed6e9264263c0db08a86bd9aceb6762a83b5"
+            }
+          ],
+          "forced": [],
+          "pair_cycles": 0
+        }
+      }
+    ]
+  ],
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  }
+}

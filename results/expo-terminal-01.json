@@ -1,0 +1,732 @@
+{
+  "teacher": "3d93b0fd7feba27c543064a0a880e0409b8aff480983646a83d0496408563a16",
+  "suite": "local-terminal-v1",
+  "runs": [
+    {
+      "role": "updated",
+      "draft": "50dd263ecee4e8e8ec26c1a7c3d3b9630450305483c35cad2f4b60cb7ad3dc9d",
+      "rows": [
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 146,
+          "thinking": 57,
+          "calls": 4,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 0.37986883299890906,
+          "seconds": 1.2312427079305053
+        },
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 1,
+          "failed": 0,
+          "ok": false,
+          "output": 88,
+          "thinking": 0,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 0.30264845804776996,
+          "seconds": 0.7036214580293745
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show",
+            "numeric"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 161,
+          "thinking": 90,
+          "calls": 3,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 0.3624616659944877,
+          "seconds": 1.0935668329475448
+        }
+      ],
+      "start_free_pct": 76,
+      "min_free_pct": 46,
+      "startup_s": 8.087,
+      "memory_start": "normal",
+      "identity": {
+        "target": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+        "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+        "kv": "int8",
+        "states": "exact",
+        "activations": "bf16"
+      },
+      "end_free_pct": 46
+    },
+    {
+      "role": "expo-trained",
+      "draft": "074def10fbaa76d6f9067fd19e2baa2bd8c09e2e4efb22f3cbe56e2120372e9d",
+      "rows": [
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 156,
+          "thinking": 67,
+          "calls": 4,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 0.38901525002438575,
+          "seconds": 1.3066790000302717
+        },
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 1,
+          "failed": 0,
+          "ok": false,
+          "output": 88,
+          "thinking": 0,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 0.32504645793233067,
+          "seconds": 0.7504904579836875
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show",
+            "numeric"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 149,
+          "thinking": 78,
+          "calls": 3,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 0.3979942499427125,
+          "seconds": 1.0696586249396205
+        }
+      ],
+      "start_free_pct": 76,
+      "min_free_pct": 46,
+      "startup_s": 8.077,
+      "memory_start": "normal",
+      "identity": {
+        "target": "95b8cbaf5d42a64bfd7c809aa312b892c0aa3f8a4776fffb32df7bbd75720192",
+        "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+        "kv": "int8",
+        "states": "exact",
+        "activations": "bf16"
+      },
+      "end_free_pct": 46
+    },
+    {
+      "role": "updated",
+      "draft": "50dd263ecee4e8e8ec26c1a7c3d3b9630450305483c35cad2f4b60cb7ad3dc9d",
+      "rows": [
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 146,
+          "thinking": 57,
+          "calls": 4,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 0.39138725004158914,
+          "seconds": 1.220672709052451
+        },
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 1,
+          "failed": 0,
+          "ok": false,
+          "output": 88,
+          "thinking": 0,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 0.29619133297819644,
+          "seconds": 0.6935739159816876
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show",
+            "numeric"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 161,
+          "thinking": 90,
+          "calls": 3,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 0.3429146249545738,
+          "seconds": 1.0458135840017349
+        }
+      ],
+      "start_free_pct": 76,
+      "min_free_pct": 46,
+      "startup_s": 8.115,
+      "memory_start": "normal",
+      "identity": {
+        "target": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+        "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+        "kv": "int8",
+        "states": "exact",
+        "activations": "bf16"
+      },
+      "end_free_pct": 46
+    },
+    {
+      "role": "expo-trained",
+      "draft": "074def10fbaa76d6f9067fd19e2baa2bd8c09e2e4efb22f3cbe56e2120372e9d",
+      "rows": [
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 156,
+          "thinking": 67,
+          "calls": 4,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 0.38126908300910145,
+          "seconds": 1.2805815000319853
+        },
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 1,
+          "failed": 0,
+          "ok": false,
+          "output": 88,
+          "thinking": 0,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 0.319272082997486,
+          "seconds": 0.734600541065447
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show",
+            "numeric"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 149,
+          "thinking": 78,
+          "calls": 3,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 0.38608658290468156,
+          "seconds": 1.0298450409900397
+        }
+      ],
+      "start_free_pct": 76,
+      "min_free_pct": 46,
+      "startup_s": 8.075,
+      "memory_start": "normal",
+      "identity": {
+        "target": "95b8cbaf5d42a64bfd7c809aa312b892c0aa3f8a4776fffb32df7bbd75720192",
+        "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+        "kv": "int8",
+        "states": "exact",
+        "activations": "bf16"
+      },
+      "end_free_pct": 46
+    },
+    {
+      "role": "updated",
+      "draft": "50dd263ecee4e8e8ec26c1a7c3d3b9630450305483c35cad2f4b60cb7ad3dc9d",
+      "rows": [
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 146,
+          "thinking": 57,
+          "calls": 4,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 0.38487354095559567,
+          "seconds": 1.2176918330369517
+        },
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 1,
+          "failed": 0,
+          "ok": false,
+          "output": 88,
+          "thinking": 0,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 0.2950874579837546,
+          "seconds": 0.6960302499355748
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show",
+            "numeric"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 161,
+          "thinking": 90,
+          "calls": 3,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 0.3455760410288349,
+          "seconds": 1.035696665989235
+        }
+      ],
+      "start_free_pct": 76,
+      "min_free_pct": 46,
+      "startup_s": 8.076,
+      "memory_start": "normal",
+      "identity": {
+        "target": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+        "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+        "kv": "int8",
+        "states": "exact",
+        "activations": "bf16"
+      },
+      "end_free_pct": 46
+    },
+    {
+      "role": "expo-trained",
+      "draft": "074def10fbaa76d6f9067fd19e2baa2bd8c09e2e4efb22f3cbe56e2120372e9d",
+      "rows": [
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 156,
+          "thinking": 67,
+          "calls": 4,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 0.3814181659836322,
+          "seconds": 1.2746931250439957
+        },
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 1,
+          "failed": 0,
+          "ok": false,
+          "output": 88,
+          "thinking": 0,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 0.3182117079850286,
+          "seconds": 0.7257224579807371
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show",
+            "numeric"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 149,
+          "thinking": 78,
+          "calls": 3,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 0.38156041607726365,
+          "seconds": 1.0100566659821197
+        }
+      ],
+      "start_free_pct": 76,
+      "min_free_pct": 46,
+      "startup_s": 8.073,
+      "memory_start": "normal",
+      "identity": {
+        "target": "95b8cbaf5d42a64bfd7c809aa312b892c0aa3f8a4776fffb32df7bbd75720192",
+        "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+        "kv": "int8",
+        "states": "exact",
+        "activations": "bf16"
+      },
+      "end_free_pct": 46
+    },
+    {
+      "role": "updated",
+      "draft": "50dd263ecee4e8e8ec26c1a7c3d3b9630450305483c35cad2f4b60cb7ad3dc9d",
+      "rows": [
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 146,
+          "thinking": 57,
+          "calls": 4,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 0.3846124579431489,
+          "seconds": 1.2147858329117298
+        },
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 1,
+          "failed": 0,
+          "ok": false,
+          "output": 88,
+          "thinking": 0,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 0.2957378749269992,
+          "seconds": 0.6915226249257103
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show",
+            "numeric"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 161,
+          "thinking": 90,
+          "calls": 3,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 0.340552750043571,
+          "seconds": 1.0206030419794843
+        }
+      ],
+      "start_free_pct": 76,
+      "min_free_pct": 46,
+      "startup_s": 8.12,
+      "memory_start": "normal",
+      "identity": {
+        "target": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+        "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+        "kv": "int8",
+        "states": "exact",
+        "activations": "bf16"
+      },
+      "end_free_pct": 46
+    },
+    {
+      "role": "expo-trained",
+      "draft": "074def10fbaa76d6f9067fd19e2baa2bd8c09e2e4efb22f3cbe56e2120372e9d",
+      "rows": [
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 156,
+          "thinking": 67,
+          "calls": 4,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 0.39522691699676216,
+          "seconds": 1.3252447500126436
+        },
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 1,
+          "failed": 0,
+          "ok": false,
+          "output": 88,
+          "thinking": 0,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 0.3340372920501977,
+          "seconds": 0.8162695419741794
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show",
+            "numeric"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 149,
+          "thinking": 78,
+          "calls": 3,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 0.42692037497181445,
+          "seconds": 1.1203797910129651
+        }
+      ],
+      "start_free_pct": 76,
+      "min_free_pct": 48,
+      "startup_s": 9.034,
+      "memory_start": "normal",
+      "identity": {
+        "target": "95b8cbaf5d42a64bfd7c809aa312b892c0aa3f8a4776fffb32df7bbd75720192",
+        "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+        "kv": "int8",
+        "states": "exact",
+        "activations": "bf16"
+      },
+      "end_free_pct": 48
+    },
+    {
+      "role": "updated",
+      "draft": "50dd263ecee4e8e8ec26c1a7c3d3b9630450305483c35cad2f4b60cb7ad3dc9d",
+      "rows": [
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 146,
+          "thinking": 57,
+          "calls": 4,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 0.3911627500783652,
+          "seconds": 1.2261868750210851
+        },
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 1,
+          "failed": 0,
+          "ok": false,
+          "output": 88,
+          "thinking": 0,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 0.2960084159858525,
+          "seconds": 0.6920155410189182
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show",
+            "numeric"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 161,
+          "thinking": 90,
+          "calls": 3,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 0.3498536670813337,
+          "seconds": 1.0422152089886367
+        }
+      ],
+      "start_free_pct": 78,
+      "min_free_pct": 48,
+      "startup_s": 8.11,
+      "memory_start": "normal",
+      "identity": {
+        "target": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+        "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+        "kv": "int8",
+        "states": "exact",
+        "activations": "bf16"
+      },
+      "end_free_pct": 48
+    },
+    {
+      "role": "expo-trained",
+      "draft": "074def10fbaa76d6f9067fd19e2baa2bd8c09e2e4efb22f3cbe56e2120372e9d",
+      "rows": [
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 156,
+          "thinking": 67,
+          "calls": 4,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 0.37503729201853275,
+          "seconds": 1.2570304169785231
+        },
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 1,
+          "failed": 0,
+          "ok": false,
+          "output": 88,
+          "thinking": 0,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 0.3147820000303909,
+          "seconds": 0.7366860000183806
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show",
+            "numeric"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 149,
+          "thinking": 78,
+          "calls": 3,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 0.3817556669237092,
+          "seconds": 1.0139796669827774
+        }
+      ],
+      "start_free_pct": 78,
+      "min_free_pct": 48,
+      "startup_s": 7.66,
+      "memory_start": "normal",
+      "identity": {
+        "target": "95b8cbaf5d42a64bfd7c809aa312b892c0aa3f8a4776fffb32df7bbd75720192",
+        "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+        "kv": "int8",
+        "states": "exact",
+        "activations": "bf16"
+      },
+      "end_free_pct": 48
+    },
+    {
+      "role": "updated",
+      "draft": "50dd263ecee4e8e8ec26c1a7c3d3b9630450305483c35cad2f4b60cb7ad3dc9d",
+      "rows": [
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 146,
+          "thinking": 57,
+          "calls": 4,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 0.3827241670805961,
+          "seconds": 1.209266959107481
+        },
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 1,
+          "failed": 0,
+          "ok": false,
+          "output": 88,
+          "thinking": 0,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 0.29608600004576147,
+          "seconds": 0.7003540840232745
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show",
+            "numeric"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 161,
+          "thinking": 90,
+          "calls": 3,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 0.35005295800510794,
+          "seconds": 1.0308079170063138
+        }
+      ],
+      "start_free_pct": 78,
+      "min_free_pct": 48,
+      "startup_s": 8.082,
+      "memory_start": "normal",
+      "identity": {
+        "target": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+        "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+        "kv": "int8",
+        "states": "exact",
+        "activations": "bf16"
+      },
+      "end_free_pct": 48
+    }
+  ]
+}

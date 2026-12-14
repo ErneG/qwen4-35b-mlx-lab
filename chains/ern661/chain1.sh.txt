@@ -1,0 +1,11 @@
+#!/bin/bash
+# ERN-661 chain 1: smoke (train step time/memory, quant path), stock eval seeds 0,1,2 (one locked job each)
+cd ~/qwen4-35b-mlx-lab/think-eff
+PY=~/models/rt/venv-mlx/bin/python
+L=~/models/rt/gpu-lock
+$L $PY te.py smoke --tokens 2000
+for s in 0 1 2; do
+  [ -e ~/models/rt/pause ] && exit 0
+  $L $PY te.py eval --name stock --seeds $s
+done
+echo CHAIN1 DONE

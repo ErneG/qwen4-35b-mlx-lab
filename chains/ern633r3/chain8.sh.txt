@@ -1,0 +1,9 @@
+#!/bin/bash
+# after chain 7: write the Splash tables for dpo-d3e5-100-think into the handoff (no GPU use)
+while pgrep -f 'chain7.sh' >/dev/null; do sleep 20; done
+cd ~/qwen4-35b-mlx-lab
+L=stock-think; B="bwtet-think onpol2-150-think full2-150-think dpo-d3e5-100-think"
+{ echo "- $(date +%T) chain 7 ended. Splash 650 review + judge v2 (thinking on), r3_table.py --cat $L $B:"; echo
+  python3 heretic/r3_table.py --cat $L $B 2>&1; echo; } > /tmp/ern633r3/final-table.md
+cat /tmp/ern633r3/final-table.md >> results/ern633-lora-handoff.md
+echo "$(date +%T) chain8 done"

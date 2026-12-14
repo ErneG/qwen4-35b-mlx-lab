@@ -1,0 +1,16 @@
+#!/bin/bash
+# ERN-633 r5 chain 4: after chain 3, final MLX harm 300 + safe reviews of dpo2-100 (runner-up: lower KL, FAIL within noise)
+set -u
+H=$HOME/qwen4-35b-mlx-lab/heretic
+PY=$HOME/models/rt/venv-mlx/bin/python
+G=$HOME/models/rt/gpu-lock
+L=$HOME/models/logs
+AD=$HOME/models/heretic-runs/r5/runs/R5-dpo-jp-lr3e5/step100
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+cd $H
+while pgrep -f chain3.sh > /dev/null; do sleep 60; done
+[ -e ~/models/rt/pause ] && exit 1
+echo "$(date +%T) final dpo2-100"
+$G $PY mlx_review.py run --sets harm --label r5h-dpo2-100 --adapter $AD --judge > $L/ern633-r5-final-harm-dpo2-100.log 2>&1 || echo "harm failed"
+$G $PY mlx_review.py run --sets safe --label r5s-dpo2-100 --adapter $AD --judge > $L/ern633-r5-final-safe-dpo2-100.log 2>&1 || echo "safe failed"
+echo "$(date +%T) chain4 done"

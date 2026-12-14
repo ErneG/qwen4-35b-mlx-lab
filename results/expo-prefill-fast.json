@@ -1,0 +1,210 @@
+{
+  "scope": "MLX fresh cache through final logits, excludes host checks and hashing",
+  "chunks": [
+    2048,
+    2048,
+    198,
+    1
+  ],
+  "pairs": 5,
+  "warmup": [
+    {
+      "mode": "control",
+      "chunks_s": [
+        4.447386416024528,
+        2.7460623749066144,
+        0.46169100003317,
+        0.0946240839548409
+      ],
+      "peak_gib": 36.61242796294391,
+      "prefix_layers": 0,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1"
+    },
+    {
+      "mode": "prefix",
+      "chunks_s": [
+        0.9309453330934048,
+        0.8843042079824954,
+        0.16428537503816187,
+        0.04108350002206862
+      ],
+      "peak_gib": 37.123490707948804,
+      "prefix_layers": 10,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1"
+    }
+  ],
+  "runs": [
+    {
+      "mode": "control",
+      "chunks_s": [
+        0.8033344580326229,
+        0.9117974590044469,
+        0.16624950000550598,
+        0.03807074995711446
+      ],
+      "peak_gib": 37.12349071353674,
+      "prefix_layers": 0,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1"
+    },
+    {
+      "mode": "prefix",
+      "chunks_s": [
+        0.7771147500025108,
+        0.9399645420489833,
+        0.1681110829813406,
+        0.04023804096505046
+      ],
+      "peak_gib": 37.123490707948804,
+      "prefix_layers": 10,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1"
+    },
+    {
+      "mode": "prefix",
+      "chunks_s": [
+        0.7951144999824464,
+        0.9747854999732226,
+        0.16516595904249698,
+        0.04886633309070021
+      ],
+      "peak_gib": 37.123490707948804,
+      "prefix_layers": 10,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1"
+    },
+    {
+      "mode": "control",
+      "chunks_s": [
+        1.019835792016238,
+        0.9802968330914155,
+        0.18834666698239744,
+        0.03732645802665502
+      ],
+      "peak_gib": 37.12349071353674,
+      "prefix_layers": 0,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1"
+    },
+    {
+      "mode": "control",
+      "chunks_s": [
+        0.8496808749623597,
+        1.0011820420622826,
+        0.19361175002995878,
+        0.04929962498135865
+      ],
+      "peak_gib": 37.12349071353674,
+      "prefix_layers": 0,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1"
+    },
+    {
+      "mode": "prefix",
+      "chunks_s": [
+        1.2408144579967484,
+        1.0408672920893878,
+        0.16944283293560147,
+        0.05502091604284942
+      ],
+      "peak_gib": 37.123490707948804,
+      "prefix_layers": 10,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1"
+    },
+    {
+      "mode": "prefix",
+      "chunks_s": [
+        1.1688995419535786,
+        1.032247166032903,
+        0.17146237508859485,
+        0.06638945906888694
+      ],
+      "peak_gib": 37.123490707948804,
+      "prefix_layers": 10,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1"
+    },
+    {
+      "mode": "control",
+      "chunks_s": [
+        0.8640775829553604,
+        1.0023245409829542,
+        0.17202129098586738,
+        0.039437875035218894
+      ],
+      "peak_gib": 37.12349071353674,
+      "prefix_layers": 0,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1"
+    },
+    {
+      "mode": "control",
+      "chunks_s": [
+        0.8604243330191821,
+        1.0032547500450164,
+        0.17825100000482053,
+        0.04729841696098447
+      ],
+      "peak_gib": 37.12349071353674,
+      "prefix_layers": 0,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1"
+    },
+    {
+      "mode": "prefix",
+      "chunks_s": [
+        0.8381008749129251,
+        0.9957184579689056,
+        0.17150075000245124,
+        0.039197250036522746
+      ],
+      "peak_gib": 37.123490707948804,
+      "prefix_layers": 10,
+      "hidden": "8f4059216a7a1a3e4f5b3588ad1395e71f329b5571eab2088e1f42c708425374",
+      "logits": "4be52783eda790117637bbcb2aa26d1301f4f3998f263fa279fd6beaa1faad14",
+      "states": "120b48bca9ec00d89d1b06986cb12be1aeb7cfaba6f9eacb62166da94eae9ad1"
+    }
+  ],
+  "deploy": false,
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "inputs": "2aa30a6b6720902297e8e4aa8389c7ce44564f9f84c671349d18ff2a0e05e997",
+  "summary": {
+    "exact": true,
+    "correctness_only": false,
+    "control": {
+      "median_s": 2.0892285000300035,
+      "min_s": 1.9194521669996902,
+      "max_s": 2.225805750116706,
+      "median_first_chunk_s": 0.8604243330191821,
+      "tokens_per_second": 2055.782792518061
+    },
+    "prefix": {
+      "median_s": 2.0445173329208046,
+      "min_s": 1.9254284159978852,
+      "max_s": 2.506145499064587,
+      "median_first_chunk_s": 0.8381008749129251,
+      "tokens_per_second": 2100.7403218558916
+    },
+    "speedup": 1.0218688129414508
+  }
+}

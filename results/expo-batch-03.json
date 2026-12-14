@@ -1,0 +1,55 @@
+{
+  "batch": 8,
+  "steps": 8,
+  "pairs": 1,
+  "runs": [
+    {
+      "mode": "greedy",
+      "prefill_s": 4.934207750018686,
+      "seconds": 0.505633998895064,
+      "tps": 126.57376707234069,
+      "saturated_tps": 126.69954549086592,
+      "peak_gib": 35.515347997657955,
+      "cycles": 8,
+      "retained": "d918a10f1c3e6a1c1bb3a0a5395fe53ce155f6f72084f167f5bba9f213111964",
+      "ragged": 0,
+      "state": "4d9ceb6e770e4b147fc8cceebd6fb21675d9c3ee8a8a2b0317c0946fed90782e",
+      "output": "6d559aedca4a89551ebe8ad0c672ebe5b2596c3547d3bfc56ce8bf004fdcbeeb",
+      "abort_checked": false,
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30
+    }
+  ],
+  "deploy": false,
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "names": [
+    "terminal/port",
+    "terminal/rename",
+    "terminal/sort",
+    "math-0",
+    "python-1",
+    "math-2",
+    "python-3",
+    "math-4"
+  ],
+  "inputs": "e930889ffa100ec164c505a98561b721e789736bc8079050a594e26cffb944d2",
+  "lengths": [
+    71,
+    57,
+    64,
+    79,
+    92,
+    79,
+    93,
+    79
+  ],
+  "invalid": "Offset mismatch [81, 67, 74, 89, 102, 89, 103, 89]"
+}

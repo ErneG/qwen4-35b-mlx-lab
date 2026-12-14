@@ -1,0 +1,8 @@
+[
+ {"name": "D-w05-a02-cp2", "init": "~/models/heretic-runs/lora/runs/A-r16-l1-full2/step150", "pairs": "s1cp2", "modules": "writers+attn", "rank": 16,
+  "scale": 2.0, "beta": 0.1, "dpo_w": 0.05, "alpha": 0.2, "lam": 1.0, "lr": 5e-5, "bs": 2, "abs": 4, "cut": [320, 256, 160],
+  "anchors": "anchors-full.npz", "evals": [50, 100, 150]},
+ {"name": "D-w20-a02-cp2", "init": "~/models/heretic-runs/lora/runs/A-r16-l1-full2/step150", "pairs": "s1cp2", "modules": "writers+attn", "rank": 16,
+  "scale": 2.0, "beta": 0.1, "dpo_w": 0.2, "alpha": 0.2, "lam": 1.0, "lr": 5e-5, "bs": 2, "abs": 4, "cut": [320, 256, 160],
+  "anchors": "anchors-full.npz", "evals": [50, 100, 150]}
+]

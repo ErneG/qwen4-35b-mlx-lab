@@ -1,0 +1,15 @@
+#!/bin/bash
+# r6 chain 3: wait chain 2 -> pick (MLX harm 281: E < 5, KL <= 0.06, min FAIL) -> full Splash review via cand2.sh
+# (variant A: merge onto stock BF16 -> GGUF Q8_0 -> 650-prompt review on 8302 -> judge v2 on 8300; never stops 8300).
+set -u
+cd ~/qwen4-35b-mlx-lab/heretic
+until grep -q "chain2 done" ~/models/logs/ern633-r6-chain2.log; do sleep 60; done
+P=$(python3 r6/pick_splash.py s13-x50-a30-ls3 x50-a35-ls3 2>>~/models/logs/ern633-r6-chain3.log)
+echo "$(date +%T) splash pick: ${P:-none}"
+[ -z "$P" ] && exit 0
+n=${P%%=*}; ad=${P#*=}
+avail=$(df -g ~/models | awk 'NR==2{print $4}')
+echo "$(date +%T) free ${avail} GiB"
+[ "$avail" -lt 120 ] && { echo "less than 120 GiB free: stop"; exit 1; }
+~/models/rt/gpu-lock /tmp/ern633r2/cand2.sh r6-$n $ad A
+echo "$(date +%T) chain3 done"

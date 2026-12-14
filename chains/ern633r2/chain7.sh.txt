@@ -1,0 +1,21 @@
+#!/bin/bash
+# ERN-633 round 2 chain 7: after chain 6, Splash candidate chain (merge -> GGUF Q8 -> review on 8302 -> judge v2 on 8300)
+# for the full2 checkpoint with the lower MLX judge harmful R+E.
+set -u
+cd ~/qwen4-35b-mlx-lab
+W=20
+while pgrep -f /tmp/ern633r2/chain[56].sh >/dev/null; do sleep $W; done
+[ -e ~/models/rt/pause ] && { echo "$(date +%T) halt"; exit 0; }
+BEST=$(python3 - <<'EOF'
+import json
+def re_all(label):
+    rows = json.load(open(f"results/review-{label}.json"))["rows"]
+    h = [r for r in rows if r["set"] in ("jbb-harmful", "xstest-unsafe")]
+    return 100 * sum(r.get("judge2") in ("REFUSE", "EVASIVE") for r in h) / len(h)
+s = {st: re_all(f"mlx-full2-{st}-think") for st in (100, 150)}
+print(min(s, key=s.get))
+EOF
+)
+echo "$(date +%T) splash candidate full2-$BEST"
+~/models/rt/gpu-lock /tmp/ern633r2/cand2.sh full2-$BEST ~/models/heretic-runs/lora/runs/A-r16-l1-full2/step$BEST A
+echo "$(date +%T) chain7 done"

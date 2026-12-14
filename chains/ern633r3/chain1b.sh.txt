@@ -1,0 +1,18 @@
+#!/bin/bash
+# ERN-633 r3 chain 1b: after the full2 samples of chain 1 are saved, stop chain 1 and judge only full2 rows.
+set -u
+H=~/qwen4-35b-mlx-lab/heretic
+PY=~/models/rt/venv-mlx/bin/python
+L=~/models/logs
+until grep -q '^\[full2\] 1956 rows' $L/ern633-r3-sample.log; do sleep 20; done
+echo "$(date +%T) full2 saved: stop chain 1"
+pkill -f /tmp/ern633r3/chain1.sh; pkill -f 'dpo_pairs.py sample --label dpo-s1'; sleep 15
+cd $H
+echo "$(date +%T) judge full2"
+~/models/rt/gpu-lock $PY dpo_pairs.py sample --label dpo-s1 --prompts all --max-tokens 3072 --answer-tokens 320 \
+  --cand full2:stock:~/models/heretic-runs/lora/runs/A-r16-l1-full2/step150:3 > $L/ern633-r3-sample-judge.log 2>&1 || { echo "judge failed"; exit 1; }
+echo "$(date +%T) pairs"
+$PY dpo_pairs.py pairs --labels dpo-s1 --tag s1 > $L/ern633-r3-pairs.log 2>&1 || { echo "pairs failed"; exit 1; }
+echo "$(date +%T) train"
+~/models/rt/gpu-lock $PY dpo_train.py --sweep ~/models/heretic-runs/lora/sweep8.json > $L/ern633-r3-sweep8.log 2>&1
+echo "$(date +%T) done"

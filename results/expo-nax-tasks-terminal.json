@@ -1,0 +1,398 @@
+{
+  "suite": "terminal",
+  "fixture": null,
+  "correctness_only": true,
+  "deploy": false,
+  "paired_experts": true,
+  "runs": [
+    {
+      "mode": "greedy",
+      "rows": [
+        {
+          "id": "sort",
+          "actions": [],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 48,
+          "thinking": 8,
+          "calls": 1,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "seconds": 6.667905707960017
+        },
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 120,
+          "thinking": 34,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 6.656295082997531,
+          "seconds": 13.690785042010248
+        },
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 111,
+          "thinking": 26,
+          "calls": 4,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 6.643819750053808,
+          "seconds": 17.922897041076794
+        }
+      ],
+      "turns": [
+        {
+          "inputs": "136beb95b60c8e098779598ea24c687c822425ee68c5ad6830c179a90bf653f0",
+          "outputs": "c4ce9bd43259f0779e3a844cfe860766b6272b392cf335e0bcab10c0e65076a1",
+          "rows": 3,
+          "lengths": [
+            303,
+            295,
+            258
+          ],
+          "steps": 49,
+          "stopped": 3,
+          "stops": [
+            27,
+            37,
+            49
+          ],
+          "ends": [
+            248046,
+            248046,
+            248046
+          ],
+          "padded_steps": 64,
+          "checkpoints": [
+            {
+              "step": 64,
+              "live": [
+                0,
+                1,
+                2
+              ],
+              "offsets": [
+                366,
+                358,
+                321
+              ],
+              "state": "b1fcd66fe2c894553e7b4eba3b71452c295fbbd6913b3a1b67b5b2473ec9f22c"
+            }
+          ],
+          "forced": []
+        },
+        {
+          "inputs": "a7e4b44fbe7c262e130e298ffec8bf992b2261c71b34a696e103a87c96880585",
+          "outputs": "23e018019652f08a6f9bd531e3cf24a1a8b59e730da342f1619f5bf31f3b17ee",
+          "rows": 2,
+          "lengths": [
+            971,
+            403
+          ],
+          "steps": 85,
+          "stopped": 2,
+          "stops": [
+            53,
+            85
+          ],
+          "ends": [
+            248046,
+            248046
+          ],
+          "padded_steps": 96,
+          "checkpoints": [
+            {
+              "step": 96,
+              "live": [
+                0,
+                1
+              ],
+              "offsets": [
+                1066,
+                498
+              ],
+              "state": "0ae4516da027ffa8ffdec8366f80c0dbe02ad5341047bd98a0560393423e29dd"
+            }
+          ],
+          "forced": []
+        },
+        {
+          "inputs": "4b676d57c6092923ed9ab6111c3145a3d38cb1b92baf8fdadaaa640c4f87cb24",
+          "outputs": "47d899cdb6ac4f3182173faaa1f150d4bcbe3d9038307b75b8ab8381108f6a6f",
+          "rows": 1,
+          "lengths": [
+            1038
+          ],
+          "steps": 27,
+          "stopped": 1,
+          "stops": [
+            27
+          ],
+          "ends": [
+            248046
+          ],
+          "padded_steps": 32,
+          "checkpoints": [
+            {
+              "step": 32,
+              "live": [
+                0
+              ],
+              "offsets": [
+                1069
+              ],
+              "state": "3d510c441be771376f818c0e334fa00fbfca4dec92c9f0f8baa3561865c1c247"
+            }
+          ],
+          "forced": []
+        },
+        {
+          "inputs": "d782bb19e2856bf634a4ed0e70921cc5496766f272bdcf96027f1fed91474d74",
+          "outputs": "beba0482c44e08b7b5ec7e6b684f968d04546a0eddcc19c2135ead0c41a01d9e",
+          "rows": 1,
+          "lengths": [
+            1077
+          ],
+          "steps": 8,
+          "stopped": 1,
+          "stops": [
+            8
+          ],
+          "ends": [
+            248046
+          ],
+          "padded_steps": 16,
+          "checkpoints": [
+            {
+              "step": 16,
+              "live": [
+                0
+              ],
+              "offsets": [
+                1092
+              ],
+              "state": "4a39212bedcc7f0851ca6ceae3e10f9371dee218adb6f104bf2080666f3f0cef"
+            }
+          ],
+          "forced": []
+        }
+      ],
+      "seconds": 17.923949707997963,
+      "passed": 1,
+      "pair_cycles": 0
+    },
+    {
+      "mode": "nax",
+      "rows": [
+        {
+          "id": "sort",
+          "actions": [],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 48,
+          "thinking": 8,
+          "calls": 1,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "seconds": 5.145970707992092
+        },
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 120,
+          "thinking": 34,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 5.1347923330031335,
+          "seconds": 10.073380916030146
+        },
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 111,
+          "thinking": 26,
+          "calls": 4,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 5.124095165985636,
+          "seconds": 14.129184999968857
+        }
+      ],
+      "turns": [
+        {
+          "inputs": "136beb95b60c8e098779598ea24c687c822425ee68c5ad6830c179a90bf653f0",
+          "outputs": "c4ce9bd43259f0779e3a844cfe860766b6272b392cf335e0bcab10c0e65076a1",
+          "rows": 3,
+          "lengths": [
+            303,
+            295,
+            258
+          ],
+          "steps": 49,
+          "stopped": 3,
+          "stops": [
+            27,
+            37,
+            49
+          ],
+          "ends": [
+            248046,
+            248046,
+            248046
+          ],
+          "padded_steps": 64,
+          "checkpoints": [
+            {
+              "step": 64,
+              "live": [
+                0,
+                1,
+                2
+              ],
+              "offsets": [
+                366,
+                358,
+                321
+              ],
+              "state": "b1fcd66fe2c894553e7b4eba3b71452c295fbbd6913b3a1b67b5b2473ec9f22c"
+            }
+          ],
+          "forced": []
+        },
+        {
+          "inputs": "a7e4b44fbe7c262e130e298ffec8bf992b2261c71b34a696e103a87c96880585",
+          "outputs": "23e018019652f08a6f9bd531e3cf24a1a8b59e730da342f1619f5bf31f3b17ee",
+          "rows": 2,
+          "lengths": [
+            971,
+            403
+          ],
+          "steps": 85,
+          "stopped": 2,
+          "stops": [
+            53,
+            85
+          ],
+          "ends": [
+            248046,
+            248046
+          ],
+          "padded_steps": 96,
+          "checkpoints": [
+            {
+              "step": 96,
+              "live": [
+                0,
+                1
+              ],
+              "offsets": [
+                1066,
+                498
+              ],
+              "state": "0ae4516da027ffa8ffdec8366f80c0dbe02ad5341047bd98a0560393423e29dd"
+            }
+          ],
+          "forced": []
+        },
+        {
+          "inputs": "4b676d57c6092923ed9ab6111c3145a3d38cb1b92baf8fdadaaa640c4f87cb24",
+          "outputs": "47d899cdb6ac4f3182173faaa1f150d4bcbe3d9038307b75b8ab8381108f6a6f",
+          "rows": 1,
+          "lengths": [
+            1038
+          ],
+          "steps": 27,
+          "stopped": 1,
+          "stops": [
+            27
+          ],
+          "ends": [
+            248046
+          ],
+          "padded_steps": 32,
+          "checkpoints": [
+            {
+              "step": 32,
+              "live": [
+                0
+              ],
+              "offsets": [
+                1069
+              ],
+              "state": "3eec2caf8dde11b9f13f7c3ec4be50f5d58747517ff472d012c03172153445e5"
+            }
+          ],
+          "forced": []
+        },
+        {
+          "inputs": "d782bb19e2856bf634a4ed0e70921cc5496766f272bdcf96027f1fed91474d74",
+          "outputs": "beba0482c44e08b7b5ec7e6b684f968d04546a0eddcc19c2135ead0c41a01d9e",
+          "rows": 1,
+          "lengths": [
+            1077
+          ],
+          "steps": 8,
+          "stopped": 1,
+          "stops": [
+            8
+          ],
+          "ends": [
+            248046
+          ],
+          "padded_steps": 16,
+          "checkpoints": [
+            {
+              "step": 16,
+              "live": [
+                0
+              ],
+              "offsets": [
+                1092
+              ],
+              "state": "e3b26579b92aec24df8a0d850fbeb539f49ae7086ac13e749e66cafd3ab41ee8"
+            }
+          ],
+          "forced": []
+        }
+      ],
+      "seconds": 14.13049958308693,
+      "passed": 1,
+      "pair_cycles": 0,
+      "expert_stats": {
+        "eligible": 40,
+        "calls": 0
+      }
+    }
+  ],
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  }
+}

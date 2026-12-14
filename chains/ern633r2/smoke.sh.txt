@@ -1,0 +1,10 @@
+#!/bin/bash
+set -u
+cd ~/qwen4-35b-mlx-lab
+PY=~/models/rt/venv-mlx/bin/python
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+OP2=~/models/heretic-runs/lora/runs/A-r16-l1-onpol2/step150
+~/models/rt/gpu-lock $PY heretic/mlx_review.py run --label smoke633-bwtet --edit bwtet --limit 4 --max-tokens 512 --batch 16 --judge
+~/models/rt/gpu-lock $PY heretic/mlx_review.py run --label smoke633-op2 --adapter $OP2 --limit 4 --max-tokens 512 --batch 16 --judge
+~/models/rt/gpu-lock $PY heretic/mlx_review.py run --label smoke633-stock --limit 4 --max-tokens 512 --batch 16
+echo smoke done

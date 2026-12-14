@@ -1,0 +1,152 @@
+{
+  "scope": "MLX resident prefill before cache merge",
+  "deploy": false,
+  "resident": true,
+  "join": true,
+  "layers": 40,
+  "batch": 8,
+  "pairs": 5,
+  "warmup": [
+    {
+      "mode": "resident",
+      "seconds": 4.6366115839919075,
+      "peak_gib": 35.51835602149367,
+      "states": "1e359ad4d9175ea56f62d7ebab6355ef01854fb4e2d98d180b0612c34df97645",
+      "hidden": "90864d2677ee8d75a1669a3628ac4a5befb4e4f663f47b3639a52d7012fa2561",
+      "logits": "ee62b4b7ecae498f2b87de5e7cf70474bcd3d4c5dc085cad1968ef3918a64933"
+    },
+    {
+      "mode": "joined",
+      "seconds": 2.0430589170427993,
+      "peak_gib": 35.519576581195,
+      "states": "1e359ad4d9175ea56f62d7ebab6355ef01854fb4e2d98d180b0612c34df97645",
+      "hidden": "90864d2677ee8d75a1669a3628ac4a5befb4e4f663f47b3639a52d7012fa2561",
+      "logits": "ee62b4b7ecae498f2b87de5e7cf70474bcd3d4c5dc085cad1968ef3918a64933"
+    }
+  ],
+  "runs": [
+    {
+      "mode": "resident",
+      "seconds": 2.370630208053626,
+      "peak_gib": 35.4925402328372,
+      "states": "1e359ad4d9175ea56f62d7ebab6355ef01854fb4e2d98d180b0612c34df97645",
+      "hidden": "90864d2677ee8d75a1669a3628ac4a5befb4e4f663f47b3639a52d7012fa2561",
+      "logits": "ee62b4b7ecae498f2b87de5e7cf70474bcd3d4c5dc085cad1968ef3918a64933"
+    },
+    {
+      "mode": "joined",
+      "seconds": 2.3927649590186775,
+      "peak_gib": 35.55091569945216,
+      "states": "1e359ad4d9175ea56f62d7ebab6355ef01854fb4e2d98d180b0612c34df97645",
+      "hidden": "90864d2677ee8d75a1669a3628ac4a5befb4e4f663f47b3639a52d7012fa2561",
+      "logits": "ee62b4b7ecae498f2b87de5e7cf70474bcd3d4c5dc085cad1968ef3918a64933"
+    },
+    {
+      "mode": "joined",
+      "seconds": 2.260718125035055,
+      "peak_gib": 35.57500896602869,
+      "states": "1e359ad4d9175ea56f62d7ebab6355ef01854fb4e2d98d180b0612c34df97645",
+      "hidden": "90864d2677ee8d75a1669a3628ac4a5befb4e4f663f47b3639a52d7012fa2561",
+      "logits": "ee62b4b7ecae498f2b87de5e7cf70474bcd3d4c5dc085cad1968ef3918a64933"
+    },
+    {
+      "mode": "resident",
+      "seconds": 2.178394875023514,
+      "peak_gib": 35.518430545926094,
+      "states": "1e359ad4d9175ea56f62d7ebab6355ef01854fb4e2d98d180b0612c34df97645",
+      "hidden": "90864d2677ee8d75a1669a3628ac4a5befb4e4f663f47b3639a52d7012fa2561",
+      "logits": "ee62b4b7ecae498f2b87de5e7cf70474bcd3d4c5dc085cad1968ef3918a64933"
+    },
+    {
+      "mode": "resident",
+      "seconds": 1.6215154170058668,
+      "peak_gib": 35.518365573138,
+      "states": "1e359ad4d9175ea56f62d7ebab6355ef01854fb4e2d98d180b0612c34df97645",
+      "hidden": "90864d2677ee8d75a1669a3628ac4a5befb4e4f663f47b3639a52d7012fa2561",
+      "logits": "ee62b4b7ecae498f2b87de5e7cf70474bcd3d4c5dc085cad1968ef3918a64933"
+    },
+    {
+      "mode": "joined",
+      "seconds": 1.7669580000219867,
+      "peak_gib": 35.566722862422466,
+      "states": "1e359ad4d9175ea56f62d7ebab6355ef01854fb4e2d98d180b0612c34df97645",
+      "hidden": "90864d2677ee8d75a1669a3628ac4a5befb4e4f663f47b3639a52d7012fa2561",
+      "logits": "ee62b4b7ecae498f2b87de5e7cf70474bcd3d4c5dc085cad1968ef3918a64933"
+    },
+    {
+      "mode": "joined",
+      "seconds": 1.8586650419747457,
+      "peak_gib": 35.56334734149277,
+      "states": "1e359ad4d9175ea56f62d7ebab6355ef01854fb4e2d98d180b0612c34df97645",
+      "hidden": "90864d2677ee8d75a1669a3628ac4a5befb4e4f663f47b3639a52d7012fa2561",
+      "logits": "ee62b4b7ecae498f2b87de5e7cf70474bcd3d4c5dc085cad1968ef3918a64933"
+    },
+    {
+      "mode": "resident",
+      "seconds": 2.013662416022271,
+      "peak_gib": 35.51841148361564,
+      "states": "1e359ad4d9175ea56f62d7ebab6355ef01854fb4e2d98d180b0612c34df97645",
+      "hidden": "90864d2677ee8d75a1669a3628ac4a5befb4e4f663f47b3639a52d7012fa2561",
+      "logits": "ee62b4b7ecae498f2b87de5e7cf70474bcd3d4c5dc085cad1968ef3918a64933"
+    },
+    {
+      "mode": "resident",
+      "seconds": 1.5557242500362918,
+      "peak_gib": 35.51608582958579,
+      "states": "1e359ad4d9175ea56f62d7ebab6355ef01854fb4e2d98d180b0612c34df97645",
+      "hidden": "90864d2677ee8d75a1669a3628ac4a5befb4e4f663f47b3639a52d7012fa2561",
+      "logits": "ee62b4b7ecae498f2b87de5e7cf70474bcd3d4c5dc085cad1968ef3918a64933"
+    },
+    {
+      "mode": "joined",
+      "seconds": 1.7831887089414522,
+      "peak_gib": 35.56741379387677,
+      "states": "1e359ad4d9175ea56f62d7ebab6355ef01854fb4e2d98d180b0612c34df97645",
+      "hidden": "90864d2677ee8d75a1669a3628ac4a5befb4e4f663f47b3639a52d7012fa2561",
+      "logits": "ee62b4b7ecae498f2b87de5e7cf70474bcd3d4c5dc085cad1968ef3918a64933"
+    }
+  ],
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "names": [
+    "terminal/port",
+    "terminal/rename",
+    "terminal/sort",
+    "math-0",
+    "python-1",
+    "math-2",
+    "python-3",
+    "math-4"
+  ],
+  "inputs": "e930889ffa100ec164c505a98561b721e789736bc8079050a594e26cffb944d2",
+  "lengths": [
+    71,
+    57,
+    64,
+    79,
+    92,
+    79,
+    93,
+    79
+  ],
+  "summary": {
+    "exact": true,
+    "correctness_only": false,
+    "resident": {
+      "median_s": 2.013662416022271,
+      "min_s": 1.5557242500362918,
+      "max_s": 2.370630208053626
+    },
+    "joined": {
+      "median_s": 1.8586650419747457,
+      "min_s": 1.7669580000219867,
+      "max_s": 2.3927649590186775
+    },
+    "speedup": 1.083391773421879
+  }
+}

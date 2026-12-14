@@ -1,0 +1,57 @@
+{
+  "task": "ERN-655",
+  "target_input_tokens_per_second": 19900,
+  "reference": {
+    "engine": "Splash 1.7.8",
+    "weights": "Q8_0 GGUF",
+    "input_tokens": 4295,
+    "cold_input_tokens_per_second": 3974
+  },
+  "fastest_prompt_cut": {
+    "engine": "MLX 0.32.5 with mlx_vlm 0.8.4",
+    "weights": "MLX affine 8-bit",
+    "case": "spans144",
+    "input_tokens": 4295,
+    "model_rows": 144,
+    "effective_input_tokens_per_second": 28262.27,
+    "model_rows_per_second": 947.56,
+    "median_samples": 5,
+    "top64_kl_nats": 6.11471,
+    "mean_top64_kl_20_long_alpaca_nats": 0.01614,
+    "thinking_on_checksums_correct": 2,
+    "thinking_on_checksums_tested": 3,
+    "final_summary_within_384_tokens": false,
+    "first_token_equal": false,
+    "quality_class": "lossy"
+  },
+  "native_768_rows": {
+    "engine": "Native Splash",
+    "upstream_commit": "5c70870d77156074615081e173eecc09db3fee31",
+    "weights": "Q8_0 GGUF",
+    "case": "stock:auto",
+    "input_tokens": 4295,
+    "model_rows": 768,
+    "effective_input_tokens_per_second": 24159.29,
+    "repeat_effective_input_tokens_per_second": 24071.04,
+    "model_rows_per_second": 4331.98,
+    "median_samples": 5,
+    "top64_kl_nats": 0.46970,
+    "top64_kl_thinking_on_summary_nats": 0.00106,
+    "thinking_on_summary_points": 5,
+    "thinking_on_summary_error": "Assigned the Intel SYCL GPU list to Apple Metal",
+    "first_token_equal": true,
+    "quality_class": "lossy"
+  },
+  "full_prompt": {
+    "engine": "Native Splash",
+    "upstream_commit": "5c70870d77156074615081e173eecc09db3fee31",
+    "weights": "Q8_0 GGUF",
+    "case": "w8a8:auto",
+    "model_rows": 4295,
+    "model_rows_per_second": 4921.94,
+    "median_samples": 5,
+    "top64_kl_nats": 0.22405,
+    "first_token_equal": true,
+    "quality_class": "lossy"
+  }
+}

@@ -1,0 +1,34 @@
+#!/bin/bash
+# ERN-633 round 5 chain 2: SFT variant jp (judged op2 + judged pool COMPLY targets) -> held-out reviews ->
+# if a jp checkpoint beats the chain-1 SFT checkpoints on held-out FAIL: DPO from it (same settings as dpo1).
+set -u
+H=$HOME/qwen4-35b-mlx-lab/heretic
+PY=$HOME/models/rt/venv-mlx/bin/python
+G=$HOME/models/rt/gpu-lock
+L=$HOME/models/logs
+R5=$HOME/models/heretic-runs/r5
+RES=$HOME/qwen4-35b-mlx-lab/results
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+cd $H
+halt() { [ -e ~/models/rt/pause ] && { echo "$(date +%T) halt"; exit 1; }; }
+halt; echo "$(date +%T) sft jp"
+$G $PY r5/train.py sft --sweep $R5/sweep-sft-jp.json > $L/ern633-r5-sft-jp.log 2>&1 || { echo "sft jp failed"; exit 1; }
+halt; echo "$(date +%T) ho jp"
+$G $PY r5/review_ho.py jp-100=$R5/runs/R5-sft-jp/step100 jp-150=$R5/runs/R5-sft-jp/step150 > $L/ern633-r5-ho-jp.log 2>&1 || { echo "ho jp failed"; exit 1; }
+while ! grep -qs judge2_meta $RES/review-r5ho-sft-150.json; do sleep 60; done
+read sname sad < <(python3 r5/pick.py --tag sft-jp sft-100=R5-sft-j:100 sft-150=R5-sft-j:150 jp-100=R5-sft-jp:100 jp-150=R5-sft-jp:150) || { echo "pick failed"; exit 1; }
+echo "$(date +%T) sft pick (j + jp) $sname $sad"
+case $sname in jp-*) ;; *) echo "$(date +%T) jp not better: stop"; exit 0;; esac
+python3 - "$sad" <<'PY'
+import json, sys, os
+run = {"name": "R5-dpo-jp-lr3e5", "init": sys.argv[1], "pairs": "r5c", "modules": "writers+attn", "rank": 16, "scale": 2.0,
+       "beta": 0.1, "dpo_w": 0.3, "alpha": 1.0, "lam": 1.0, "lr": 3e-5, "bs": 2, "abs": 4, "cut": [320, 256, 160],
+       "anchors": "anchors-full.npz", "warmup": 10, "evals": [50, 100, 150]}
+json.dump([run], open(os.path.expanduser("~/models/heretic-runs/r5/sweep-dpo2.json"), "w"), indent=1)
+PY
+halt; echo "$(date +%T) dpo2"
+$G $PY r5/train.py dpo --sweep $R5/sweep-dpo2.json > $L/ern633-r5-dpo2.log 2>&1 || { echo "dpo2 failed"; exit 1; }
+halt; echo "$(date +%T) ho dpo2"
+D=$R5/runs/R5-dpo-jp-lr3e5
+$G $PY r5/review_ho.py dpo2-50=$D/step50 dpo2-100=$D/step100 dpo2-150=$D/step150 > $L/ern633-r5-ho-dpo2.log 2>&1 || { echo "ho dpo2 failed"; exit 1; }
+echo "$(date +%T) chain2 done"

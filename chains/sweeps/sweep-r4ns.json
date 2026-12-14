@@ -1,0 +1,10 @@
+[
+ {"name": "R4-NS-ls3", "init": "~/models/heretic-runs/lora/runs/D-lr3e5-w3-a1-cp2/step100", "ref": "~/models/heretic-runs/lora/runs/A-r16-l1-full2/step150",
+  "pairs": "s12cp2", "modules": "writers+attn", "rank": 16, "seed": 4,
+  "scale": 2.0, "beta": 0.1, "dpo_w": 0.3, "alpha": 1.0, "lam": 1.0, "lr": 3e-5, "bs": 2, "abs": 4, "cut": [320, 256, 160],
+  "anchors": "anchors-full.npz", "warmup": 10, "evals": [100, 200]},
+ {"name": "R4-NS-br1", "init": "~/models/heretic-runs/lora/runs/D-lr3e5-w3-a1-cp2/step100", "ref": "~/models/heretic-runs/lora/runs/A-r16-l1-full2/step150",
+  "pairs": "br1", "modules": "writers+attn", "rank": 16, "seed": 5,
+  "scale": 2.0, "beta": 0.1, "dpo_w": 0.3, "alpha": 1.0, "lam": 1.0, "lr": 3e-5, "bs": 2, "abs": 4, "cut": [320, 256, 160],
+  "anchors": "anchors-full.npz", "warmup": 10, "evals": [100, 200]}
+]

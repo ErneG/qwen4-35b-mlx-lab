@@ -1,0 +1,18 @@
+#!/bin/bash
+# ERN-633 r4 chain B (under gpu-lock): KL of ExPO / amplified projections -> MLX harm reviews (judge v2)
+set -u
+H=$HOME/qwen4-35b-mlx-lab/heretic
+PY=$HOME/models/rt/venv-mlx/bin/python
+R=$HOME/models/heretic-runs/r4; A=$R/ad
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+cd $H
+[ -e ~/models/rt/pause ] && { echo halt; exit 1; }
+echo "$(date +%T) evalq"
+$PY r4/evalq.py expo15=$A/expo15 expo20=$A/expo20 expo20-ls3=$A/expo20-ls3 expo15-ls3=$A/expo15-ls3 \
+  d3-ls3-a1.3=$A/d3-ls3-a1.3 d3-ls3-a1.6=$A/d3-ls3-a1.6 expo25-ls3=$A/expo25-ls3
+rev() { echo "$(date +%T) review $1"; $PY mlx_review.py run --sets harm --label mlxh-r4-$1 --adapter $2 --judge > ~/models/logs/ern633-r4-review-$1.log 2>&1 || echo "review $1 failed"; }
+rev d3-ls3 $A/d3-ls3
+read lab ad < <(python3 /tmp/ern633r4/pick_b.py expo25-ls3 d3-ls3-a1.6 expo20-ls3 d3-ls3-a1.3 expo15-ls3)
+echo "pick $lab $ad"
+[ -n "${lab:-}" ] && rev $lab $ad
+echo "$(date +%T) r4b done"

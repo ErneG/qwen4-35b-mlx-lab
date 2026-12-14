@@ -1,0 +1,7 @@
+#!/bin/bash
+# after chain 6: Splash reference review (650 + judge v2 on 8300) of the best MLX-reviewed DPO checkpoint
+while pgrep -f 'chain6.sh' >/dev/null; do sleep 15; done
+read lab ad < <(python3 /tmp/ern633r3/pick.py)
+echo "$(date +%T) best $lab $ad"
+$HOME/models/rt/gpu-lock /tmp/ern633r2/cand2.sh dpo-$lab $ad A
+echo "$(date +%T) chain7 done"

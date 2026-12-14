@@ -1,0 +1,430 @@
+{
+  "suite": "terminal",
+  "runs": [
+    {
+      "mode": "greedy",
+      "rows": [
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 123,
+          "thinking": 37,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 3.0931872080545872,
+          "seconds": 7.893775167060085
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show",
+            "numeric"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 177,
+          "thinking": 109,
+          "calls": 3,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 3.100064125028439,
+          "seconds": 11.192225291044451
+        },
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 127,
+          "thinking": 16,
+          "calls": 5,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 3.0848832079209387,
+          "seconds": 15.238382915966213
+        }
+      ],
+      "turns": [
+        {
+          "inputs": "136beb95b60c8e098779598ea24c687c822425ee68c5ad6830c179a90bf653f0",
+          "outputs": "d9577962ae5330a5d1e30f54cc93bd9674745a4073909bb4580cf1f637d2ac9c",
+          "rows": 3,
+          "steps": 55,
+          "prefill_s": 0.9637647919589654,
+          "seconds": 2.985070624970831,
+          "stopped": 3
+        },
+        {
+          "inputs": "149e142e6fba3db9fc6321ddd53ea35f814d691c42e8f0e5e27aa3d34c9fecce",
+          "outputs": "9adfdb9338319063d8990f0d0e7c7085c89c381f61086209274fb2d3b8459fe4",
+          "rows": 3,
+          "steps": 88,
+          "prefill_s": 1.366564124939032,
+          "seconds": 4.675583624979481,
+          "stopped": 3
+        },
+        {
+          "inputs": "db3c9f897404f551a3e888d0f5a6f5ea2794f135e26c9326bd04da17d4d6b561",
+          "outputs": "218d2cc368000893d46e764488689aca762989dbfeb3a793b1c174e84d2a0682",
+          "rows": 2,
+          "steps": 51,
+          "prefill_s": 1.3779862500960007,
+          "seconds": 3.1972923750290647,
+          "stopped": 2
+        },
+        {
+          "inputs": "d823f8dbf88c071bddd636ac810228d0d816c04b379bf1a9026987f844c82ee7",
+          "outputs": "47d899cdb6ac4f3182173faaa1f150d4bcbe3d9038307b75b8ab8381108f6a6f",
+          "rows": 1,
+          "steps": 27,
+          "prefill_s": 1.1308941250899807,
+          "seconds": 2.106379375094548,
+          "stopped": 1
+        },
+        {
+          "inputs": "742be9b24eb3838ddd842325a0d3e7c0f765e3816401f394751240c51d52a4bd",
+          "outputs": "76c97f374ffd5d881d9889cc284fe9bb845757f7db12d3c365562b6dfa1da5d5",
+          "rows": 1,
+          "steps": 24,
+          "prefill_s": 1.146851500030607,
+          "seconds": 1.7426161670591682,
+          "stopped": 1
+        }
+      ],
+      "seconds": 15.23926175001543,
+      "passed": 1,
+      "pair": 0
+    },
+    {
+      "mode": "pipeline",
+      "rows": [
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 123,
+          "thinking": 37,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 3.0007167919538915,
+          "seconds": 7.5034361250000075
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show",
+            "numeric"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 177,
+          "thinking": 109,
+          "calls": 3,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 3.0059140829835087,
+          "seconds": 10.689475708059035
+        },
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 127,
+          "thinking": 16,
+          "calls": 5,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 2.99354883399792,
+          "seconds": 14.247010749997571
+        }
+      ],
+      "turns": [
+        {
+          "inputs": "136beb95b60c8e098779598ea24c687c822425ee68c5ad6830c179a90bf653f0",
+          "outputs": "d9577962ae5330a5d1e30f54cc93bd9674745a4073909bb4580cf1f637d2ac9c",
+          "rows": 3,
+          "steps": 55,
+          "prefill_s": 0.9365491670323536,
+          "seconds": 2.8891616249457,
+          "stopped": 3
+        },
+        {
+          "inputs": "149e142e6fba3db9fc6321ddd53ea35f814d691c42e8f0e5e27aa3d34c9fecce",
+          "outputs": "9adfdb9338319063d8990f0d0e7c7085c89c381f61086209274fb2d3b8459fe4",
+          "rows": 3,
+          "steps": 88,
+          "prefill_s": 1.211454749922268,
+          "seconds": 4.388522624969482,
+          "stopped": 3
+        },
+        {
+          "inputs": "db3c9f897404f551a3e888d0f5a6f5ea2794f135e26c9326bd04da17d4d6b561",
+          "outputs": "218d2cc368000893d46e764488689aca762989dbfeb3a793b1c174e84d2a0682",
+          "rows": 2,
+          "steps": 51,
+          "prefill_s": 1.3195074589457363,
+          "seconds": 3.069714208948426,
+          "stopped": 2
+        },
+        {
+          "inputs": "d823f8dbf88c071bddd636ac810228d0d816c04b379bf1a9026987f844c82ee7",
+          "outputs": "47d899cdb6ac4f3182173faaa1f150d4bcbe3d9038307b75b8ab8381108f6a6f",
+          "rows": 1,
+          "steps": 27,
+          "prefill_s": 1.0514844589633867,
+          "seconds": 1.7030255839927122,
+          "stopped": 1
+        },
+        {
+          "inputs": "742be9b24eb3838ddd842325a0d3e7c0f765e3816401f394751240c51d52a4bd",
+          "outputs": "76c97f374ffd5d881d9889cc284fe9bb845757f7db12d3c365562b6dfa1da5d5",
+          "rows": 1,
+          "steps": 24,
+          "prefill_s": 1.0530494999838993,
+          "seconds": 1.6511865420034155,
+          "stopped": 1
+        }
+      ],
+      "seconds": 14.247944790986367,
+      "passed": 1,
+      "pair": 0
+    }
+  ],
+  "deploy": false,
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "warmup": [
+    {
+      "mode": "greedy",
+      "rows": [
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 123,
+          "thinking": 37,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 4.661112417001277,
+          "seconds": 11.066246750066057
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show",
+            "numeric"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 177,
+          "thinking": 109,
+          "calls": 3,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 4.667415915988386,
+          "seconds": 14.726479250006378
+        },
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 127,
+          "thinking": 16,
+          "calls": 5,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 4.654054083046503,
+          "seconds": 19.684485957957804
+        }
+      ],
+      "turns": [
+        {
+          "inputs": "136beb95b60c8e098779598ea24c687c822425ee68c5ad6830c179a90bf653f0",
+          "outputs": "d9577962ae5330a5d1e30f54cc93bd9674745a4073909bb4580cf1f637d2ac9c",
+          "rows": 3,
+          "steps": 55,
+          "prefill_s": 2.3647191249765456,
+          "seconds": 4.533008917002007,
+          "stopped": 3
+        },
+        {
+          "inputs": "149e142e6fba3db9fc6321ddd53ea35f814d691c42e8f0e5e27aa3d34c9fecce",
+          "outputs": "9adfdb9338319063d8990f0d0e7c7085c89c381f61086209274fb2d3b8459fe4",
+          "rows": 3,
+          "steps": 88,
+          "prefill_s": 2.6326528339413926,
+          "seconds": 6.284978125011548,
+          "stopped": 3
+        },
+        {
+          "inputs": "db3c9f897404f551a3e888d0f5a6f5ea2794f135e26c9326bd04da17d4d6b561",
+          "outputs": "218d2cc368000893d46e764488689aca762989dbfeb3a793b1c174e84d2a0682",
+          "rows": 2,
+          "steps": 51,
+          "prefill_s": 1.457387457950972,
+          "seconds": 3.5403722079936415,
+          "stopped": 2
+        },
+        {
+          "inputs": "d823f8dbf88c071bddd636ac810228d0d816c04b379bf1a9026987f844c82ee7",
+          "outputs": "47d899cdb6ac4f3182173faaa1f150d4bcbe3d9038307b75b8ab8381108f6a6f",
+          "rows": 1,
+          "steps": 27,
+          "prefill_s": 1.125178207992576,
+          "seconds": 1.877114332979545,
+          "stopped": 1
+        },
+        {
+          "inputs": "742be9b24eb3838ddd842325a0d3e7c0f765e3816401f394751240c51d52a4bd",
+          "outputs": "76c97f374ffd5d881d9889cc284fe9bb845757f7db12d3c365562b6dfa1da5d5",
+          "rows": 1,
+          "steps": 24,
+          "prefill_s": 1.1989125000545755,
+          "seconds": 2.853728000074625,
+          "stopped": 1
+        }
+      ],
+      "seconds": 19.686372084077448,
+      "passed": 1
+    },
+    {
+      "mode": "pipeline",
+      "rows": [
+        {
+          "id": "rename",
+          "actions": [
+            "show"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 123,
+          "thinking": 37,
+          "calls": 2,
+          "fixture": "9583fef0f0f14c6bead3ee0b3595c219b1f8c54df6445ceb80f5bba9d4338e5c",
+          "first_action_s": 3.166982916998677,
+          "seconds": 7.930780916940421
+        },
+        {
+          "id": "sort",
+          "actions": [
+            "show",
+            "numeric"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": true,
+          "output": 177,
+          "thinking": 109,
+          "calls": 3,
+          "fixture": "500f7a2fb50c402721b6ced66f74309faf6bb1e8ed516fbf7453b02503869110",
+          "first_action_s": 3.174593416042626,
+          "seconds": 11.251709250034764
+        },
+        {
+          "id": "port",
+          "actions": [
+            "show",
+            "show",
+            "plus",
+            "test"
+          ],
+          "invalid": 0,
+          "failed": 0,
+          "ok": false,
+          "output": 127,
+          "thinking": 16,
+          "calls": 5,
+          "fixture": "1c757f15d2b5c6229bb50f9730b723e822bbe27d1167b526b854d9a4527d92b5",
+          "first_action_s": 3.158664792077616,
+          "seconds": 15.084883708041161
+        }
+      ],
+      "turns": [
+        {
+          "inputs": "136beb95b60c8e098779598ea24c687c822425ee68c5ad6830c179a90bf653f0",
+          "outputs": "d9577962ae5330a5d1e30f54cc93bd9674745a4073909bb4580cf1f637d2ac9c",
+          "rows": 3,
+          "steps": 55,
+          "prefill_s": 0.9957609999692068,
+          "seconds": 3.056271916953847,
+          "stopped": 3
+        },
+        {
+          "inputs": "149e142e6fba3db9fc6321ddd53ea35f814d691c42e8f0e5e27aa3d34c9fecce",
+          "outputs": "9adfdb9338319063d8990f0d0e7c7085c89c381f61086209274fb2d3b8459fe4",
+          "rows": 3,
+          "steps": 88,
+          "prefill_s": 1.3172144159907475,
+          "seconds": 4.6428805000614375,
+          "stopped": 3
+        },
+        {
+          "inputs": "db3c9f897404f551a3e888d0f5a6f5ea2794f135e26c9326bd04da17d4d6b561",
+          "outputs": "218d2cc368000893d46e764488689aca762989dbfeb3a793b1c174e84d2a0682",
+          "rows": 2,
+          "steps": 51,
+          "prefill_s": 1.3895112089812756,
+          "seconds": 3.2193704169476405,
+          "stopped": 2
+        },
+        {
+          "inputs": "d823f8dbf88c071bddd636ac810228d0d816c04b379bf1a9026987f844c82ee7",
+          "outputs": "47d899cdb6ac4f3182173faaa1f150d4bcbe3d9038307b75b8ab8381108f6a6f",
+          "rows": 1,
+          "steps": 27,
+          "prefill_s": 1.1037145419977605,
+          "seconds": 1.8874070829479024,
+          "stopped": 1
+        },
+        {
+          "inputs": "742be9b24eb3838ddd842325a0d3e7c0f765e3816401f394751240c51d52a4bd",
+          "outputs": "76c97f374ffd5d881d9889cc284fe9bb845757f7db12d3c365562b6dfa1da5d5",
+          "rows": 1,
+          "steps": 24,
+          "prefill_s": 1.0999088330427185,
+          "seconds": 1.742489582975395,
+          "stopped": 1
+        }
+      ],
+      "seconds": 15.085777665954083,
+      "passed": 1
+    }
+  ],
+  "invalid": "Port 8300 reports normal memory and fair thermal state"
+}

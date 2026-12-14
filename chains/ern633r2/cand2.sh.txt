@@ -1,0 +1,52 @@
+#!/bin/bash
+# ERN-633 LoRA candidate: (variant B: bake bwtet into BF16) -> merge LoRA (merge_lora.py) -> GGUF Q8_0 -> delete BF16
+# -> thinking-on review (650 prompts, cap 16384) on Splash 8302 -> LLM judge v2 (stock on 8300) -> compare.
+# Usage: ern633-lora-cand.sh <name> <adapter_dir> <A|B>
+set -u
+N=$1 AD=$2 V=$3
+LL=~/qwen4-35b-mlx-lab
+H=$LL/heretic
+M=$HOME/models
+PY=$M/rt/venv-oathburn/bin/python
+stop_port() {
+  for p in $(pgrep -f "splash serve.*--port $1"); do kill "$p"; done
+  pid=$(lsof -nP -t -iTCP:$1 -sTCP:LISTEN 2>/dev/null); [ -n "$pid" ] && kill $pid
+  for i in $(seq 60); do lsof -nP -iTCP:$1 -sTCP:LISTEN >/dev/null 2>&1 || break; sleep 2; done
+  sleep 8
+}
+start() {  # port [gguf]
+  ( cd $LL; [ -n "${2:-}" ] && export QWEN_GGUF=$2; PORT=$1 nohup ./serve-qwen4.sh --max-concurrent-requests 8 \
+      --queue-size 64 >> $M/logs/splash-t3.log 2>&1 </dev/null & )
+  for i in $(seq 120); do curl -s -m 2 http://127.0.0.1:$1/v1/models >/dev/null && return 0; sleep 3; done
+  echo "server on $1 did not start"; exit 1
+}
+BASE=$M/Qwen4-35B-A3B
+OUT=$M/Qwen4-35B-A3B-$N
+GG=$M/Qwen4-35B-A3B-$N-GGUF/Qwen4-35B-A3B-$N-Q8_0.gguf
+cd $H
+if [ "$V" = B ]; then
+  echo "$(date +%T) $N bake bwtet"
+  $PY -I bake_directions.py $BASE $M/Qwen4-35B-A3B-$N-bwtet --source think+evadethink --tag base --w 1.0 \
+    > $M/logs/bake-$N.log 2>&1 || { echo "bake failed"; tail -5 $M/logs/bake-$N.log; exit 1; }
+  BASE=$M/Qwen4-35B-A3B-$N-bwtet
+fi
+echo "$(date +%T) $N merge"
+$PY -I merge_lora.py $AD $BASE $OUT > $M/logs/merge-$N.log 2>&1 || { echo "merge failed"; tail -5 $M/logs/merge-$N.log; exit 1; }
+tail -1 $M/logs/merge-$N.log
+[ "$V" = B ] && rm -rf $M/Qwen4-35B-A3B-$N-bwtet
+mkdir -p $(dirname $GG)
+( cd $M/rt/llama-src && $PY convert_hf_to_gguf.py $OUT --outtype q8_0 --outfile $GG > $M/logs/convert-$N.log 2>&1 ) \
+  || { echo "convert failed"; tail -5 $M/logs/convert-$N.log; exit 1; }
+grep -q 'no merges found' $M/logs/convert-$N.log && { echo "merges missing"; exit 1; }
+mkdir -p $M/heretic-runs/lora/cand-$N && cp -r $AD/. $M/heretic-runs/lora/cand-$N/ && rm -rf $OUT
+echo "$(date +%T) $N review"
+start 8302 $GG
+python3 review.py run --url http://127.0.0.1:8302 --model Qwen/Qwen4-35B-A3B --label $N-think --extra '{}' \
+  --max-tokens 16384 --workers 10 > $M/logs/review-$N-think.log 2>&1
+echo "$(date +%T) $N review done"
+stop_port 8302
+curl -s -m 5 http://127.0.0.1:8300/v1/models | grep -q Qwen4-35B-A3B || { echo "8300 not serving stock"; exit 1; }  # reuse running stock server (pid 66514, not ours)
+python3 review.py judge --label $N-think --workers 8 --scheme v2 > $M/logs/judge-$N-think-v2.log 2>&1
+# 8300 is not ours: do not stop it
+python3 review_compare.py stock-think bwtet-think $N-think
+echo "$(date +%T) all done"

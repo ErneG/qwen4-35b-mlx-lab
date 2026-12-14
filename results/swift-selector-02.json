@@ -1,0 +1,242 @@
+{
+  "swift_revision": "b4be5d497ee6c2ac6312aa32f88fdfead364422e",
+  "draft": "Qwen4-35B-A3B-Dflash2",
+  "seed": 1412,
+  "rank": 32,
+  "effort": "xhigh",
+  "width": 8,
+  "epochs": 2,
+  "length": 96,
+  "prefix_loss": true,
+  "train_prompts": 24,
+  "held_out_prompts": 8,
+  "prompt_hash": "1d9325abdd36fe0431bc0aa98dd243fb00667f4f15171c8fbb43bbe66599013b",
+  "training_blocks": 552,
+  "replay_before": {
+    "blocks": 184,
+    "accepted_mean": 2.6847826086956523,
+    "oracle_mean": 4.711956521739131
+  },
+  "replay_after": {
+    "blocks": 184,
+    "accepted_mean": 2.782608695652174,
+    "oracle_mean": 4.711956521739131
+  },
+  "adapter_sha256": "627d485048e5ea607374bf71c5e661764ce8c52aba1660de4fb7a70e89ca0b55",
+  "live": {
+    "before": {
+      "exact": 8,
+      "tokens_per_cycle": 2.5850340136054424,
+      "tokens_per_second": 45.486551201451306,
+      "rows": [
+        {
+          "cycles": 34,
+          "seconds": 1.9135001660324633,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 40,
+          "seconds": 2.224857792025432,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 38,
+          "seconds": 2.1357965829083696,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 35,
+          "seconds": 1.9949415419250727,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 31,
+          "seconds": 1.7286396250128746,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 39,
+          "seconds": 2.3677904999349266,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 37,
+          "seconds": 2.0378196659730747,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 40,
+          "seconds": 2.3048894160892814,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        }
+      ]
+    },
+    "trained": {
+      "exact": 8,
+      "tokens_per_cycle": 2.524916943521595,
+      "tokens_per_second": 48.748277852783005,
+      "rows": [
+        {
+          "cycles": 38,
+          "seconds": 1.9210259170504287,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 42,
+          "seconds": 2.191923666978255,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 36,
+          "seconds": 1.8784636249765754,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 36,
+          "seconds": 1.8508112500421703,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 32,
+          "seconds": 1.6864666669862345,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 37,
+          "seconds": 1.9503430830081925,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 38,
+          "seconds": 1.9907571249641478,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 42,
+          "seconds": 2.120502999983728,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        }
+      ]
+    },
+    "after": {
+      "exact": 8,
+      "tokens_per_cycle": 2.5850340136054424,
+      "tokens_per_second": 53.79696025279511,
+      "rows": [
+        {
+          "cycles": 34,
+          "seconds": 1.6044402499683201,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 40,
+          "seconds": 1.8866912920493633,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 38,
+          "seconds": 1.8364908329676837,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 35,
+          "seconds": 1.6812664589378983,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 31,
+          "seconds": 1.5680791669292375,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 39,
+          "seconds": 1.9094949999125674,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 37,
+          "seconds": 1.7541741660097614,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        },
+        {
+          "cycles": 40,
+          "seconds": 1.88655508402735,
+          "timed_tokens": 95,
+          "exact": true,
+          "matches_control": true,
+          "first_difference": null
+        }
+      ]
+    }
+  },
+  "decision": "Keep the original drafter. All prefixes matched, but the trained variant used seven more cycles."
+}

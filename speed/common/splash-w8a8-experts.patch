@@ -1,0 +1,44 @@
+diff --git a/runtime/metal/abi/QuantFormat.h b/runtime/metal/abi/QuantFormat.h
+index 6119a59..277a871 100644
+--- a/runtime/metal/abi/QuantFormat.h
++++ b/runtime/metal/abi/QuantFormat.h
+@@ -293,13 +293,9 @@ inline constexpr bool quant_prefill_int8_format(uint32_t format) {
+   return false QUANT_PREFILL_INT8_FORMATS(QUANT_PREFILL_INT8_IS);
+ #undef QUANT_PREFILL_INT8_IS
+ }
+-// Whether the MoE experts' int8 prefill passes (kernels/shared/moe_int8.metal
+-// moe_expert_int8_*) take a format: MLX affine 4 and 5 bits in groups of 64.
+-// Not Q8_0 or af8g64, which the dense tile takes: no real model has run 8-bit
+-// experts on these passes, and their six routes an expert (ops::selectMoe)
+-// were measured on af4g64.
++// The routed prefill passes instantiate the same formats as the dense tile.
+ inline constexpr bool quant_moe_int8_format(uint32_t format) {
+-  return format == GGUF_FMT_AF4G64 || format == GGUF_FMT_AF5G64;
++  return quant_prefill_int8_format(format);
+ }
+ // The MLX affine format of b bits in groups of g; GGUF_FMT_COUNT when none
+ // (QUANT_AFFINE_TYPE holds b and g in a byte each).
+diff --git a/runtime/metal/kernels/shared/moe_int8.metal b/runtime/metal/kernels/shared/moe_int8.metal
+index ec473a4..da50a55 100644
+--- a/runtime/metal/kernels/shared/moe_int8.metal
++++ b/runtime/metal/kernels/shared/moe_int8.metal
+@@ -1,6 +1,6 @@
+ // The MoE experts' prefill passes on int8 activations (ops/MoE.cpp): the dense prefill's int8 tile
+ // (kernels/common/gguf_prefill_int8_tile.h) over the grouping's tiles (kernels/shared/moe.metal), each tile's expert
+-// reached as the staged passes reach it (moe_gguf_segment), in af4g64 or af5g64 (quant_moe_int8_format).
++// reached as the staged passes reach it (moe_gguf_segment), in the formats quant_moe_int8_format accepts.
+ #include "metal/abi/MoE.h"
+ #include "metal/kernels/common/gguf_prefill_int8_tile.h"
+ #include "metal/kernels/common/moe_expert_slab.h"
+@@ -75,8 +75,7 @@ using MoeExpertInt8Kernel = void(device const char *, device const float2 *, dev
+       moe_expert_int8<F, EpUpWithGate, Shared, 1>;                                                                   \
+   template [[host_name("moe_expert_int8_" #f "_down" suffix)]] kernel MoeExpertInt8Kernel                            \
+       moe_expert_int8<F, EpNone, Shared, 2>;
+-MOE_EXPERT_INT8(GGUF_FMT_AF4G64, af4g64, 1, "")
+-MOE_EXPERT_INT8(GGUF_FMT_AF5G64, af5g64, 1, "")
+-MOE_EXPERT_INT8(GGUF_FMT_AF4G64, af4g64, 2, "_s2")
+-MOE_EXPERT_INT8(GGUF_FMT_AF5G64, af5g64, 2, "_s2")
++#define INSTANTIATE_MOE_EXPERT_INT8(F, f) MOE_EXPERT_INT8(F, f, 1, "") MOE_EXPERT_INT8(F, f, 2, "_s2")
++QUANT_PREFILL_INT8_FORMATS(INSTANTIATE_MOE_EXPERT_INT8)
++#undef INSTANTIATE_MOE_EXPERT_INT8
+ #undef MOE_EXPERT_INT8

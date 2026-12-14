@@ -1,0 +1,344 @@
+{
+  "suite": "6",
+  "runs": [
+    {
+      "mode": "greedy",
+      "rows": [
+        {
+          "id": "math-0",
+          "ok": true
+        },
+        {
+          "id": "python-1",
+          "ok": true
+        },
+        {
+          "id": "math-2",
+          "ok": true
+        },
+        {
+          "id": "python-3",
+          "ok": false
+        },
+        {
+          "id": "math-4",
+          "ok": true
+        },
+        {
+          "id": "python-5",
+          "ok": true
+        },
+        {
+          "id": "math-6",
+          "ok": true
+        },
+        {
+          "id": "python-7",
+          "ok": true
+        },
+        {
+          "id": "math-8",
+          "ok": true
+        },
+        {
+          "id": "python-9",
+          "ok": true
+        },
+        {
+          "id": "math-10",
+          "ok": true
+        },
+        {
+          "id": "python-11",
+          "ok": true
+        },
+        {
+          "id": "held-collatz2-L1-1",
+          "ok": true
+        },
+        {
+          "id": "held-collatz2-L2-1",
+          "ok": true
+        },
+        {
+          "id": "held-dice3-L1-1",
+          "ok": true
+        },
+        {
+          "id": "held-dice3-L2-1",
+          "ok": true
+        },
+        {
+          "id": "held-order2-L1-1",
+          "ok": true
+        },
+        {
+          "id": "held-order2-L2-1",
+          "ok": true
+        },
+        {
+          "id": "held-paths2-L1-1",
+          "ok": true
+        },
+        {
+          "id": "held-paths2-L2-1",
+          "ok": true
+        },
+        {
+          "id": "edit",
+          "ok": true
+        },
+        {
+          "id": "repair",
+          "ok": true
+        },
+        {
+          "id": "multi-file",
+          "ok": true
+        },
+        {
+          "id": "cold",
+          "ok": true
+        },
+        {
+          "id": "warm",
+          "ok": true
+        },
+        {
+          "id": "json",
+          "ok": true
+        },
+        {
+          "id": "csv",
+          "ok": true
+        },
+        {
+          "id": "expression",
+          "ok": true
+        },
+        {
+          "id": "fix",
+          "ok": true
+        },
+        {
+          "id": "tool",
+          "ok": true
+        },
+        {
+          "id": "tool/release-13",
+          "ok": true
+        },
+        {
+          "id": "tool/docs",
+          "ok": true
+        }
+      ],
+      "turns": [
+        {
+          "inputs": "996694a0bf591e1dd639e664111e893ed3a94db9d4f2a2e6dadd093ee2658ae1",
+          "outputs": "2df169b39a74bca25b451ac19f5fb786e858d6d7c3ecc68fffc72b1e20ff73e3",
+          "rows": 30,
+          "steps": 2708,
+          "prefill_s": 9.705791000043973,
+          "seconds": 127.20323304203339,
+          "stopped": 30
+        },
+        {
+          "inputs": "94bcccb5850c5caf22ec966a082e9defaecd9326bf7e3a6ed63ae697918b3c3f",
+          "outputs": "aa6370fda0d0b542789c62ca5e535b37297c6b923481035c805f5eac3dc2e1c7",
+          "rows": 2,
+          "steps": 63,
+          "prefill_s": 16.277238958049566,
+          "seconds": 20.008712667040527,
+          "stopped": 2
+        },
+        {
+          "inputs": "1b8fc903b630deb82ae2829334f1d225302f955676ae0f4013c97f9695c2112d",
+          "outputs": "09ac9f8dd3efb448f882e2a2e1bd7f4b99844dc18fc41e0d701a07ce078490d8",
+          "rows": 3,
+          "steps": 46,
+          "prefill_s": 1.2545906659215689,
+          "seconds": 3.1006520829396322,
+          "stopped": 3
+        }
+      ],
+      "seconds": 150.76426275004633,
+      "passed": 31,
+      "pair": 0
+    },
+    {
+      "mode": "pipeline",
+      "rows": [
+        {
+          "id": "math-0",
+          "ok": true
+        },
+        {
+          "id": "python-1",
+          "ok": true
+        },
+        {
+          "id": "math-2",
+          "ok": true
+        },
+        {
+          "id": "python-3",
+          "ok": false
+        },
+        {
+          "id": "math-4",
+          "ok": true
+        },
+        {
+          "id": "python-5",
+          "ok": true
+        },
+        {
+          "id": "math-6",
+          "ok": true
+        },
+        {
+          "id": "python-7",
+          "ok": true
+        },
+        {
+          "id": "math-8",
+          "ok": true
+        },
+        {
+          "id": "python-9",
+          "ok": true
+        },
+        {
+          "id": "math-10",
+          "ok": true
+        },
+        {
+          "id": "python-11",
+          "ok": true
+        },
+        {
+          "id": "held-collatz2-L1-1",
+          "ok": true
+        },
+        {
+          "id": "held-collatz2-L2-1",
+          "ok": true
+        },
+        {
+          "id": "held-dice3-L1-1",
+          "ok": true
+        },
+        {
+          "id": "held-dice3-L2-1",
+          "ok": true
+        },
+        {
+          "id": "held-order2-L1-1",
+          "ok": true
+        },
+        {
+          "id": "held-order2-L2-1",
+          "ok": true
+        },
+        {
+          "id": "held-paths2-L1-1",
+          "ok": true
+        },
+        {
+          "id": "held-paths2-L2-1",
+          "ok": true
+        },
+        {
+          "id": "edit",
+          "ok": true
+        },
+        {
+          "id": "repair",
+          "ok": true
+        },
+        {
+          "id": "multi-file",
+          "ok": true
+        },
+        {
+          "id": "cold",
+          "ok": true
+        },
+        {
+          "id": "warm",
+          "ok": true
+        },
+        {
+          "id": "json",
+          "ok": true
+        },
+        {
+          "id": "csv",
+          "ok": true
+        },
+        {
+          "id": "expression",
+          "ok": true
+        },
+        {
+          "id": "fix",
+          "ok": true
+        },
+        {
+          "id": "tool",
+          "ok": true
+        },
+        {
+          "id": "tool/release-13",
+          "ok": true
+        },
+        {
+          "id": "tool/docs",
+          "ok": true
+        }
+      ],
+      "turns": [
+        {
+          "inputs": "996694a0bf591e1dd639e664111e893ed3a94db9d4f2a2e6dadd093ee2658ae1",
+          "outputs": "2df169b39a74bca25b451ac19f5fb786e858d6d7c3ecc68fffc72b1e20ff73e3",
+          "rows": 30,
+          "steps": 2708,
+          "prefill_s": 5.288317958009429,
+          "seconds": 106.36687341693323,
+          "stopped": 30
+        },
+        {
+          "inputs": "94bcccb5850c5caf22ec966a082e9defaecd9326bf7e3a6ed63ae697918b3c3f",
+          "outputs": "aa6370fda0d0b542789c62ca5e535b37297c6b923481035c805f5eac3dc2e1c7",
+          "rows": 2,
+          "steps": 63,
+          "prefill_s": 6.90629912505392,
+          "seconds": 9.752031792071648,
+          "stopped": 2
+        },
+        {
+          "inputs": "1b8fc903b630deb82ae2829334f1d225302f955676ae0f4013c97f9695c2112d",
+          "outputs": "09ac9f8dd3efb448f882e2a2e1bd7f4b99844dc18fc41e0d701a07ce078490d8",
+          "rows": 3,
+          "steps": 46,
+          "prefill_s": 0.9925182500155643,
+          "seconds": 2.4880405419971794,
+          "stopped": 3
+        }
+      ],
+      "seconds": 119.12235804193188,
+      "passed": 31,
+      "pair": 0
+    }
+  ],
+  "deploy": false,
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "identical": true
+}

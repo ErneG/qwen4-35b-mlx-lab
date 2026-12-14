@@ -1,0 +1,19 @@
+#!/bin/bash
+# ERN-633 round 2 chain 6: after chain 5, MLX judge v2 on the Splash answers of stock-think and bwtet-think
+# (separates judge differences from generation differences in the engine gate).
+set -u
+cd ~/qwen4-35b-mlx-lab
+PY=~/models/rt/venv-mlx/bin/python
+GL=~/models/rt/gpu-lock
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+L=~/models/logs
+W=20
+while pgrep -f /tmp/ern633r2/chain5.sh >/dev/null; do sleep $W; done
+for M in stock bwtet; do
+  [ -e ~/models/rt/pause ] && { echo "$(date +%T) halt"; exit 0; }
+  [ -e results/review-mlxjudge-$M-think.json ] && continue
+  echo "$(date +%T) mlx judge on splash $M"
+  $GL $PY heretic/mlx_review.py judge --label mlxjudge-$M-think --source-label $M-think \
+    >> $L/ern633-r2-mlxjudge-$M.log 2>&1 || echo "judge $M failed"
+done
+echo "$(date +%T) chain6 done"

@@ -1,0 +1,6 @@
+{"mode": "fixed", "width": 32, "quantum": 32, "useful_tokens": 1380342, "computed_tokens": 6357982, "steps": 200196, "seconds": 15459.178087357253, "effective_tok_s": 89.28948176933574}
+{"mode": "compact", "width": 32, "quantum": 32, "useful_tokens": 1380342, "computed_tokens": 1390208, "steps": 200448, "seconds": 7380.755903809886, "effective_tok_s": 187.0190557700843}
+{"mode": "refill", "width": 32, "quantum": 32, "useful_tokens": 1380342, "computed_tokens": 1390208, "steps": 56544, "seconds": 3710.0965176654495, "effective_tok_s": 372.0501591879259}
+{"mode": "fixed", "width": 64, "quantum": 32, "useful_tokens": 1380342, "computed_tokens": 7902974, "steps": 125336, "seconds": 15049.392688496302, "effective_tok_s": 91.72077761351315}
+{"mode": "compact", "width": 64, "quantum": 32, "useful_tokens": 1380342, "computed_tokens": 1390208, "steps": 125440, "seconds": 5387.273960996978, "effective_tok_s": 256.2227222883894}
+{"mode": "refill", "width": 64, "quantum": 32, "useful_tokens": 1380342, "computed_tokens": 1390208, "steps": 35936, "seconds": 3022.0357968197213, "effective_tok_s": 456.75898394473717}

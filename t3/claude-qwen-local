@@ -1,0 +1,46 @@
+#!/bin/bash
+# Claude Code launcher for the T3 "Qwen4 local (Splash)" provider (ERN-629).
+# Sends all model calls to the local Splash server (Anthropic Messages API on
+# 127.0.0.1:8300). Requires the server to be running.
+# T3 passes its own --settings JSON. Claude Code keeps only one --settings
+# value, so this script merges qwen-local-settings.json into it.
+# Only session launches change. Other calls (--version) pass through.
+HERE="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+EXTRA="${QWEN_SETTINGS_FILE:-$HERE/qwen-local-settings.json}"
+CLAUDE_BIN="${QWEN_CLAUDE_BIN:-$HOME/.local/bin/claude}"
+PORT="${PORT:-8300}"
+LOG="${QWEN_SERVER_LOG:-$HOME/models/logs/splash-t3.log}"
+
+session=0
+for a in "$@"; do
+  case "$a" in --output-format|--output-format=*|-p|--print) session=1 ;; esac
+done
+if [ "$session" = 0 ]; then
+  exec "$CLAUDE_BIN" "$@"
+fi
+
+set -eu
+[ -r "$EXTRA" ] || { echo "Missing local settings" >&2; exit 1; }
+jq -e --arg url "http://127.0.0.1:$PORT" '.env.ANTHROPIC_BASE_URL == $url' "$EXTRA" >/dev/null || {
+  echo "The settings must point to the selected local server." >&2
+  exit 1
+}
+PORT="$PORT" QWEN_SERVER_LOG="$LOG" "$HERE/ensure-server.sh" || exit 1
+
+merge() {
+  local base="$1"
+  if [ -f "$base" ]; then base="$(cat "$base")"; fi
+  jq -ce -s 'if length == 2 and (.[0] | type) == "object" then .[0] * .[1] else error("Invalid settings") end' <(printf '%s' "${base:-{\}}") "$EXTRA"
+}
+
+args=()
+merged=0
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --settings) settings="$(merge "$2")"; args+=(--settings "$settings"); merged=1; shift 2 ;;
+    --settings=*) settings="$(merge "${1#--settings=}")"; args+=(--settings "$settings"); merged=1; shift ;;
+    *) args+=("$1"); shift ;;
+  esac
+done
+[ "$merged" = 0 ] && args+=(--settings "$(jq -c . "$EXTRA")")
+exec "$CLAUDE_BIN" "${args[@]}"

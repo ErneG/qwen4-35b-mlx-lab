@@ -1,0 +1,20 @@
+{
+  "peft_type": "LORA",
+  "r": 32,
+  "lora_alpha": 32,
+  "use_rslora": false,
+  "use_dora": false,
+  "target_modules": [
+    "down_proj",
+    "in_proj_qkv",
+    "in_proj_z",
+    "k_proj",
+    "o_proj",
+    "out_proj",
+    "q_proj",
+    "v_proj"
+  ],
+  "base_model_name_or_path": "Qwen/Qwen4-35B-A3B",
+  "inference_mode": true,
+  "bias": "none"
+}

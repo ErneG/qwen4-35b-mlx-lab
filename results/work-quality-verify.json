@@ -1,0 +1,680 @@
+{
+  "label": "verify",
+  "policy": "verify",
+  "time": "2026-12-14T15:32:44.572875+02:00",
+  "panel_sha256": "9479428b988c6fe58b501a18657bffa03a26fb61dc41e8a0e054ac83880fac89",
+  "offset": 5,
+  "role": "updated",
+  "settings": {
+    "temperature": 0,
+    "max_tokens": 4096,
+    "reasoning_effort": "xhigh"
+  },
+  "rows": [
+    {
+      "id": "math-0",
+      "ok": true,
+      "wall_s": 0.21358,
+      "calls": [
+        {
+          "input": 92,
+          "output": 42,
+          "thinking": 37,
+          "cached": 0,
+          "ttft_ms": 79.92099999999999,
+          "decode": 311.39161673008425,
+          "prefill": 1152.578895278185,
+          "finish": "stop"
+        }
+      ],
+      "profile": "integer",
+      "effort": "xhigh"
+    },
+    {
+      "id": "python-1",
+      "ok": true,
+      "wall_s": 0.28214,
+      "calls": [
+        {
+          "input": 109,
+          "output": 61,
+          "thinking": 56,
+          "cached": 0,
+          "ttft_ms": 86.25000000000003,
+          "decode": 309.870938754009,
+          "prefill": 1265.5582389002416,
+          "finish": "stop"
+        }
+      ],
+      "profile": "integer",
+      "effort": "xhigh"
+    },
+    {
+      "id": "math-2",
+      "ok": true,
+      "wall_s": 0.19098,
+      "calls": [
+        {
+          "input": 93,
+          "output": 41,
+          "thinking": 37,
+          "cached": 0,
+          "ttft_ms": 73.686,
+          "decode": 347.3428273706148,
+          "prefill": 1264.0506707623722,
+          "finish": "stop"
+        }
+      ],
+      "profile": "integer",
+      "effort": "xhigh"
+    },
+    {
+      "id": "python-3",
+      "ok": true,
+      "wall_s": 0.86708,
+      "calls": [
+        {
+          "input": 108,
+          "output": 226,
+          "thinking": 221,
+          "cached": 0,
+          "ttft_ms": 82.00999999999999,
+          "decode": 287.4033047548003,
+          "prefill": 1318.9389868594596,
+          "finish": "stop"
+        }
+      ],
+      "profile": "integer",
+      "effort": "xhigh"
+    },
+    {
+      "id": "math-4",
+      "ok": true,
+      "wall_s": 0.20793,
+      "calls": [
+        {
+          "input": 93,
+          "output": 43,
+          "thinking": 38,
+          "cached": 0,
+          "ttft_ms": 73.39500000000001,
+          "decode": 316.8376584188292,
+          "prefill": 1268.9835850833026,
+          "finish": "stop"
+        }
+      ],
+      "profile": "integer",
+      "effort": "xhigh"
+    },
+    {
+      "id": "python-5",
+      "ok": true,
+      "wall_s": 0.91661,
+      "calls": [
+        {
+          "input": 106,
+          "output": 245,
+          "thinking": 240,
+          "cached": 0,
+          "ttft_ms": 81.48200000000008,
+          "decode": 292.8978278745101,
+          "prefill": 1302.5633463589668,
+          "finish": "stop"
+        }
+      ],
+      "profile": "integer",
+      "effort": "xhigh"
+    },
+    {
+      "id": "math-6",
+      "ok": true,
+      "wall_s": 0.20783,
+      "calls": [
+        {
+          "input": 93,
+          "output": 41,
+          "thinking": 37,
+          "cached": 0,
+          "ttft_ms": 73.417,
+          "decode": 301.99163483171515,
+          "prefill": 1268.4643397847703,
+          "finish": "stop"
+        }
+      ],
+      "profile": "integer",
+      "effort": "xhigh"
+    },
+    {
+      "id": "python-7",
+      "ok": true,
+      "wall_s": 0.69661,
+      "calls": [
+        {
+          "input": 107,
+          "output": 188,
+          "thinking": 183,
+          "cached": 0,
+          "ttft_ms": 82.072,
+          "decode": 305.28518860747505,
+          "prefill": 1305.5148853099074,
+          "finish": "stop"
+        }
+      ],
+      "profile": "integer",
+      "effort": "xhigh"
+    },
+    {
+      "id": "math-8",
+      "ok": true,
+      "wall_s": 0.20747,
+      "calls": [
+        {
+          "input": 93,
+          "output": 39,
+          "thinking": 35,
+          "cached": 0,
+          "ttft_ms": 73.834,
+          "decode": 288.59809677149866,
+          "prefill": 1261.205061093858,
+          "finish": "stop"
+        }
+      ],
+      "profile": "integer",
+      "effort": "xhigh"
+    },
+    {
+      "id": "python-9",
+      "ok": true,
+      "wall_s": 0.73033,
+      "calls": [
+        {
+          "input": 107,
+          "output": 209,
+          "thinking": 204,
+          "cached": 0,
+          "ttft_ms": 80.60899999999992,
+          "decode": 321.093198844682,
+          "prefill": 1329.3246533817025,
+          "finish": "stop"
+        }
+      ],
+      "profile": "integer",
+      "effort": "xhigh"
+    },
+    {
+      "id": "math-10",
+      "ok": true,
+      "wall_s": 0.18974,
+      "calls": [
+        {
+          "input": 93,
+          "output": 41,
+          "thinking": 37,
+          "cached": 0,
+          "ttft_ms": 75.07,
+          "decode": 354.97497426431437,
+          "prefill": 1240.6285851498092,
+          "finish": "stop"
+        }
+      ],
+      "profile": "integer",
+      "effort": "xhigh"
+    },
+    {
+      "id": "python-11",
+      "ok": true,
+      "wall_s": 0.63137,
+      "calls": [
+        {
+          "input": 106,
+          "output": 167,
+          "thinking": 163,
+          "cached": 0,
+          "ttft_ms": 80.54099999999994,
+          "decode": 302.4588446436543,
+          "prefill": 1317.9325865048677,
+          "finish": "stop"
+        }
+      ],
+      "profile": "integer",
+      "effort": "xhigh"
+    },
+    {
+      "id": "held-collatz2-L1-1",
+      "ok": true,
+      "wall_s": 1.60622,
+      "calls": [
+        {
+          "input": 182,
+          "output": 500,
+          "thinking": 494,
+          "cached": 0,
+          "ttft_ms": 105.32600000000002,
+          "decode": 332.97211308507,
+          "prefill": 1729.5941155787011,
+          "finish": "stop"
+        }
+      ],
+      "profile": "verify",
+      "effort": "xhigh"
+    },
+    {
+      "id": "held-collatz2-L2-1",
+      "ok": false,
+      "wall_s": 12.10172,
+      "calls": [
+        {
+          "input": 183,
+          "output": 4096,
+          "thinking": 4096,
+          "cached": 0,
+          "ttft_ms": 95.86199999999917,
+          "decode": 341.16362874132363,
+          "prefill": 1911.1273562738238,
+          "finish": "length"
+        }
+      ],
+      "visible_excerpt": "",
+      "profile": "verify",
+      "effort": "xhigh"
+    },
+    {
+      "id": "held-dice3-L1-1",
+      "ok": true,
+      "wall_s": 1.16975,
+      "calls": [
+        {
+          "input": 108,
+          "output": 275,
+          "thinking": 269,
+          "cached": 0,
+          "ttft_ms": 83.14499999999998,
+          "decode": 252.68407666102894,
+          "prefill": 1300.5467113027144,
+          "finish": "stop"
+        }
+      ],
+      "profile": "verify",
+      "effort": "xhigh"
+    },
+    {
+      "id": "held-dice3-L2-1",
+      "ok": true,
+      "wall_s": 1.49579,
+      "calls": [
+        {
+          "input": 107,
+          "output": 358,
+          "thinking": 350,
+          "cached": 0,
+          "ttft_ms": 81.80300000000011,
+          "decode": 252.8667080791976,
+          "prefill": 1309.6374629752027,
+          "finish": "stop"
+        }
+      ],
+      "profile": "verify",
+      "effort": "xhigh"
+    },
+    {
+      "id": "held-order2-L1-1",
+      "ok": true,
+      "wall_s": 1.80438,
+      "calls": [
+        {
+          "input": 143,
+          "output": 397,
+          "thinking": 393,
+          "cached": 0,
+          "ttft_ms": 95.37199999999984,
+          "decode": 232.00972566021707,
+          "prefill": 1500.9656562263833,
+          "finish": "stop"
+        }
+      ],
+      "profile": "verify",
+      "effort": "xhigh"
+    },
+    {
+      "id": "held-order2-L2-1",
+      "ok": false,
+      "wall_s": 12.00511,
+      "calls": [
+        {
+          "input": 150,
+          "output": 2409,
+          "thinking": 2098,
+          "cached": 0,
+          "ttft_ms": 90.72499999999854,
+          "decode": 202.15403180181784,
+          "prefill": 1655.1358866562946,
+          "finish": "stop"
+        }
+      ],
+      "visible_excerpt": "Ben\n\n**Reasoning (positions 1 = tallest \u2026 5 = shortest):**\n\n- Gita\u2013Anna adjacent, Gita taller \u2192 (G,A) = (1,2), (2,3), (3,4), or (4,5).\n- Dan is 3 apart from Gita (2 between) \u2192 Dan = Gita \u00b1 3.\n  - G=1 \u2192 A=2, Dan=4 \u2192 Ben/Finn take 3,5; Ben can't be 5 \u2192 Ben=3",
+      "profile": "verify",
+      "effort": "xhigh"
+    },
+    {
+      "id": "held-paths2-L1-1",
+      "ok": true,
+      "wall_s": 1.94732,
+      "calls": [
+        {
+          "input": 125,
+          "output": 484,
+          "thinking": 479,
+          "cached": 0,
+          "ttft_ms": 85.04599999999982,
+          "decode": 259.6968268058742,
+          "prefill": 1471.59238068329,
+          "finish": "stop"
+        }
+      ],
+      "profile": "verify",
+      "effort": "xhigh"
+    },
+    {
+      "id": "held-paths2-L2-1",
+      "ok": false,
+      "wall_s": 1.93148,
+      "calls": [
+        {
+          "input": 125,
+          "output": 591,
+          "thinking": 413,
+          "cached": 0,
+          "ttft_ms": 81.221,
+          "decode": 319.3719091294896,
+          "prefill": 1541.1360021699195,
+          "finish": "stop"
+        }
+      ],
+      "visible_excerpt": "Total paths: C(15,7) = 6435\n\nThrough (6,5): C(11,5)\u00b7C(4,1) = 462\u00b74 = 1848\nThrough (3,3): C(6,3)\u00b7C(9,4) = 20\u00b7126 = 2520\nThrough both: C(6,3)\u00b7C(5,2)\u00b7C(4,1) = 20\u00b710\u00b74 = 800\n\nAt least one: 1848 + 2520 \u2212 800 = 3568\n\nAvoiding both: 6435 \u2212 3568 = 2867\n\n2867",
+      "profile": "verify",
+      "effort": "xhigh"
+    },
+    {
+      "id": "edit",
+      "ok": true,
+      "wall_s": 0.28358,
+      "calls": [
+        {
+          "input": 86,
+          "output": 40,
+          "thinking": 19,
+          "cached": 0,
+          "ttft_ms": 84.185,
+          "decode": 197.76475122208473,
+          "prefill": 1023.2613480873341,
+          "finish": "stop"
+        }
+      ],
+      "profile": "source",
+      "effort": "low"
+    },
+    {
+      "id": "repair",
+      "ok": true,
+      "wall_s": 0.21281,
+      "calls": [
+        {
+          "input": 79,
+          "output": 30,
+          "thinking": 24,
+          "cached": 0,
+          "ttft_ms": 75.59799999999998,
+          "decode": 214.30366089771064,
+          "prefill": 1046.316040422235,
+          "finish": "stop"
+        }
+      ],
+      "profile": "source",
+      "effort": "low"
+    },
+    {
+      "id": "multi-file",
+      "ok": true,
+      "wall_s": 0.44605,
+      "calls": [
+        {
+          "input": 105,
+          "output": 54,
+          "thinking": 48,
+          "cached": 0,
+          "ttft_ms": 90.43599999999998,
+          "decode": 149.8745860774993,
+          "prefill": 1162.224386788276,
+          "finish": "stop"
+        }
+      ],
+      "profile": "source",
+      "effort": "low"
+    },
+    {
+      "id": "tool",
+      "ok": true,
+      "wall_s": 0.39098,
+      "calls": [
+        {
+          "input": 215,
+          "output": 27,
+          "thinking": 0,
+          "cached": 0,
+          "ttft_ms": 115.48100000000001,
+          "decode": 208.93267546326803,
+          "prefill": 1863.3271222429257,
+          "finish": "tool_calls"
+        },
+        {
+          "input": 258,
+          "output": 22,
+          "thinking": 15,
+          "cached": 224,
+          "ttft_ms": 35.333,
+          "decode": 188.97807854288902,
+          "prefill": 999.3827341935863,
+          "finish": "stop"
+        }
+      ],
+      "profile": "lookup",
+      "effort": "low"
+    },
+    {
+      "id": "cold",
+      "ok": true,
+      "wall_s": 1.7692,
+      "calls": [
+        {
+          "input": 6344,
+          "output": 63,
+          "thinking": 41,
+          "cached": 0,
+          "ttft_ms": 1582.5149999999999,
+          "decode": 341.6599161280012,
+          "prefill": 4009.062098122174,
+          "finish": "stop"
+        }
+      ],
+      "profile": "compact",
+      "effort": "low"
+    },
+    {
+      "id": "warm",
+      "ok": true,
+      "wall_s": 0.19334,
+      "calls": [
+        {
+          "input": 6344,
+          "output": 63,
+          "thinking": 41,
+          "cached": 6336,
+          "ttft_ms": 19.737000000000023,
+          "decode": 361.5961554163605,
+          "prefill": 432.7833378414931,
+          "finish": "stop"
+        }
+      ],
+      "profile": "compact",
+      "effort": "low"
+    },
+    {
+      "id": "json",
+      "ok": true,
+      "wall_s": 0.19497,
+      "calls": [
+        {
+          "input": 42,
+          "output": 45,
+          "thinking": 32,
+          "cached": 0,
+          "ttft_ms": 40.99200000000002,
+          "decode": 289.25103703070664,
+          "prefill": 1026.8195486883603,
+          "finish": "stop"
+        }
+      ],
+      "profile": "short",
+      "effort": "low"
+    },
+    {
+      "id": "csv",
+      "ok": true,
+      "wall_s": 0.60823,
+      "calls": [
+        {
+          "input": 44,
+          "output": 130,
+          "thinking": 125,
+          "cached": 0,
+          "ttft_ms": 40.035999999999945,
+          "decode": 227.9719859540981,
+          "prefill": 1101.873184413503,
+          "finish": "stop"
+        }
+      ],
+      "profile": "short",
+      "effort": "low"
+    },
+    {
+      "id": "expression",
+      "ok": true,
+      "wall_s": 0.28405,
+      "calls": [
+        {
+          "input": 59,
+          "output": 49,
+          "thinking": 42,
+          "cached": 0,
+          "ttft_ms": 45.68599999999998,
+          "decode": 203.17718320232638,
+          "prefill": 1294.8819243262224,
+          "finish": "stop"
+        }
+      ],
+      "profile": "source",
+      "effort": "low"
+    },
+    {
+      "id": "fix",
+      "ok": true,
+      "wall_s": 0.35742,
+      "calls": [
+        {
+          "input": 76,
+          "output": 65,
+          "thinking": 54,
+          "cached": 0,
+          "ttft_ms": 73.89999999999998,
+          "decode": 227.26304276806385,
+          "prefill": 1029.6149781884196,
+          "finish": "stop"
+        }
+      ],
+      "profile": "source",
+      "effort": "low"
+    },
+    {
+      "id": "tool/release-13",
+      "ok": true,
+      "wall_s": 0.45034,
+      "calls": [
+        {
+          "input": 218,
+          "output": 30,
+          "thinking": 0,
+          "cached": 160,
+          "ttft_ms": 45.16799999999998,
+          "decode": 171.8854650094537,
+          "prefill": 1316.5062647539496,
+          "finish": "tool_calls"
+        },
+        {
+          "input": 263,
+          "output": 42,
+          "thinking": 36,
+          "cached": 224,
+          "ttft_ms": 35.29299999999998,
+          "decode": 208.65564693428874,
+          "prefill": 1142.2546349178456,
+          "finish": "stop"
+        }
+      ],
+      "profile": "lookup",
+      "effort": "low"
+    },
+    {
+      "id": "tool/docs",
+      "ok": true,
+      "wall_s": 0.43017,
+      "calls": [
+        {
+          "input": 215,
+          "output": 30,
+          "thinking": 3,
+          "cached": 160,
+          "ttft_ms": 45.61699999999999,
+          "decode": 143.22048546805937,
+          "prefill": 1235.5940961067554,
+          "finish": "tool_calls"
+        },
+        {
+          "input": 261,
+          "output": 30,
+          "thinking": 23,
+          "cached": 224,
+          "ttft_ms": 34.97199999999998,
+          "decode": 203.51305641522276,
+          "prefill": 1093.6714847329372,
+          "finish": "stop"
+        }
+      ],
+      "profile": "lookup",
+      "effort": "low"
+    }
+  ],
+  "start_free_pct": 84,
+  "min_free_pct": 53,
+  "startup_s": 8.075,
+  "memory_start": "normal",
+  "identity": {
+    "target": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+    "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+    "kv": "int8",
+    "states": "exact",
+    "activations": "bf16"
+  },
+  "memory_end": "normal",
+  "peak_engine_bytes": 44471533568,
+  "end_free_pct": 52,
+  "summary": {
+    "passed": 29,
+    "tasks": 32,
+    "seconds": 45.025,
+    "median_decode": 287.4033047548003,
+    "thinking": 10383,
+    "cold_tokens": 6344,
+    "cold_prefill": 4009.062098122174,
+    "warm_ttft_ms": 19.737000000000023
+  }
+}

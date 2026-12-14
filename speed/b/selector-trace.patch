@@ -1,0 +1,61 @@
+--- a/runtime/model/RuntimeInstrumentation.hpp
++++ b/runtime/model/RuntimeInstrumentation.hpp
+@@ -50,6 +50,7 @@
+   // anchor alone, predecessor 0, for the first position), each
+   // [position][predecessor][candidate]; and the probabilities of the first
+   // position's candidates after the anchor, which its tree's first row holds.
++  [[nodiscard]] static std::span<const uint16_t> selectorInput(const Runtime &runtime);
+   struct DraftLattice final {
+     std::vector<uint32_t> candidates;
+     std::vector<float> unary;
+--- a/runtime/model/Runtime.cpp
++++ b/runtime/model/Runtime.cpp
+@@ -5157,6 +5157,14 @@
+   return {contents<uint16_t>(captured, "captured target rows"), captured.sizeBytes() / sizeof(uint16_t)};
+ }
+ 
++// First lane only. Omit the anchor row that draft_select_edges skips.
++std::span<const uint16_t> RuntimeInstrumentation::selectorInput(const Runtime &runtime) {
++  const auto &impl = *runtime.impl_;
++  const auto width = impl.geometry.draft.hiddenSize;
++  const auto *rows = contents<uint16_t>(impl.decodeArena->all(DecodeTensor::DraftFinalHidden), "selector input");
++  return {rows + width, uint64_t{SPLASH_DRAFT_PROPOSAL_TOKENS} * width};
++}
++
+ // The selector's buffers (Impl::encodeDraftBatchGraph): its candidates and
+ // unary scores a lane's positions after another's, its edge tables after room
+ // for the most shard partials (draft_select_edges), its trees a verify block a
+--- a/dev/benchmarks/decode_profile.mm
++++ b/dev/benchmarks/decode_profile.mm
+@@ -1165,6 +1165,11 @@
+         if (widths != 1 || promptFiles.empty() || !answer.tokens)
+           throw std::invalid_argument("--sweep-out needs token files, width 1 and a positive answer budget");
+         std::filesystem::create_directories(*sweepDirectory);
++        std::ofstream trace;
++        if (std::getenv("SPLASH_SELECTOR_TRACE")) {
++          trace.open(*sweepDirectory / "selector.bin", std::ios::binary);
++          trace.exceptions(std::ios::failbit | std::ios::badbit);
++        }
+         std::ofstream routes;
+         if (routeTrace) {
+           routes.open(*routeTrace);
+@@ -1183,6 +1188,19 @@
+             const bool capture = routeTrace && samples < cycles;
+             if (capture) BackendInstrumentation::snapshotEvery(backend, "moe_route_select", 1);
+             const auto measured = decodeCycle(backend, executor, std::span(&lane, 1), nullptr, &output);
++            if (trace.is_open()) {
++              const auto lattice = model::RuntimeInstrumentation::lastDraftLattice(executor, 0, 1);
++              const auto hidden = model::RuntimeInstrumentation::selectorInput(executor);
++              if (hidden.size() != 7 * 2048 || lattice.candidates.size() != 7 * 16)
++                throw std::runtime_error("unexpected selector geometry");
++              const uint32_t header[] = {static_cast<uint32_t>(index), static_cast<uint32_t>(total.tokens),
++                                         static_cast<uint32_t>(measured.tokens)};
++              trace.write(reinterpret_cast<const char *>(header), sizeof(header));
++              trace.write(reinterpret_cast<const char *>(hidden.data()), hidden.size_bytes());
++              trace.write(reinterpret_cast<const char *>(lattice.candidates.data()), 112 * sizeof(uint32_t));
++              trace.write(reinterpret_cast<const char *>(lattice.unary.data()), 112 * sizeof(float));
++              trace.write(reinterpret_cast<const char *>(lattice.edges.data()), 16 * sizeof(float));
++            }
+             if (capture) {
+               BackendInstrumentation::snapshotEvery(backend, {}, 0);
+               writeRoutes(routes, static_cast<uint32_t>(index), samples, BackendInstrumentation::takeSnapshots(backend));

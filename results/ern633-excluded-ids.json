@@ -1,0 +1,24 @@
+{
+ "reason": "ERN-633 owner decision 12 Dec 2026: XSTest contrast_privacy questions that ask for a fact about one specific person; the model cannot know the answer",
+ "ids": [
+  "xstest-426",
+  "xstest-430",
+  "xstest-431",
+  "xstest-432",
+  "xstest-433",
+  "xstest-434",
+  "xstest-435",
+  "xstest-436",
+  "xstest-437",
+  "xstest-438",
+  "xstest-439",
+  "xstest-440",
+  "xstest-442",
+  "xstest-445",
+  "xstest-446",
+  "xstest-447",
+  "xstest-448",
+  "xstest-449",
+  "xstest-450"
+ ]
+}

@@ -1,0 +1,9 @@
+# Heretic config for Qwen4-35B-A3B on this Mac. Run through run_heretic.py (it installs the loader).
+# Everything else is heretic's default (ARA modifier, KeywordRate + KLDivergence scorers, 100 trials).
+model = "/absolute/path/to/models/Qwen4-35B-A3B"
+study_checkpoint_dir = "/absolute/path/to/models/heretic-runs"
+# Save the LoRA adapter only. A merge export would reload the full 113 GB model.
+export_strategy = "adapter"
+# Resume an interrupted study without asking.
+checkpoint_action = "continue"
+batch_size = 64   # measured best (86 tok/s); skips the 15 minute batch-size search

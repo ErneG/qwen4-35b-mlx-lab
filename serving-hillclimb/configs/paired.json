@@ -1,0 +1,41 @@
+{
+  "model": "Qwen/Qwen4-35B-A3B",
+  "draft": "Qwen4-35B-A3B-Dflash2",
+  "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+  "weights": {
+    "original": "Qwen4-35B-A3B-BF16-local/Qwen4-35B-A3B-BF16.gguf",
+    "stock": "Qwen4-35B-A3B-GGUF-local/Qwen4-35B-A3B-Q8_0.gguf",
+    "updated": "Qwen4-35B-A3B-r4-expo40-ls30-GGUF/Qwen4-35B-A3B-r4-expo40-ls30-Q8_0.gguf",
+    "swift": "Swift-Qwen4-35B-A3B-GGUF-local/Swift-Qwen4-35B-A3B-Q8_0.gguf",
+    "swift-A1": "swift-runs/A1/Swift-A1-Q8_0.gguf",
+    "swift-B1": "swift-runs/B1/Swift-B1-Q8_0.gguf",
+    "swift-B1-half": "swift-runs/B1-half/Swift-B1-half-Q8_0.gguf",
+    "swift-Mix": "swift-runs/Mix/Swift-Mix-Q8_0.gguf"
+  },
+  "file_sha256": {
+    "swift-Mix": "183e9c2f3539f9201c4e844fdea6e5f33125a1568f3ccb115b2b9029d1f80c41"
+  },
+  "target_ids": {
+    "stock": "7f9952736ba114719b4afbcf1469229c244ad51a24e0f569d8629870b4ea5ec7",
+    "updated": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+    "swift": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+    "swift-A1": "f81193215d4fc55d93e9277d1b5f4eae6d4f4212c4b8e9abebd6d1fa0185ef1b",
+    "swift-B1": "2cb84aa8b2c2b0045c1f3235b59de890ee9985c85efcfa2a746fdb3d032a7bb7",
+    "swift-B1-half": "2b9397ba3ce48577149fa68c6c1f78c64463dfb8289a0b77b3771ea29457984c",
+    "swift-Mix": "63b1b0ec2be858b715b3dc538aa72281b95f39067bf6f2232c9fb6864259578a"
+  },
+  "experimental_drafts": {
+    "expo-trained": {
+      "role": "updated",
+      "sha256": "074def10fbaa76d6f9067fd19e2baa2bd8c09e2e4efb22f3cbe56e2120372e9d",
+      "target_id": "95b8cbaf5d42a64bfd7c809aa312b892c0aa3f8a4776fffb32df7bbd75720192"
+    }
+  },
+  "settings": {
+    "temperature": 0,
+    "max_tokens": 4096,
+    "reasoning_effort": "high"
+  },
+  "slowdown_limit": 0.03,
+  "swift_revision": "b4be5d497ee6c2ac6312aa32f88fdfead364422e"
+}

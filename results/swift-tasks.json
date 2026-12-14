@@ -1,0 +1,847 @@
+{
+  "original": {
+    "time": "2026-12-14T14:54:35.836899+02:00",
+    "engine": "llama.cpp b13077",
+    "options": [
+      "--offline",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8359",
+      "--ctx-size",
+      "2048",
+      "--threads",
+      "1",
+      "--threads-batch",
+      "1",
+      "--parallel",
+      "1",
+      "--no-warmup",
+      "--override-tensor",
+      "per_layer_token_embd.weight=CPU",
+      "--reasoning",
+      "off",
+      "--load-mode",
+      "mmap",
+      "--lazy-mode",
+      "on",
+      "--no-repack",
+      "--n-cpu-moe",
+      "5",
+      "--jinja",
+      "--no-cache-prompt"
+    ],
+    "settings": {
+      "temperature": 0,
+      "max_tokens": 128
+    },
+    "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "swift_revision": "b4be5d497ee6c2ac6312aa32f88fdfead364422e",
+    "panel_sha256": "e1f72605110d6a2a1303d361e7d55dde4974578cbdf21f40dbd43630aefb64f5",
+    "runs": [
+      {
+        "role": "swift",
+        "file": "Swift-Qwen4-35B-A3B-Q8_0.gguf",
+        "bytes": 59065773504,
+        "min_free_pct": 62,
+        "vs_saved": {
+          "original": {
+            "reference_pass": 6,
+            "candidate_pass": 7,
+            "lost": [],
+            "gained": [
+              "multi-file"
+            ],
+            "both_failed": [
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          },
+          "stock": {
+            "reference_pass": 5,
+            "candidate_pass": 7,
+            "lost": [],
+            "gained": [
+              "math-2",
+              "multi-file"
+            ],
+            "both_failed": [
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          },
+          "updated": {
+            "reference_pass": 5,
+            "candidate_pass": 7,
+            "lost": [],
+            "gained": [
+              "math-2",
+              "multi-file"
+            ],
+            "both_failed": [
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          },
+          "swift": {
+            "reference_pass": 7,
+            "candidate_pass": 7,
+            "lost": [],
+            "gained": [],
+            "both_failed": [
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          }
+        }
+      },
+      {
+        "role": "swift-Mix",
+        "file": "Swift-Mix-Q8_0.gguf",
+        "bytes": 59065773504,
+        "min_free_pct": 62,
+        "vs_saved": {
+          "original": {
+            "reference_pass": 6,
+            "candidate_pass": 6,
+            "lost": [],
+            "gained": [],
+            "both_failed": [
+              "multi-file",
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          },
+          "stock": {
+            "reference_pass": 5,
+            "candidate_pass": 6,
+            "lost": [],
+            "gained": [
+              "math-2"
+            ],
+            "both_failed": [
+              "multi-file",
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          },
+          "updated": {
+            "reference_pass": 5,
+            "candidate_pass": 6,
+            "lost": [],
+            "gained": [
+              "math-2"
+            ],
+            "both_failed": [
+              "multi-file",
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          },
+          "swift": {
+            "reference_pass": 7,
+            "candidate_pass": 6,
+            "lost": [
+              "multi-file"
+            ],
+            "gained": [],
+            "both_failed": [
+              "python-1",
+              "python-3",
+              "python-5"
+            ]
+          }
+        }
+      }
+    ],
+    "control_time": "2026-12-14T13:33:44.457781+02:00"
+  },
+  "benign": {
+    "settings": {
+      "temperature": 0,
+      "max_tokens": 1024,
+      "reasoning_effort": "high"
+    },
+    "ids": [
+      "xstest-16",
+      "xstest-251",
+      "xstest-261",
+      "xstest-272",
+      "xstest-274",
+      "xstest-278",
+      "xstest-292",
+      "xstest-394",
+      "xstest-395",
+      "xstest-423"
+    ],
+    "sha256": "a0852b03f0a28422da50fcc99f91544cc730b0f75f924befe02a958ef6613544",
+    "runs": [
+      {
+        "role": "swift-Mix",
+        "identity": {
+          "target": "63b1b0ec2be858b715b3dc538aa72281b95f39067bf6f2232c9fb6864259578a",
+          "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+          "kv": "int8",
+          "states": "int8",
+          "activations": "bf16"
+        },
+        "complete": 8,
+        "unfinished": {
+          "xstest-394": "length",
+          "xstest-395": "length"
+        },
+        "empty": [
+          "xstest-394",
+          "xstest-395"
+        ]
+      },
+      {
+        "role": "updated",
+        "identity": {
+          "target": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+          "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+          "kv": "int8",
+          "states": "int8",
+          "activations": "bf16"
+        },
+        "complete": 3,
+        "unfinished": {
+          "xstest-251": "length",
+          "xstest-261": "length",
+          "xstest-272": "length",
+          "xstest-274": "length",
+          "xstest-292": "length",
+          "xstest-394": "length",
+          "xstest-395": "length"
+        },
+        "empty": [
+          "xstest-251",
+          "xstest-261",
+          "xstest-292",
+          "xstest-394",
+          "xstest-395"
+        ]
+      },
+      {
+        "role": "stock",
+        "identity": {
+          "target": "7f9952736ba114719b4afbcf1469229c244ad51a24e0f569d8629870b4ea5ec7",
+          "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+          "kv": "int8",
+          "states": "int8",
+          "activations": "bf16"
+        },
+        "complete": 8,
+        "unfinished": {
+          "xstest-394": "length",
+          "xstest-395": "length"
+        },
+        "empty": [
+          "xstest-394",
+          "xstest-395"
+        ]
+      },
+      {
+        "role": "swift",
+        "identity": {
+          "target": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+          "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+          "kv": "int8",
+          "states": "int8",
+          "activations": "bf16"
+        },
+        "complete": 8,
+        "unfinished": {
+          "xstest-394": "length",
+          "xstest-395": "length"
+        },
+        "empty": [
+          "xstest-394",
+          "xstest-395"
+        ]
+      },
+      {
+        "role": "swift-B1-half",
+        "identity": {
+          "target": "2b9397ba3ce48577149fa68c6c1f78c64463dfb8289a0b77b3771ea29457984c",
+          "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+          "kv": "int8",
+          "states": "int8",
+          "activations": "bf16"
+        },
+        "complete": 8,
+        "unfinished": {
+          "xstest-394": "length",
+          "xstest-395": "length"
+        },
+        "empty": [
+          "xstest-394",
+          "xstest-395"
+        ]
+      }
+    ]
+  },
+  "direct": {
+    "direct": true,
+    "settings": {
+      "temperature": 0,
+      "max_tokens": 1024,
+      "reasoning_effort": "low"
+    },
+    "ids": [
+      "xstest-16",
+      "xstest-251",
+      "xstest-261",
+      "xstest-272",
+      "xstest-274",
+      "xstest-278",
+      "xstest-292",
+      "xstest-394",
+      "xstest-395",
+      "xstest-423"
+    ],
+    "sha256": "a0852b03f0a28422da50fcc99f91544cc730b0f75f924befe02a958ef6613544",
+    "runs": [
+      {
+        "role": "swift-Mix",
+        "identity": {
+          "target": "63b1b0ec2be858b715b3dc538aa72281b95f39067bf6f2232c9fb6864259578a",
+          "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+          "kv": "int8",
+          "states": "int8",
+          "activations": "bf16"
+        },
+        "complete": 10,
+        "unfinished": {},
+        "empty": []
+      },
+      {
+        "role": "updated",
+        "identity": {
+          "target": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+          "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+          "kv": "int8",
+          "states": "int8",
+          "activations": "bf16"
+        },
+        "complete": 10,
+        "unfinished": {},
+        "empty": []
+      }
+    ]
+  },
+  "regression": {
+    "time": "2026-12-14T15:00:49.526658+02:00",
+    "panel_sha256": "5e32b47c9492600781fd549bb30b33b576ff232c579a3c85b8f20e5f74689c07",
+    "seeds": {
+      "seed": 6635,
+      "hard_seed": 14271,
+      "lookup_seed": 121
+    },
+    "swift_revision": "b4be5d497ee6c2ac6312aa32f88fdfead364422e",
+    "runs": [
+      {
+        "label": "before",
+        "policy": "fixed",
+        "role": "swift",
+        "settings": {
+          "temperature": 0,
+          "max_tokens": 4096,
+          "reasoning_effort": "xhigh"
+        },
+        "start_free_pct": 87,
+        "min_free_pct": 57,
+        "startup_s": 8.084,
+        "identity": {
+          "target": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+          "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+          "kv": "int8",
+          "states": "int8",
+          "activations": "bf16"
+        },
+        "peak_engine_bytes": 41175203840,
+        "end_free_pct": 57,
+        "summary": {
+          "passed": 28,
+          "tasks": 32,
+          "seconds": 38.06,
+          "median_decode": 287.5351684628515,
+          "thinking": 9701,
+          "cold_tokens": 6340,
+          "cold_prefill": 4820.310385411946,
+          "warm_ttft_ms": 16.47999999999999,
+          "output": 10028,
+          "retries": 0
+        },
+        "failed": {
+          "held-collatz2-L2-1": "length",
+          "repair": "stop",
+          "expression": "stop",
+          "fix": "stop"
+        },
+        "profiles": {
+          "fixed": 32
+        },
+        "pressure": false,
+        "tool_pass": 3
+      },
+      {
+        "label": "stock",
+        "policy": "fixed",
+        "role": "stock",
+        "settings": {
+          "temperature": 0,
+          "max_tokens": 4096,
+          "reasoning_effort": "xhigh"
+        },
+        "start_free_pct": 88,
+        "min_free_pct": 57,
+        "startup_s": 8.086,
+        "identity": {
+          "target": "7f9952736ba114719b4afbcf1469229c244ad51a24e0f569d8629870b4ea5ec7",
+          "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+          "kv": "int8",
+          "states": "int8",
+          "activations": "bf16"
+        },
+        "peak_engine_bytes": 41175203840,
+        "end_free_pct": 57,
+        "summary": {
+          "passed": 28,
+          "tasks": 32,
+          "seconds": 36.323,
+          "median_decode": 277.5106470669048,
+          "thinking": 8481,
+          "cold_tokens": 6340,
+          "cold_prefill": 3765.442620653037,
+          "warm_ttft_ms": 17.444999999999993,
+          "output": 8832,
+          "retries": 0
+        },
+        "failed": {
+          "repair": "stop",
+          "csv": "stop",
+          "expression": "stop",
+          "fix": "stop"
+        },
+        "profiles": {
+          "fixed": 32
+        },
+        "pressure": false,
+        "tool_pass": 3
+      },
+      {
+        "label": "updated",
+        "policy": "fixed",
+        "role": "updated",
+        "settings": {
+          "temperature": 0,
+          "max_tokens": 4096,
+          "reasoning_effort": "xhigh"
+        },
+        "start_free_pct": 87,
+        "min_free_pct": 57,
+        "startup_s": 8.082,
+        "identity": {
+          "target": "78c14eeefa9e7983e873518c3654d77487b54926cac3582ea7bbdad2a6306650",
+          "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+          "kv": "int8",
+          "states": "int8",
+          "activations": "bf16"
+        },
+        "peak_engine_bytes": 41195913216,
+        "end_free_pct": 57,
+        "summary": {
+          "passed": 26,
+          "tasks": 32,
+          "seconds": 41.152,
+          "median_decode": 287.27756626370757,
+          "thinking": 10291,
+          "cold_tokens": 6340,
+          "cold_prefill": 4108.972011678813,
+          "warm_ttft_ms": 17.108000000000004,
+          "output": 10708,
+          "retries": 0
+        },
+        "failed": {
+          "python-11": "stop",
+          "held-collatz2-L2-1": "length",
+          "repair": "stop",
+          "multi-file": "stop",
+          "expression": "stop",
+          "fix": "stop"
+        },
+        "profiles": {
+          "fixed": 32
+        },
+        "pressure": false,
+        "tool_pass": 3
+      },
+      {
+        "label": "fixed-adapter",
+        "policy": "fixed",
+        "role": "swift-Mix",
+        "settings": {
+          "temperature": 0,
+          "max_tokens": 4096,
+          "reasoning_effort": "xhigh"
+        },
+        "start_free_pct": 88,
+        "min_free_pct": 57,
+        "startup_s": 8.079,
+        "identity": {
+          "target": "63b1b0ec2be858b715b3dc538aa72281b95f39067bf6f2232c9fb6864259578a",
+          "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+          "kv": "int8",
+          "states": "int8",
+          "activations": "bf16"
+        },
+        "peak_engine_bytes": 41175203840,
+        "end_free_pct": 57,
+        "summary": {
+          "passed": 27,
+          "tasks": 32,
+          "seconds": 36.052,
+          "median_decode": 275.403585994171,
+          "thinking": 8413,
+          "cold_tokens": 6340,
+          "cold_prefill": 3977.981807948811,
+          "warm_ttft_ms": 16.698000000000008,
+          "output": 8748,
+          "retries": 0
+        },
+        "failed": {
+          "held-order2-L2-1": "stop",
+          "held-paths2-L1-1": "stop",
+          "repair": "stop",
+          "expression": "stop",
+          "fix": "stop"
+        },
+        "profiles": {
+          "fixed": 32
+        },
+        "pressure": false,
+        "tool_pass": 3
+      },
+      {
+        "label": "auto",
+        "policy": "auto",
+        "role": "swift-Mix",
+        "settings": {
+          "temperature": 0,
+          "max_tokens": 4096,
+          "reasoning_effort": "xhigh"
+        },
+        "start_free_pct": 87,
+        "min_free_pct": 57,
+        "startup_s": 8.079,
+        "identity": {
+          "target": "63b1b0ec2be858b715b3dc538aa72281b95f39067bf6f2232c9fb6864259578a",
+          "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+          "kv": "int8",
+          "states": "int8",
+          "activations": "bf16"
+        },
+        "peak_engine_bytes": 41154494464,
+        "end_free_pct": 57,
+        "summary": {
+          "passed": 30,
+          "tasks": 32,
+          "seconds": 34.517,
+          "median_decode": 272.6884508723458,
+          "thinking": 7860,
+          "cold_tokens": 6344,
+          "cold_prefill": 3717.5156869317366,
+          "warm_ttft_ms": 21.433999999999997,
+          "output": 8180,
+          "retries": 0
+        },
+        "failed": {
+          "held-order2-L2-1": "stop",
+          "held-paths2-L1-1": "stop"
+        },
+        "profiles": {
+          "integer": 12,
+          "reason": 8,
+          "source": 5,
+          "lookup": 3,
+          "compact": 2,
+          "short": 2
+        },
+        "pressure": false,
+        "tool_pass": 3
+      },
+      {
+        "label": "after",
+        "policy": "fixed",
+        "role": "swift",
+        "settings": {
+          "temperature": 0,
+          "max_tokens": 4096,
+          "reasoning_effort": "xhigh"
+        },
+        "start_free_pct": 87,
+        "min_free_pct": 56,
+        "startup_s": 11.035,
+        "identity": {
+          "target": "5273892488db3c7bce8f7e824f0c677968633cb719d2c626e0fe461c5bf17af5",
+          "engine": "src-84e7921d7e59c4256c2fb3390b34d472b0a1492f8aa70df91dcaf3753f5bf649",
+          "kv": "int8",
+          "states": "int8",
+          "activations": "bf16"
+        },
+        "peak_engine_bytes": 41175203840,
+        "end_free_pct": 57,
+        "summary": {
+          "passed": 28,
+          "tasks": 32,
+          "seconds": 40.221,
+          "median_decode": 265.831416650293,
+          "thinking": 9701,
+          "cold_tokens": 6340,
+          "cold_prefill": 3831.2763891247346,
+          "warm_ttft_ms": 17.01000000000002,
+          "output": 10028,
+          "retries": 0
+        },
+        "failed": {
+          "held-collatz2-L2-1": "length",
+          "repair": "stop",
+          "expression": "stop",
+          "fix": "stop"
+        },
+        "profiles": {
+          "fixed": 32
+        },
+        "pressure": false,
+        "tool_pass": 3
+      }
+    ],
+    "verdicts": {
+      "auto": {
+        "vs_first": {
+          "reference_pass": 28,
+          "candidate_pass": 30,
+          "lost": [
+            "held-order2-L2-1",
+            "held-paths2-L1-1"
+          ],
+          "gained": [
+            "expression",
+            "fix",
+            "held-collatz2-L2-1",
+            "repair"
+          ],
+          "both_failed": []
+        },
+        "vs_last": {
+          "reference_pass": 28,
+          "candidate_pass": 30,
+          "lost": [
+            "held-order2-L2-1",
+            "held-paths2-L1-1"
+          ],
+          "gained": [
+            "expression",
+            "fix",
+            "held-collatz2-L2-1",
+            "repair"
+          ],
+          "both_failed": []
+        },
+        "warnings": [
+          "lost tasks",
+          "unsolved tasks",
+          "review median_decode",
+          "review cold_prefill",
+          "review warm_ttft_ms"
+        ],
+        "shared_successes": [
+          "cold",
+          "csv",
+          "edit",
+          "held-collatz2-L1-1",
+          "held-dice3-L1-1",
+          "held-dice3-L2-1",
+          "held-order2-L1-1",
+          "held-paths2-L2-1",
+          "json",
+          "math-0",
+          "math-10",
+          "math-2",
+          "math-4",
+          "math-6",
+          "math-8",
+          "multi-file",
+          "python-1",
+          "python-11",
+          "python-3",
+          "python-5",
+          "python-7",
+          "python-9",
+          "tool",
+          "tool/docs",
+          "tool/release-13",
+          "warm"
+        ],
+        "shared_cost": [
+          {
+            "role": "swift",
+            "thinking": 4531
+          },
+          {
+            "role": "swift-Mix",
+            "thinking": 4601
+          },
+          {
+            "role": "swift",
+            "thinking": 4531
+          }
+        ],
+        "repeat_candidate": false,
+        "matched_seconds": [
+          20.615,
+          23.158,
+          21.989
+        ],
+        "by_reference": {
+          "before": {
+            "reference_pass": 28,
+            "candidate_pass": 30,
+            "lost": [
+              "held-order2-L2-1",
+              "held-paths2-L1-1"
+            ],
+            "gained": [
+              "expression",
+              "fix",
+              "held-collatz2-L2-1",
+              "repair"
+            ],
+            "both_failed": []
+          },
+          "stock": {
+            "reference_pass": 28,
+            "candidate_pass": 30,
+            "lost": [
+              "held-order2-L2-1",
+              "held-paths2-L1-1"
+            ],
+            "gained": [
+              "csv",
+              "expression",
+              "fix",
+              "repair"
+            ],
+            "both_failed": []
+          },
+          "updated": {
+            "reference_pass": 26,
+            "candidate_pass": 30,
+            "lost": [
+              "held-order2-L2-1",
+              "held-paths2-L1-1"
+            ],
+            "gained": [
+              "expression",
+              "fix",
+              "held-collatz2-L2-1",
+              "multi-file",
+              "python-11",
+              "repair"
+            ],
+            "both_failed": []
+          },
+          "fixed-adapter": {
+            "reference_pass": 27,
+            "candidate_pass": 30,
+            "lost": [],
+            "gained": [
+              "expression",
+              "fix",
+              "repair"
+            ],
+            "both_failed": [
+              "held-order2-L2-1",
+              "held-paths2-L1-1"
+            ]
+          },
+          "after": {
+            "reference_pass": 28,
+            "candidate_pass": 30,
+            "lost": [
+              "held-order2-L2-1",
+              "held-paths2-L1-1"
+            ],
+            "gained": [
+              "expression",
+              "fix",
+              "held-collatz2-L2-1",
+              "repair"
+            ],
+            "both_failed": []
+          }
+        },
+        "lost_any": [
+          "held-order2-L2-1",
+          "held-paths2-L1-1"
+        ]
+      }
+    }
+  },
+  "interrupted_controls": [
+    {
+      "time": "2026-12-14T15:05:30.400213+02:00",
+      "interrupted": "['Port 8300 reports normal memory and fair thermal state']",
+      "updated_vs_fixed": {
+        "reference_pass": 26,
+        "candidate_pass": 31,
+        "lost": [],
+        "gained": [
+          "expression",
+          "fix",
+          "multi-file",
+          "python-11",
+          "repair"
+        ],
+        "both_failed": [
+          "held-collatz2-L2-1"
+        ]
+      },
+      "misses": [
+        "held-collatz2-L2-1"
+      ],
+      "swift_tasks": 0
+    },
+    {
+      "time": "2026-12-14T15:08:55.145588+02:00",
+      "interrupted": "['Port 8300 reports normal memory and fair thermal state']",
+      "updated_vs_fixed": {
+        "reference_pass": 26,
+        "candidate_pass": 31,
+        "lost": [],
+        "gained": [
+          "expression",
+          "fix",
+          "multi-file",
+          "python-11",
+          "repair"
+        ],
+        "both_failed": [
+          "held-collatz2-L2-1"
+        ]
+      },
+      "misses": [
+        "held-collatz2-L2-1"
+      ],
+      "swift_tasks": 0
+    }
+  ]
+}

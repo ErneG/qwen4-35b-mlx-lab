@@ -1,0 +1,21 @@
+{
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "inputs": "e930889ffa100ec164c505a98561b721e789736bc8079050a594e26cffb944d2",
+  "prefill_state": "437b8cb0c7075f40ba43ea7cbc2caa69dc9e680e7a2496cc5bbee1387bdf66ca",
+  "first_length": 8,
+  "mismatches": {
+    "out_0": 0,
+    "state_0": 0,
+    "max_abs_0": 0.0,
+    "out_1": 0,
+    "state_1": 0,
+    "max_abs_1": 0.0
+  },
+  "peak_gib": 0.6075159721076488
+}

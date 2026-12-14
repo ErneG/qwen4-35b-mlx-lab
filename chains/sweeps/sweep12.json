@@ -1,0 +1,6 @@
+[
+ {"name": "D-lr1e5-w1-a1-cp2-e3", "init": "~/models/heretic-runs/lora/runs/D-lr1e5-w1-a1-cp2/step150", "ref": "~/models/heretic-runs/lora/runs/A-r16-l1-full2/step150",
+  "pairs": "s1cp2", "modules": "writers+attn", "rank": 16, "seed": 1,
+  "scale": 2.0, "beta": 0.1, "dpo_w": 0.1, "alpha": 1.0, "lam": 1.0, "lr": 1e-5, "bs": 2, "abs": 4, "cut": [320, 256, 160],
+  "anchors": "anchors-full.npz", "warmup": 10, "evals": [150, 300]}
+]

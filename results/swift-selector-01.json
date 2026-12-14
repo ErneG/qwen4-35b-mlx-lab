@@ -1,0 +1,211 @@
+{
+  "swift_revision": "b4be5d497ee6c2ac6312aa32f88fdfead364422e",
+  "draft": "Qwen4-35B-A3B-Dflash2",
+  "seed": 1412,
+  "rank": 32,
+  "effort": "xhigh",
+  "width": 8,
+  "epochs": 5,
+  "length": 96,
+  "train_prompts": 24,
+  "held_out_prompts": 8,
+  "prompt_hash": "298982f93e76b8c6e564b97a66f0501ef45f1423182e96ccc8c5240e28860de3",
+  "training_blocks": 552,
+  "replay_before": {
+    "blocks": 184,
+    "accepted_mean": 2.8152173913043477,
+    "oracle_mean": 4.989130434782608
+  },
+  "replay_after": {
+    "blocks": 184,
+    "accepted_mean": 2.7717391304347827,
+    "oracle_mean": 4.989130434782608
+  },
+  "adapter_sha256": "615e21a5e9d24800dbccd55b6f0b6f621baf61c73eb35b794f17778e9a47f4b2",
+  "live": {
+    "before": {
+      "exact": 6,
+      "tokens_per_cycle": 2.7142857142857144,
+      "tokens_per_second": 33.16196735300165,
+      "rows": [
+        {
+          "cycles": 34,
+          "seconds": 7.334532624925487,
+          "timed_tokens": 95,
+          "exact": true
+        },
+        {
+          "cycles": 34,
+          "seconds": 2.115578250028193,
+          "timed_tokens": 95,
+          "exact": true
+        },
+        {
+          "cycles": 39,
+          "seconds": 3.158317374996841,
+          "timed_tokens": 95,
+          "exact": true
+        },
+        {
+          "cycles": 29,
+          "seconds": 1.7084212499903515,
+          "timed_tokens": 95,
+          "exact": true
+        },
+        {
+          "cycles": 28,
+          "seconds": 1.7207500409567729,
+          "timed_tokens": 95,
+          "exact": true
+        },
+        {
+          "cycles": 39,
+          "seconds": 2.3976187920197845,
+          "timed_tokens": 95,
+          "exact": false
+        },
+        {
+          "cycles": 35,
+          "seconds": 2.0087657920084894,
+          "timed_tokens": 95,
+          "exact": true
+        },
+        {
+          "cycles": 42,
+          "seconds": 2.473835916025564,
+          "timed_tokens": 95,
+          "exact": false
+        }
+      ]
+    },
+    "trained": {
+      "exact": 6,
+      "tokens_per_cycle": 2.5082508250825084,
+      "tokens_per_second": 45.427010988933496,
+      "rows": [
+        {
+          "cycles": 35,
+          "seconds": 1.9352459169458598,
+          "timed_tokens": 95,
+          "exact": true
+        },
+        {
+          "cycles": 41,
+          "seconds": 2.231610457994975,
+          "timed_tokens": 95,
+          "exact": true
+        },
+        {
+          "cycles": 39,
+          "seconds": 2.17661495890934,
+          "timed_tokens": 95,
+          "exact": true
+        },
+        {
+          "cycles": 36,
+          "seconds": 2.143858417053707,
+          "timed_tokens": 95,
+          "exact": true
+        },
+        {
+          "cycles": 32,
+          "seconds": 1.7557550829369575,
+          "timed_tokens": 95,
+          "exact": true
+        },
+        {
+          "cycles": 41,
+          "seconds": 2.1787192500196397,
+          "timed_tokens": 95,
+          "exact": false
+        },
+        {
+          "cycles": 34,
+          "seconds": 1.823215290904045,
+          "timed_tokens": 95,
+          "exact": true
+        },
+        {
+          "cycles": 45,
+          "seconds": 2.485115042072721,
+          "timed_tokens": 95,
+          "exact": false
+        }
+      ]
+    },
+    "after": {
+      "exact": 6,
+      "tokens_per_cycle": 2.7142857142857144,
+      "tokens_per_second": 54.06992347028034,
+      "rows": [
+        {
+          "cycles": 34,
+          "seconds": 1.7980387499555945,
+          "timed_tokens": 95,
+          "exact": true
+        },
+        {
+          "cycles": 34,
+          "seconds": 1.713431124924682,
+          "timed_tokens": 95,
+          "exact": true
+        },
+        {
+          "cycles": 39,
+          "seconds": 2.0071405000053346,
+          "timed_tokens": 95,
+          "exact": true
+        },
+        {
+          "cycles": 29,
+          "seconds": 1.4939462499460205,
+          "timed_tokens": 95,
+          "exact": true
+        },
+        {
+          "cycles": 28,
+          "seconds": 1.408872208907269,
+          "timed_tokens": 95,
+          "exact": true
+        },
+        {
+          "cycles": 39,
+          "seconds": 1.881582707981579,
+          "timed_tokens": 95,
+          "exact": false
+        },
+        {
+          "cycles": 35,
+          "seconds": 1.7291767089627683,
+          "timed_tokens": 95,
+          "exact": true
+        },
+        {
+          "cycles": 42,
+          "seconds": 2.0236851669615135,
+          "timed_tokens": 95,
+          "exact": false
+        }
+      ]
+    }
+  },
+  "recheck": [
+    {
+      "prompt_number": 6,
+      "direct_repeat_equal": true,
+      "draft_repeat_equal": true,
+      "direct_vs_untrained": 55,
+      "direct_vs_trained": 55,
+      "untrained_vs_trained": null
+    },
+    {
+      "prompt_number": 8,
+      "direct_repeat_equal": true,
+      "draft_repeat_equal": true,
+      "direct_vs_untrained": 94,
+      "direct_vs_trained": 94,
+      "untrained_vs_trained": null
+    }
+  ],
+  "decision": "Do not deploy. More cycles and no exact match with direct decoding on two prompts."
+}

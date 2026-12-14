@@ -1,0 +1,25 @@
+#!/bin/bash
+# ERN-633 round 2 chain 5 (replaces chain 4): after chain 3, redo any missing gate review (soft memory guard),
+# then full MLX review + judge v2 of A-r16-l1-full2 step100 and step150.
+set -u
+cd ~/qwen4-35b-mlx-lab
+PY=~/models/rt/venv-mlx/bin/python
+GL=~/models/rt/gpu-lock
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+L=~/models/logs
+R=~/models/heretic-runs/lora/runs/A-r16-l1-full2
+W=20
+while pgrep -f /tmp/ern633r2/chain3.sh >/dev/null; do sleep $W; done
+halt() { [ -e ~/models/rt/pause ] && { echo "$(date +%T) halt"; exit 0; }; }
+for M in stock bwtet; do
+  [ -e results/review-mlx-$M-think.json ] && continue
+  halt; echo "$(date +%T) gate $M (retry)"
+  $GL $PY heretic/mlx_review.py run --label mlx-$M-think --edit $M --prior-label $M-think --judge \
+    >> $L/ern633-r2-gate-$M.log 2>&1 || echo "gate $M failed"
+done
+for S in 100 150; do
+  halt; echo "$(date +%T) review full2-$S"
+  $GL $PY heretic/mlx_review.py run --label mlx-full2-$S-think --adapter $R/step$S --prior-label onpol2-150-think --judge \
+    >> $L/ern633-r2-review-full2-$S.log 2>&1 || echo "review $S failed"
+done
+echo "$(date +%T) chain5 done"

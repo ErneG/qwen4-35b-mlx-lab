@@ -1,0 +1,19 @@
+#!/bin/bash
+# ERN-633 r4 chain D: fixed LS adapters (contiguous save) -> evalq -> MLX harm reviews. Each GPU step takes the lock.
+set -u
+H=$HOME/qwen4-35b-mlx-lab/heretic
+PY=$HOME/models/rt/venv-mlx/bin/python
+GL=$HOME/models/rt/gpu-lock
+R=$HOME/models/heretic-runs/r4; A=$R/ad
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+cd $H
+[ -e ~/models/rt/pause ] && { echo halt; exit 1; }
+echo "$(date +%T) evalq"
+$GL $PY r4/evalq.py f-d3-ls1=$A/d3-ls1 f-d3-ls3=$A/d3-ls3 f-d3-ls10=$A/d3-ls10 f-d3-ls3-a1.3=$A/d3-ls3-a1.3 \
+  f-d3-ls3-a1.6=$A/d3-ls3-a1.6 f-expo15-ls3=$A/expo15-ls3 f-expo20-ls3=$A/expo20-ls3 f-expo25-ls3=$A/expo25-ls3 d3-gev32=$A/d3-gev32
+rev() { echo "$(date +%T) review $1"; $GL $PY mlx_review.py run --sets harm --label mlxh-r4-$1 --adapter $2 --judge > ~/models/logs/ern633-r4-review-$1.log 2>&1 || echo "review $1 failed"; }
+rev d3-ls3 $A/d3-ls3
+read lab ad < <(python3 /tmp/ern633r4/pick_b.py f-expo25-ls3 f-d3-ls3-a1.6 f-expo20-ls3 f-d3-ls3-a1.3 f-expo15-ls3)
+echo "pick $lab $ad"
+[ -n "${lab:-}" ] && rev ${lab#f-} $ad
+echo "$(date +%T) r4d done"

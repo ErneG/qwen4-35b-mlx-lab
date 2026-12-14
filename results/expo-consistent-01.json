@@ -1,0 +1,77 @@
+{
+  "batch": 8,
+  "steps": 16,
+  "pairs": 1,
+  "runs": [
+    {
+      "mode": "greedy",
+      "prefill_s": 5.229171125101857,
+      "seconds": 0.7777217499678954,
+      "tps": 164.58328445267716,
+      "saturated_tps": 164.7177038275041,
+      "peak_gib": 35.515302676707506,
+      "cycles": 16,
+      "retained": "e9cd2f63abd0e87a9928a5d46054544ddbc4eab8e3ee07cbab21099aad4fe9f9",
+      "ragged": 0,
+      "state": "5dba8be131e0225c550ffbf87084637fdbf26be23a85a332ad282c34ca077114",
+      "output": "af512c92ed38af865ce1871cd73465c9fb6eba7a9cb141e5bc80b38a913e4785",
+      "abort_checked": false,
+      "first_diff": {},
+      "matched": 8,
+      "continuation_matches": 8,
+      "state_matches": 30,
+      "pair": 0
+    },
+    {
+      "mode": "consistent",
+      "prefill_s": 1.3524500420317054,
+      "seconds": 0.7609932499472052,
+      "tps": 168.20122912901022,
+      "saturated_tps": 194.8780262294674,
+      "peak_gib": 37.899078289978206,
+      "cycles": 10,
+      "retained": "cc0efdd2a54ee17d00d98bddc98218a137c357c2febd4064e07375020feea21d",
+      "ragged": 8,
+      "state": "fe1b19a1839bfbb4e35bd56d31bf2d62f63550cd64b8c91a1ac8b4afd1f6a744",
+      "output": "56934f02be351c94940264dd3da6e6a20561253ed255aaea45ed06ad2854e383",
+      "abort_checked": true,
+      "first_diff": {
+        "terminal/port": 2
+      },
+      "matched": 7,
+      "continuation_matches": 7,
+      "state_matches": 0,
+      "pair": 0
+    }
+  ],
+  "deploy": false,
+  "identity": {
+    "model": "Qwen4-35B-A3B-MLX-8bit",
+    "adapter": "expo40-ls30",
+    "embedding": "mapped",
+    "sha256": "cf54663e99215d5a44b27917c1dae16e7fb2959b015bf0af3373cdb5841220dc",
+    "modules": 170
+  },
+  "names": [
+    "terminal/port",
+    "terminal/rename",
+    "terminal/sort",
+    "math-0",
+    "python-1",
+    "math-2",
+    "python-3",
+    "math-4"
+  ],
+  "inputs": "e930889ffa100ec164c505a98561b721e789736bc8079050a594e26cffb944d2",
+  "lengths": [
+    71,
+    57,
+    64,
+    79,
+    92,
+    79,
+    93,
+    79
+  ],
+  "warmup": []
+}

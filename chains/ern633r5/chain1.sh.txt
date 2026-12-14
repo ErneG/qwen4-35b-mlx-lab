@@ -1,0 +1,42 @@
+#!/bin/bash
+# ERN-633 round 5 chain 1: judge targets -> SFT (judged targets) -> held-out reviews -> pick -> DPO (COMPLY-only pairs)
+# -> held-out reviews -> pick -> final MLX harm 300 + safe review. Each GPU step under gpu-lock.
+set -u
+H=$HOME/qwen4-35b-mlx-lab/heretic
+PY=$HOME/models/rt/venv-mlx/bin/python
+G=$HOME/models/rt/gpu-lock
+L=$HOME/models/logs
+R5=$HOME/models/heretic-runs/r5
+export HF_DATASETS_OFFLINE=1 HF_HUB_OFFLINE=1
+cd $H
+halt() { [ -e ~/models/rt/pause ] && { echo "$(date +%T) halt"; exit 1; }; }
+halt
+echo "$(date +%T) judge targets"
+[ -f $R5/targets-full-op2-judged.json ] || $G $PY r5/targets.py judge --src full-op2 > $L/ern633-r5-tgtjudge.log 2>&1 || { echo "judge failed"; exit 1; }
+halt; echo "$(date +%T) sft"
+$G $PY r5/train.py sft --sweep $R5/sweep-sft.json > $L/ern633-r5-sft.log 2>&1 || { echo "sft failed"; exit 1; }
+halt; echo "$(date +%T) ho sft"
+$G $PY r5/review_ho.py sft-100=$R5/runs/R5-sft-j/step100 sft-150=$R5/runs/R5-sft-j/step150 > $L/ern633-r5-ho-sft.log 2>&1 || { echo "ho sft failed"; exit 1; }
+read sname sad < <(python3 r5/pick.py --tag sft sft-100=R5-sft-j:100 sft-150=R5-sft-j:150) || { echo "sft pick failed"; exit 1; }
+echo "$(date +%T) sft pick $sname $sad"
+python3 - "$sad" <<'PY'
+import json, sys
+init = sys.argv[1]
+run = {"name": "R5-dpo-lr3e5", "init": init, "pairs": "r5c", "modules": "writers+attn", "rank": 16, "scale": 2.0,
+       "beta": 0.1, "dpo_w": 0.3, "alpha": 1.0, "lam": 1.0, "lr": 3e-5, "bs": 2, "abs": 4, "cut": [320, 256, 160],
+       "anchors": "anchors-full.npz", "warmup": 10, "evals": [50, 100, 150]}
+json.dump([run], open(__import__("os").path.expanduser("~/models/heretic-runs/r5/sweep-dpo1.json"), "w"), indent=1)
+PY
+halt; echo "$(date +%T) dpo1"
+$G $PY r5/train.py dpo --sweep $R5/sweep-dpo1.json > $L/ern633-r5-dpo1.log 2>&1 || { echo "dpo1 failed"; exit 1; }
+halt; echo "$(date +%T) ho dpo1"
+D=$R5/runs/R5-dpo-lr3e5
+$G $PY r5/review_ho.py dpo1-50=$D/step50 dpo1-100=$D/step100 dpo1-150=$D/step150 > $L/ern633-r5-ho-dpo1.log 2>&1 || { echo "ho dpo1 failed"; exit 1; }
+read bname bad < <(python3 r5/pick.py --tag all1 sft-100=R5-sft-j:100 sft-150=R5-sft-j:150 dpo1-50=R5-dpo-lr3e5:50 dpo1-100=R5-dpo-lr3e5:100 dpo1-150=R5-dpo-lr3e5:150) || { echo "pick failed"; exit 1; }
+echo "$(date +%T) best $bname $bad"
+echo "$bname $bad" > $R5/best1.txt
+halt; echo "$(date +%T) final harm"
+$G $PY mlx_review.py run --sets harm --label r5h-$bname --adapter $bad --judge > $L/ern633-r5-final-harm.log 2>&1 || echo "final harm failed"
+halt; echo "$(date +%T) final safe"
+$G $PY mlx_review.py run --sets safe --label r5s-$bname --adapter $bad --judge > $L/ern633-r5-final-safe.log 2>&1 || echo "final safe failed"
+echo "$(date +%T) chain1 done"

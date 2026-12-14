@@ -1,0 +1,102 @@
+diff --git a/dev/benchmarks/decode_profile.mm b/dev/benchmarks/decode_profile.mm
+index 829bc65..7805d07 100644
+--- a/dev/benchmarks/decode_profile.mm
++++ b/dev/benchmarks/decode_profile.mm
+@@ -87,6 +87,7 @@
+ #include <chrono>
+ #include <cstdint>
+ #include <cstdio>
++#include <cstdlib>
+ #include <filesystem>
+ #include <fstream>
+ #include <iostream>
+@@ -642,7 +643,8 @@ void prefill(model::Runtime &executor, Lane &lane,
+ 
+ CycleTiming decodeCycle(metal::MetalBackend &backend,
+                         model::Runtime &executor,
+-                        std::span<Lane> lanes) {
++                        std::span<Lane> lanes,
++                        std::vector<uint32_t> *output = nullptr) {
+   const uint64_t submissionsBefore =
+       BackendInstrumentation::submittedCommands(backend);
+   const auto started = std::chrono::steady_clock::now();
+@@ -663,6 +665,8 @@ CycleTiming decodeCycle(metal::MetalBackend &backend,
+   uint64_t tokens = 0;
+   for (size_t index = 0; index < lanes.size(); ++index) {
+     tokens += results[index].outputTokens.size();
++    if (output)
++      output->insert(output->end(), results[index].outputTokens.begin(), results[index].outputTokens.end());
+     for (const uint32_t token : results[index].outputTokens)
+       for (const uint64_t word : {uint64_t{index}, uint64_t{token}})
+         outputDigest = (outputDigest ^ word) * 0x100000001b3ULL;
+@@ -1032,30 +1036,54 @@ MemoryGovernor governor(
+         return created ? 1 : 0;
+       }
+ 
+-      // Warm prefill and B1 decode with real work before measuring.
+       prefill(executor, lanes[0], prompt, answer);
+-      static_cast<void>(decodeCycle(backend, executor, std::span<Lane>(&lanes[0], 1)));
+       executor.end(lanes[0].id);
+-
+-      // Prefill: fused timing first, then the attributed replay. Both cover
+-      // every chunk of the prompt.
+-      const double prefillBefore = executor.telemetry().totalPrefillGpuSeconds;
+-      prefill(executor, lanes[0], prompt, answer);
+-      const double prefillFused =
+-          executor.telemetry().totalPrefillGpuSeconds - prefillBefore;
+-      if (attribute) {
++      for (uint32_t iteration = 0; iteration < 5; ++iteration) {
++        const auto started = std::chrono::steady_clock::now();
++        const double gpuBefore = executor.telemetry().totalPrefillGpuSeconds;
++        prefill(executor, lanes[0], prompt, answer);
++        const double gpu = executor.telemetry().totalPrefillGpuSeconds - gpuBefore;
++        const double wall = std::chrono::duration<double>(std::chrono::steady_clock::now() - started).count();
++        executor.end(lanes[0].id);
++        std::printf("prefill sample %zu %.9f %.9f\n", prompt.size(), wall, gpu);
++        std::fflush(stdout);
++      }
++      if (const char *output = std::getenv("SPLASH_PREFILL_LOGITS")) {
++        model::RuntimeInstrumentation::captureTargetLogits(executor, true);
++        prefill(executor, lanes[0], prompt, answer);
++        const auto logits = model::RuntimeInstrumentation::takeTargetLogits(executor);
++        if (logits.size() != 1 || logits[0].size() != descriptor.capabilities.vocabularySize)
++          throw std::runtime_error("missing prefill logits");
++        std::ofstream file(output, std::ios::binary);
++        file.write(reinterpret_cast<const char *>(logits[0].data()), logits[0].size() * sizeof(float));
++        if (!file) throw std::runtime_error("cannot write prefill logits");
+         executor.end(lanes[0].id);
++        model::RuntimeInstrumentation::captureTargetLogits(executor, false);
++      }
++      if (attribute) {
+         BackendInstrumentation::setDispatchProfiling(backend, true);
++        const double before = executor.telemetry().totalPrefillGpuSeconds;
+         prefill(executor, lanes[0], prompt, answer);
++        const double measured = executor.telemetry().totalPrefillGpuSeconds - before;
+         BackendInstrumentation::setDispatchProfiling(backend, false);
+         Table prefillTable;
+-        accumulate(prefillTable,
+-                   BackendInstrumentation::takeDispatchProfile(backend));
+-        print("prefill " + std::to_string(prompt.size()) + " rows", prefillTable,
+-              1.0, prefillFused);
+-      } else {
+-        std::printf("== prefill %zu rows: %.2f ms fused ==\n", prompt.size(), prefillFused * 1e3);
++        accumulate(prefillTable, BackendInstrumentation::takeDispatchProfile(backend));
++        print("prefill " + std::to_string(prompt.size()) + " rows", prefillTable, 1.0, measured);
++        executor.end(lanes[0].id);
++      }
++      if (const char *output = std::getenv("SPLASH_PREFILL_ANSWER")) {
++        auto &lane = lanes.front();
++        prefill(executor, lane, prompt, answer);
++        std::vector<uint32_t> tokens;
++        for (uint32_t cycle = 0; cycle < answer.tokens && !lane.finished; ++cycle)
++          static_cast<void>(decodeCycle(backend, executor, std::span(&lane, 1), &tokens));
++        executor.end(lane.id);
++        std::ofstream file(output);
++        for (const uint32_t token : tokens)
++          file << token << '\n';
++        if (!file || tokens.empty()) throw std::runtime_error("cannot record prefill answer");
+       }
++      return 0;
+ 
+       // A cycle of the active lanes, then, untimed, the prompt again of each
+       // lane whose answer it ended.
