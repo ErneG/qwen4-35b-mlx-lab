@@ -17,3 +17,6 @@ Its source and weights are not bundled. See https://github.com/Oathbreaker-AI/oa
 The benchmark format draws on the published UkisAI Benchmark_configs protocol.
 C-Eval data, other third-party datasets, and external benchmark harnesses
 are separate from this distribution. Their original terms apply.
+
+The LiveCodeBench input formatting and code extraction follow LiveCodeBench
+revision 28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24. See third_party/LiveCodeBench.LICENSE.

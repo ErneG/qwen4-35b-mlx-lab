@@ -25,14 +25,14 @@ MODELS = Path.home() / "models"
 PORT = 8359
 
 
-def api(port, body=None):
+def api(port, body=None, *, timeout=180):
     url = f"http://127.0.0.1:{port}"
     if body is None:
         req = url + "/status"
     else:
         req = urllib.request.Request(url + "/v1/chat/completions", json.dumps(body).encode(),
                                      {"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=3 if body is None else 180) as response:
+    with urllib.request.urlopen(req, timeout=3 if body is None else timeout) as response:
         return json.load(response)
 
 
@@ -82,10 +82,10 @@ def target_id(role):
     return experiment["target_id"] if experiment else CFG["target_ids"].get(role)
 
 
-def check(status, role, *, verifier="all"):
+def check(status, role, *, verifier="all", vision_id=None):
     cache = status["identity"]["cache"]
     target = status["identity"]["kv"]["target_model_sha256"]
-    if not target or target != target_id(role):
+    if not target or target != (vision_id or target_id(role)):
         raise RuntimeError(f"Unexpected target identity for {role}: {target}")
     if status["memory_pressure"] == "critical" or status["thermal_state"] != "nominal":
         raise RuntimeError("Memory or thermal pressure during run")
@@ -97,7 +97,7 @@ def check(status, role, *, verifier="all"):
 
 @contextlib.contextmanager
 def serve(role, audit, *, exact_cache=False, ple=None, verifier="all", ram_only=False,
-          draft_dir=None):
+          draft_dir=None, request_timeout=150, vision=None):
     # macOS can take several seconds to reclaim memory after a server exits.
     deadline = time.monotonic() + 90
     while True:
@@ -129,7 +129,10 @@ def serve(role, audit, *, exact_cache=False, ple=None, verifier="all", ram_only=
     cmd = ["splash", "serve", "--model", CFG["model"], "--model-dir", str(path),
            "--draft-model", str(draft), "--offline", "--language-only",
            "--weights", "original", "--max-memory", "56G", "--verify-rows", verifier, "--port", str(PORT),
-           "--host", "127.0.0.1", "--request-timeout", "150", "--shutdown-timeout", "15"]
+           "--host", "127.0.0.1", "--request-timeout", str(request_timeout), "--shutdown-timeout", "15"]
+    if vision is not None:
+        cmd.remove("--language-only")
+        cmd.extend(["--mmproj",str(vision.projector),"--max-request-size","128M"])
     if exact_cache:
         cmd.extend(["--cached-states", "exact"])
     if ram_only:
@@ -161,7 +164,11 @@ def serve(role, audit, *, exact_cache=False, ple=None, verifier="all", ram_only=
             raise RuntimeError("Unexpected server PID")
         audit["startup_s"] = round(time.monotonic() - start, 3)
         audit["memory_start"] = status["memory_pressure"]
-        audit["identity"] = check(status, role, verifier=verifier)
+        if vision is None:
+            audit["identity"] = check(status, role, verifier=verifier)
+        else:
+            audit["identity"] = check(status, role, verifier=verifier,
+                                      vision_id=vision.verify(status,role,path,draft))
         if exact_cache and audit["identity"]["states"] != "exact":
             raise RuntimeError("Server did not enable exact state caching")
         yield problems

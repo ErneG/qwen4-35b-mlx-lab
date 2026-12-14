@@ -25,3 +25,7 @@ serving-hillclimb/original-ledger.jsonl
 runs/
 models/
 .scratch/
+
+# Private benchmark state and untrusted outputs
+*.sqlite*
+packets/

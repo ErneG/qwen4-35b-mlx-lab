@@ -43,9 +43,18 @@ and sampling settings at seed 0. Output includes thinking. Both token columns ar
 | [Custom expo40-ls30](results/ceval-logic-updated-0.json) | 21/22 | 514.4 | 331.0 | 0 |
 | [Swift](results/ceval-logic-swift-0.json) | 21/22 | 307.0 | 251.1 | 0 |
 
-Custom and Swift both missed question ID 17. Stock answered it correctly.
-Custom used 21.8% more output tokens than stock on this run. Swift used 27.3% fewer.
-The single seed cannot establish how stable these differences are.
+We then ran seed 1 in the order stock, custom, Swift.
+
+| Model and record | Seed 1 correct | Both seeds correct | Mean output across both seeds | Mean thinking across both seeds |
+|---|---:|---:|---:|---:|
+| [Stock Qwen](results/ceval-logic-stock-1.json) | 22/22 | 44/44 | 478.9 | 311.6 |
+| [Custom expo40-ls30](results/ceval-logic-updated-1.json) | 21/22 | 42/44 | 624.6 | 436.9 |
+| [Swift](results/ceval-logic-swift-1.json) | 22/22 | 43/44 | 502.0 | 418.5 |
+
+All six runs finished without truncation. Stock answered question 17 correctly both times.
+Custom missed it both times. Swift missed it on seed 0.
+Swift used fewer tokens than stock on seed 0. Its mean exceeded stock after the second run.
+These are repeated answers to 22 questions in one subject. They cannot establish a general ranking.
 
 We excluded the first custom attempt. The host changed from nominal to fair thermal state.
 The server stopped before the final identity check. We repeated the complete run.
@@ -68,7 +77,7 @@ Fetch only the two pinned data files. Verify the saved runs first.
 
 ```bash
 ./scripts/fetch-ceval.sh
-python3 scripts/score-ceval.py --include-swift
+python3 scripts/score-ceval.py --include-swift --seed-count 2
 ```
 
 For new runs first [build the custom model](BUILD.md).
@@ -169,6 +178,8 @@ Use the build environment. The script expects `llama-server` from
 This is a high-memory check. The first attempt stopped under critical memory pressure.
 
 ## How to extend the comparison
+
+Use the [extended local evaluation guide](EVALUATION.md) for all 52 subjects and the other text suites.
 
 For the full C-Eval protocol use the [publisher harness](https://github.com/UkisAI/Benchmark_configs/tree/b17d9b9f18c26b6c149471283021c42380dbbf1c).
 The local Logic runner intentionally rejects other subjects. A full pass requires 6,730

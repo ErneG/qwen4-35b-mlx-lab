@@ -5,7 +5,7 @@ and check the results against stock Qwen. This repository records the experiment
 to `expo40-ls30`, including the changes that failed.
 
 [Download the adapter](https://github.com/ErneG/qwen4-35b-mlx-lab/releases/tag/v1.0.0) ·
-[Build guide](BUILD.md) · [Model card](MODEL_CARD.md) · [Benchmarks](BENCHMARKS.md) ·
+[Build guide](BUILD.md) · [Model card](MODEL_CARD.md) · [Benchmarks](BENCHMARKS.md) · [Extended evaluation](EVALUATION.md) ·
 [Training record](TRAINING.md) · [Lessons](LESSONS.md)
 
 > [!WARNING]
@@ -60,9 +60,9 @@ and failed the math checks. Neither number describes one interactive chat with t
 | [Mixed panel 6](results/expo-local.md) | 32/32 | 29/32 | Stock retained three passes that custom missed. |
 | [New integer questions](results/expo-local.md) | 58/60 | 58/60 | The two models missed different questions. |
 
-On [C-Eval Logic](BENCHMARKS.md#c-eval-logic-on-the-local-mac), stock answered 22/22 correctly.
-Custom and Swift each answered 21/22. Both missed question ID 17.
-We used one seed on one subject. The results cannot establish a general ranking.
+On [C-Eval Logic](BENCHMARKS.md#c-eval-logic-on-the-local-mac), stock answered 22/22 correctly on both seeds.
+Custom missed question 17 both times. Swift missed it on seed 0.
+The two runs use the same 22 questions. The results cannot establish a general ranking.
 
 The [separate comparison with the original 16-bit model](results/swift-solospec.md#separate-check-against-original-weights)
 used llama.cpp with thinking off. See the [saved scores](results/swift-solospec.json).
