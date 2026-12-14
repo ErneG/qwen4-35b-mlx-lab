@@ -33,28 +33,24 @@ Check the answers and record failures. Never count cooldown runs as speed measur
 
 ## C-Eval Logic on the local Mac
 
-This check uses the complete Logic validation subject. We tested the three Q8 files with
-Splash 1.7.8, one at a time, in the order custom, stock, Swift. Each model saw the same prompts
-and sampling settings at seed 0. Output includes thinking. Both token columns are means per question.
+We ran all 22 Logic validation questions on three Q8 models with Splash 1.7.8.
+Each model saw the same prompts and sampling settings for each seed.
+The token columns show means per answer across all three seeds. Output includes thinking.
 
-| Model and record | Correct | Output tokens | Thinking tokens | Truncated |
-|---|---:|---:|---:|---:|
-| [Stock Qwen](results/ceval-logic-stock-0.json) | 22/22 | 422.3 | 257.8 | 0 |
-| [Custom expo40-ls30](results/ceval-logic-updated-0.json) | 21/22 | 514.4 | 331.0 | 0 |
-| [Swift](results/ceval-logic-swift-0.json) | 21/22 | 307.0 | 251.1 | 0 |
+| Model | Seed 0 | Seed 1 | Seed 2 | Correct | Output tokens | Thinking tokens |
+|---|---:|---:|---:|---:|---:|---:|
+| Stock Qwen | [22](results/ceval-logic-stock-0.json) | [22](results/ceval-logic-stock-1.json) | [22](results/ceval-logic-stock-2.json) | 66/66 | 511.5 | 343.3 |
+| Custom expo40-ls30 | [21](results/ceval-logic-updated-0.json) | [21](results/ceval-logic-updated-1.json) | [21](results/ceval-logic-updated-2.json) | 63/66 | 582.7 | 397.0 |
+| Swift | [21](results/ceval-logic-swift-0.json) | [22](results/ceval-logic-swift-1.json) | [21](results/ceval-logic-swift-2.json) | 64/66 | 462.5 | 376.5 |
 
-We then ran seed 1 in the order stock, custom, Swift.
+All nine runs finished without truncation. Every error came from question 17.
+Custom missed it on all three seeds. Swift missed it on seeds 0 and 2.
+The same 22 questions appear in each run. These results cannot establish a general ranking.
 
-| Model and record | Seed 1 correct | Both seeds correct | Mean output across both seeds | Mean thinking across both seeds |
-|---|---:|---:|---:|---:|
-| [Stock Qwen](results/ceval-logic-stock-1.json) | 22/22 | 44/44 | 478.9 | 311.6 |
-| [Custom expo40-ls30](results/ceval-logic-updated-1.json) | 21/22 | 42/44 | 624.6 | 436.9 |
-| [Swift](results/ceval-logic-swift-1.json) | 22/22 | 43/44 | 502.0 | 418.5 |
-
-All six runs finished without truncation. Stock answered question 17 correctly both times.
-Custom missed it both times. Swift missed it on seed 0.
-Swift used fewer tokens than stock on seed 0. Its mean exceeded stock after the second run.
-These are repeated answers to 22 questions in one subject. They cannot establish a general ranking.
+We ran one model at a time. Custom ran first on seeds 0 and 2. Stock ran first on seed 1.
+Swift ran last each time. Seed 2 used the [extended queue](EVALUATION.md).
+We checked its saved answers and token counts against the validation labels and server logs.
+The seed 2 records omit startup and memory measurements.
 
 We excluded the first custom attempt. The host changed from nominal to fair thermal state.
 The server stopped before the final identity check. We repeated the complete run.
@@ -77,7 +73,7 @@ Fetch only the two pinned data files. Verify the saved runs first.
 
 ```bash
 ./scripts/fetch-ceval.sh
-python3 scripts/score-ceval.py --include-swift --seed-count 2
+python3 scripts/score-ceval.py --include-swift --seed-count 3
 ```
 
 For new runs first [build the custom model](BUILD.md).

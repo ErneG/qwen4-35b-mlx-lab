@@ -161,4 +161,4 @@ The published grader allows ten seconds per test. Record infrastructure failures
 | Work360 | The model card describes an internal evaluation. |
 
 The full runs are in progress. The [Logic records](BENCHMARKS.md#c-eval-logic-on-the-local-mac)
-cover two seeds of one subject. We have no complete extended suite scores yet.
+cover three seeds of one subject. We have no complete extended suite scores yet.
