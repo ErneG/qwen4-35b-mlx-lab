@@ -159,6 +159,21 @@ for role in updated stock swift; do
 done
 ~~~
 
+For larger runs, count the problems with three ungraded answers at the same seed.
+The second command prepares up to eight groups. It prints one line of JSON per group.
+Each line contains the problem ID, seed and packet hashes in custom, stock and Swift order.
+
+~~~bash
+python3 serving-hillclimb/lcb_batch.py "$RUN"
+python3 serving-hillclimb/lcb_batch.py "$RUN" --prepare 8 > "$RUN/pending.jsonl"
+~~~
+
+The [batch tool](serving-hillclimb/lcb_batch.py) skips incomplete groups and previously graded groups.
+It stops if only some grades exist. It checks existing packets before reuse.
+Within one process, it reuses a file hash while the file identity, size and timestamps stay the same.
+A new process checks the source again. Keep one result directory per group.
+Only import a group after all three workers finish.
+
 Use a disposable isolated worker for the [pinned LiveCodeBench grader](https://github.com/LiveCodeBench/LiveCodeBench/tree/28fef95ea8c9f7a547c8329f2cd3d32b92c1fa24).
 The upstream loader can deserialize private test objects. Keep that step in the worker.
 Give the worker one trial, no host files, no credentials and no network.
@@ -200,4 +215,4 @@ A seed is complete only when both counts reach the full size of that suite.
 | Work360 | The model card describes an internal evaluation. |
 
 The full runs are in progress. The [Logic records](BENCHMARKS.md#c-eval-logic-on-the-local-mac)
-cover four seeds of one subject. We have no complete extended suite scores yet.
+cover all five seeds of one subject. We have no complete extended suite scores yet.
